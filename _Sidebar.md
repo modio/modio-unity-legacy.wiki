@@ -1,6 +1,6 @@
 # Contents
 
 * [[Home]]
-* Getting Started
-  * [[Basics]]
+* Basics
+  * [[Overview]]
   * [[Authentication and Security]]
