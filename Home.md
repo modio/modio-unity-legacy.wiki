@@ -11,7 +11,6 @@ Additionally, mod.io UNITY requires the following libraries to facilitate the co
 
 ## Create a Game Profile
 In order to establish a connection between the game or app in development, and the mod.io API, a game profile must be created via the mod.io web interface.  This game profile can be either created on the test environment at <https://test.mod.io/>(recommended) or on the production environment at <https://mod.io/>. For differences between the two, see Test Environment vs. Production Environment below.
-Once a game profile has been created, the easiest method of storing the API credentials is in `GlobalSettings.cs` in the root directory of the plugin folder.  The Game ID and the Game API Key can easily be accessed at any time via https://[game-profile-url].test.mod.io/edit/api.
 
 ## Test Environment vs. Production Environment
 mod.io offers two different environments: testing and live. Testing is located at [test.mod.io](https://test.mod.io) and has a corresponding API accessible via [api.test.mod.io](https://api.test.mod.io).
