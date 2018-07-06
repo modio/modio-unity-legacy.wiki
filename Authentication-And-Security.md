@@ -1,4 +1,3 @@
-# Authentication and Security
 The mod.io API uses to forms of authentication:
 * An API Key for unauthenticated users that is unique to a game profile.
 * An OAuthToken for authenticated users that is unique to a user on a per profile basis.
