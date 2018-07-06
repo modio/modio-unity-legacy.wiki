@@ -2,5 +2,5 @@
 
 * [[Home]]
 * Basics
-  * [[Overview]]
+  * [[Infrastructure]]
   * [[Authentication and Security]]
