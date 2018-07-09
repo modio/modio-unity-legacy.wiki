@@ -4,4 +4,4 @@
 * Basics
   * [[Infrastructure]]
   * [[Authentication and Security]]
-  * [[Gettings Mods]]
+  * [[Getting Mods]]
