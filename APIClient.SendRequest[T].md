@@ -1,1 +1,1 @@
-[[APIClient.SendRequest[T]]]
+[APIClient.SendRequest[T]](APIClient.SendRequest[T])
