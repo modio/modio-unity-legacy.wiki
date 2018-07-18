@@ -6,4 +6,4 @@
   * [[Authentication and Security]]
   * [[Getting Mods]]
 
-[//]: # GENERATED_PAGES
+<!-- START_GENERATED_PAGES -->
