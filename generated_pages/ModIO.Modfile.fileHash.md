@@ -2,7 +2,7 @@
 
 public FileHash fileHash;
 
-# Description
+## Description
 
 Contains filehash data.
 

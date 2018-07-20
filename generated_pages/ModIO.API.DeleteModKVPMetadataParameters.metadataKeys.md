@@ -2,7 +2,7 @@
 
 public string[] metadataKeys;
 
-# Description
+## Description
 
 [REQUIRED] Array containing one or more metadata keys to be removed from the [[ModIO.ModProfile]]. 
 

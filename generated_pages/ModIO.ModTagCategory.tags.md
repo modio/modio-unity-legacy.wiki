@@ -2,7 +2,7 @@
 
 public string[] tags;
 
-# Description
+## Description
 
 Array of tags in this group. 
 

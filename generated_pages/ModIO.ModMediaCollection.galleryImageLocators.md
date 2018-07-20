@@ -2,7 +2,7 @@
 
 public GalleryImageLocator[] galleryImageLocators;
 
-# Description
+## Description
 
 Array of image objects (a gallery).
 

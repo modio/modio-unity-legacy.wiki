@@ -2,7 +2,7 @@
 
 public ModCommentPosition position;
 
-# Description
+## Description
 
 Levels of nesting in a comment thread. 
 

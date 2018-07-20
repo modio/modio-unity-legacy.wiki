@@ -2,7 +2,7 @@
 
 public string url;
 
-# Description
+## Description
 
 URL to the full-sized header image.
 

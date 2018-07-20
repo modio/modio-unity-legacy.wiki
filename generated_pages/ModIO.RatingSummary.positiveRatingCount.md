@@ -2,7 +2,7 @@
 
 public int positiveRatingCount;
 
-# Description
+## Description
 
 Number of positive ratings.
 

@@ -2,7 +2,7 @@
 
 public string thumbnail_64x64;
 
-# Description
+## Description
 
 summary>URL to the medium icon thumbnail.
 

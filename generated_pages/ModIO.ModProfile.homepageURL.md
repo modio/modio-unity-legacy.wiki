@@ -2,7 +2,7 @@
 
 public string homepageURL;
 
-# Description
+## Description
 
 Official homepage of the mod. 
 

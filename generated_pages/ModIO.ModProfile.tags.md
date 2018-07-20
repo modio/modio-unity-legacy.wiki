@@ -2,7 +2,7 @@
 
 public ModTag[] tags;
 
-# Description
+## Description
 
 Contains mod tag data. 
 

@@ -2,7 +2,7 @@
 
 public string language;
 
-# Description
+## Description
 
 Users language preference. See localization for the supported languages.
 

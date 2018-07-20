@@ -2,7 +2,7 @@
 
 public int modId;
 
-# Description
+## Description
 
 Unique id of the mod that is the dependency. 
 

@@ -2,7 +2,7 @@
 
 public UserEventType eventType;
 
-# Description
+## Description
 
 Type of event was 'USER_TEAM_JOIN', 'USER_TEAM_LEAVE', 'USER_SUBSCRIBE', 'USER_UNSUBSCRIBE'. 
 

@@ -2,7 +2,7 @@
 
 public GameModGalleryPresentation modGalleryPresentation;
 
-# Description
+## Description
 
 Presentation style used on the mod.io website: 
 

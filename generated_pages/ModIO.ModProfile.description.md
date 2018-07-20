@@ -2,7 +2,7 @@
 
 public string description;
 
-# Description
+## Description
 
 Detailed description of the mod which allows HTML. 
 

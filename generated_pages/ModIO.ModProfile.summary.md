@@ -2,7 +2,7 @@
 
 public string summary;
 
-# Description
+## Description
 
 Summary of the mod. 
 

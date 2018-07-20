@@ -2,7 +2,7 @@
 
 public string metadataBlob;
 
-# Description
+## Description
 
 Metadata stored by the game developer. 
 

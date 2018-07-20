@@ -2,7 +2,7 @@
 
 public void UpdateModTeamMember;
 
-# Description
+## Description
 
 Update a mod team members details. Successful request will return an [[ModIO.APIMessage]]. 
 

@@ -2,7 +2,7 @@
 
 public AvatarImageLocator avatarLocator;
 
-# Description
+## Description
 
 Contains avatar data.
 

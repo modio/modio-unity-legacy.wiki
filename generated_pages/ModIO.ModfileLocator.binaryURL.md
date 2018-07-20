@@ -2,7 +2,7 @@
 
 public string binaryURL;
 
-# Description
+## Description
 
 URL to download the file from the mod.io CDN.
 

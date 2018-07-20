@@ -2,7 +2,7 @@
 
 public IconImageLocator iconLocator;
 
-# Description
+## Description
 
 Contains icon data. 
 

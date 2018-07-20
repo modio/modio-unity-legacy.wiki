@@ -2,7 +2,7 @@
 
 public GameStatus status;
 
-# Description
+## Description
 
 Status of the game (see status and visibility for details): 
 

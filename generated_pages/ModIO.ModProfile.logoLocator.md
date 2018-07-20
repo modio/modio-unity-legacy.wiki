@@ -2,7 +2,7 @@
 
 public LogoImageLocator logoLocator;
 
-# Description
+## Description
 
 Contains logo data. 
 

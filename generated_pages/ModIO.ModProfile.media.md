@@ -2,7 +2,7 @@
 
 public ModMediaCollection media;
 
-# Description
+## Description
 
 Contains mod media data. 
 

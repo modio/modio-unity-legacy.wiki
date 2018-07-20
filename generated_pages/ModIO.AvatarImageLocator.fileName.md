@@ -2,7 +2,7 @@
 
 public string fileName;
 
-# Description
+## Description
 
 Avatar filename including extension.
 

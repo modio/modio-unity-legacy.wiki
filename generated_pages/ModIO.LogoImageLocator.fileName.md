@@ -2,7 +2,7 @@
 
 public string fileName;
 
-# Description
+## Description
 
 Logo filename including extension. </summmary> 
 

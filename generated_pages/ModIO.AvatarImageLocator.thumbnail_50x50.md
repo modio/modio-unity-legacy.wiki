@@ -2,7 +2,7 @@
 
 public string thumbnail_50x50;
 
-# Description
+## Description
 
 URL to the small avatar thumbnail.
 

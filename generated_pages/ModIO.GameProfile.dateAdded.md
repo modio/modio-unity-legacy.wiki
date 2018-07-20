@@ -2,7 +2,7 @@
 
 public int dateAdded;
 
-# Description
+## Description
 
 Unix timestamp of date game was registered. 
 

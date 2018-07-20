@@ -2,7 +2,7 @@
 
 public GameCommunityFeatures communityFeatures;
 
-# Description
+## Description
 
 Community features enabled on the mod.io website: 
 

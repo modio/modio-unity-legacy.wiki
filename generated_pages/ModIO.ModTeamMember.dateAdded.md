@@ -2,7 +2,7 @@
 
 public int dateAdded;
 
-# Description
+## Description
 
 Unix timestamp of the date the user was added to the team. 
 

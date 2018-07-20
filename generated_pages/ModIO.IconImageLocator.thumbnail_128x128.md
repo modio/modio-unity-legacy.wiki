@@ -2,7 +2,7 @@
 
 public string thumbnail_128x128;
 
-# Description
+## Description
 
 summary>URL to the large icon thumbnail.
 

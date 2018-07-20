@@ -2,7 +2,7 @@
 
 public int totalRatingCount;
 
-# Description
+## Description
 
 Number of times this item has been rated.
 

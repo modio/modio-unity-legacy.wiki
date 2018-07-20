@@ -2,7 +2,7 @@
 
 public int modId;
 
-# Description
+## Description
 
 Unique id of the parent mod. 
 

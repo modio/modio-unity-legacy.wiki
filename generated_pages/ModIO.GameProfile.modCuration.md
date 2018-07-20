@@ -2,7 +2,7 @@
 
 public GameModCuration modCuration;
 
-# Description
+## Description
 
 Curation process used to approve mods: 
 

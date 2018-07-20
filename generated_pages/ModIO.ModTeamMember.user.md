@@ -2,7 +2,7 @@
 
 public UserProfileStub user;
 
-# Description
+## Description
 
 Contains user data. 
 

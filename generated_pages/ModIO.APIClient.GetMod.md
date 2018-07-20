@@ -2,7 +2,7 @@
 
 public void GetMod;
 
-# Description
+## Description
 
 Get a mod. Successful request will return a single [[ModIO.ModProfile]]. 
 

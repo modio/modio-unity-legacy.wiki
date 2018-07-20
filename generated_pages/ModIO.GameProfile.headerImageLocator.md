@@ -2,7 +2,7 @@
 
 public HeaderImageLocator headerImageLocator;
 
-# Description
+## Description
 
 Contains header data. 
 

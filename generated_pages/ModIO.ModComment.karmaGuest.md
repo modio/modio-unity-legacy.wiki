@@ -2,7 +2,7 @@
 
 public int karmaGuest;
 
-# Description
+## Description
 
 Karma received for guest comments (can be postive or negative). 
 

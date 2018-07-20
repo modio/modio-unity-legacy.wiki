@@ -2,7 +2,7 @@
 
 public RatingSummary ratingSummary;
 
-# Description
+## Description
 
 Contains ratings summary. 
 

@@ -2,7 +2,7 @@
 
 public int Limit;
 
-# Description
+## Description
 
 Maximum number of results returned. 
 

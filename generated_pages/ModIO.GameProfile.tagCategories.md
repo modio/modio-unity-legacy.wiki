@@ -2,7 +2,7 @@
 
 public ModTagCategory[] tagCategories;
 
-# Description
+## Description
 
 Groups of tags configured by the game developer, that mods can select. 
 

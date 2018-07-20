@@ -2,7 +2,7 @@
 
 public GameModSubmissionPermission modSubmissionPermission;
 
-# Description
+## Description
 
 Submission process modders must follow: 
 

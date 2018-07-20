@@ -2,7 +2,7 @@
 
 public ModfileLocator downloadLocator;
 
-# Description
+## Description
 
 Contains download data.
 

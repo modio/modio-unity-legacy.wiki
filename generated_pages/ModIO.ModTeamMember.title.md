@@ -2,7 +2,7 @@
 
 public string title;
 
-# Description
+## Description
 
 Custom title given to the user in this team. 
 

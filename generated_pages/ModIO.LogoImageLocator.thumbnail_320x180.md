@@ -2,7 +2,7 @@
 
 public string thumbnail_320x180;
 
-# Description
+## Description
 
 URL to the small logo thumbnail. </summmary> 
 

@@ -2,7 +2,7 @@
 
 public string profileURL;
 
-# Description
+## Description
 
 URL to the user's mod.io profile.
 

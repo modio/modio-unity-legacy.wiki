@@ -2,7 +2,7 @@
 
 public void GetUser;
 
-# Description
+## Description
 
 Get a user. Successful request will return a single [[ModIO.UserProfile]]. 
 

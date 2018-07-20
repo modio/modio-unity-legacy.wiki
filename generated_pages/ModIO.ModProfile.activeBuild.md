@@ -2,7 +2,7 @@
 
 public ModfileStub activeBuild;
 
-# Description
+## Description
 
 Contains modfile data. 
 

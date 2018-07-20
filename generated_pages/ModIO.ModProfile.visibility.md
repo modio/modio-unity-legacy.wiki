@@ -2,7 +2,7 @@
 
 public ModVisibility visibility;
 
-# Description
+## Description
 
 Visibility of the mod. See: [Status and Visibility Documentation](https://docs.mod.io/#status-amp-visibility)
 

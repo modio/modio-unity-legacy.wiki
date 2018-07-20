@@ -2,7 +2,7 @@
 
 public int code;
 
-# Description
+## Description
 
 [HTTP status code](https://docs.mod.io/#response-codes) of response. 
 

@@ -2,7 +2,7 @@
 
 public void AddGameMedia;
 
-# Description
+## Description
 
 Upload new media to a game. Successful request will return an [[ModIO.APIMessage]]. 
 

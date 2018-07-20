@@ -2,7 +2,7 @@
 
 public string name;
 
-# Description
+## Description
 
 Name of the mod. 
 

@@ -2,7 +2,7 @@
 
 public GameAPIPermissions apiPermissions;
 
-# Description
+## Description
 
 Level of API access allowed by this game: 
 

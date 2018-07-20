@@ -2,7 +2,7 @@
 
 public int dateScanned;
 
-# Description
+## Description
 
 Unix timestamp of date file was virus scanned.
 

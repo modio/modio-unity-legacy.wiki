@@ -2,7 +2,7 @@
 
 public void GetGame;
 
-# Description
+## Description
 
 Get a game. Successful request will return a single [[ModIO.GameProfile]]. 
 

@@ -2,7 +2,7 @@
 
 public GameModRevenuePermissions modRevenuePermissions;
 
-# Description
+## Description
 
 Revenue capabilities mods can enable: 
 

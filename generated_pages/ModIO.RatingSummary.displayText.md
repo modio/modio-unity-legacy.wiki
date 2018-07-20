@@ -2,7 +2,7 @@
 
 public string displayText;
 
-# Description
+## Description
 
 Textual representation of the rating
 

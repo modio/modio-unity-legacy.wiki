@@ -2,7 +2,7 @@
 
 public ModTeamMemberAccessLevel accessLevel;
 
-# Description
+## Description
 
 Level of permission the user has: 
 

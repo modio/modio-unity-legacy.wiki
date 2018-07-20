@@ -2,7 +2,7 @@
 
 public string fileName;
 
-# Description
+## Description
 
 Header image filename including extension.
 
