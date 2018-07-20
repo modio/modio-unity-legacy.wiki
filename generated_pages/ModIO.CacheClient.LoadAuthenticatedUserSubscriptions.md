@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).LoadAuthenticatedUserSubscriptions
 
-public List LoadAuthenticatedUserSubscriptions;
+public List[int] LoadAuthenticatedUserSubscriptions;
 

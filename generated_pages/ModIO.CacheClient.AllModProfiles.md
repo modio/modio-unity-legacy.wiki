@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).AllModProfiles
 
-public IEnumerable AllModProfiles;
+public IEnumerable[ModProfile] AllModProfiles;
 

@@ -1,4 +1,4 @@
 # [RequestFilter](ModIO.RequestFilter).fieldFilters
 
-public Dictionary fieldFilters;
+public Dictionary[string,IRequestFieldFilter] fieldFilters;
 

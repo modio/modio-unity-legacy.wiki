@@ -1,4 +1,4 @@
 # [ImageRequest](ModIO.ImageRequest).failed
 
-public Action failed;
+public Action[ImageRequest] failed;
 

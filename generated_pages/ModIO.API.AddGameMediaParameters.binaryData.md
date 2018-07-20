@@ -1,4 +1,4 @@
 # [AddGameMediaParameters](ModIO.API.AddGameMediaParameters).binaryData
 
-public List binaryData;
+public List[[BinaryDataParameter](ModIO.API.BinaryDataParameter]]] binaryData;
 

@@ -1,4 +1,4 @@
 # [ModProfile](ModIO.ModProfile).tagNames
 
-public IEnumerable tagNames;
+public IEnumerable[string] tagNames;
 

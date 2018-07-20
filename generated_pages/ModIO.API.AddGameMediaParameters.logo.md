@@ -1,4 +1,4 @@
 # [AddGameMediaParameters](ModIO.API.AddGameMediaParameters).logo
 
-public BinaryUpload logo;
+public [BinaryUpload](ModIO.API.BinaryUpload]] logo;
 

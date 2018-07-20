@@ -13,6 +13,7 @@ static class in ModIO
 | Name | Description |
 | - | - |
 | [AllModProfiles](ModIO.CacheClient.AllModProfiles) |  |
+| [CacheClient](ModIO.CacheClient.CacheClient) |  |
 | [DeleteAuthenticatedUser](ModIO.CacheClient.DeleteAuthenticatedUser) |  |
 | [DeleteDirectory](ModIO.CacheClient.DeleteDirectory) |  |
 | [DeleteFile](ModIO.CacheClient.DeleteFile) |  |

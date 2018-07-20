@@ -1,4 +1,4 @@
 # [ImageRequest](ModIO.ImageRequest).succeeded
 
-public Action succeeded;
+public Action[ImageRequest] succeeded;
 

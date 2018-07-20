@@ -1,4 +1,4 @@
 # [MetadataKVP](ModIO.MetadataKVP).ArrayToDictionary
 
-public Dictionary ArrayToDictionary;
+public Dictionary[string,string] ArrayToDictionary;
 
