@@ -4,4 +4,4 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [error](APIWrapper.error) |  |
+| [error](ModIO.WebRequestError.APIWrapper.error) |  |

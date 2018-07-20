@@ -4,11 +4,11 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [youtubeURLs](ModMediaCollection.youtubeURLs) | <para>Array of YouTube links.</para> |
-| [sketchfabURLs](ModMediaCollection.sketchfabURLs) | <para>Array of SketchFab links.</para> |
-| [galleryImageLocators](ModMediaCollection.galleryImageLocators) | <para>Array of image objects (a gallery).</para> |
+| [galleryImageLocators](ModIO.ModMediaCollection.galleryImageLocators) | Array of image objects (a gallery). |
+| [sketchfabURLs](ModIO.ModMediaCollection.sketchfabURLs) | Array of SketchFab links. |
+| [youtubeURLs](ModIO.ModMediaCollection.youtubeURLs) | Array of YouTube links. |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GetGalleryImageWithFileName](ModMediaCollection.GetGalleryImageWithFileName) |  |
+| [GetGalleryImageWithFileName](ModIO.ModMediaCollection.GetGalleryImageWithFileName) |  |

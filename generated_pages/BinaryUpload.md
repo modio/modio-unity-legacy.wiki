@@ -4,10 +4,10 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [fileName](BinaryUpload.fileName) |  |
-| [data](BinaryUpload.data) |  |
+| [data](ModIO.API.BinaryUpload.data) |  |
+| [fileName](ModIO.API.BinaryUpload.fileName) |  |
 
 # Static Methods
 | Name | Description |
 | - | - |
-| [Create](BinaryUpload.Create) |  |
+| [Create](ModIO.API.BinaryUpload.Create) |  |

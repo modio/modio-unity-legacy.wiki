@@ -1,10 +1,20 @@
 # Description
 Placeholder Description
 
+# Constant Properties
+| Name | Description |
+| - | - |
+| [UNIX_EPOCH](ModIO.ServerTimeStamp.UNIX_EPOCH) |  |
+
+# Static Properties
+| Name | Description |
+| - | - |
+| [Now](ModIO.ServerTimeStamp.Now) |  |
+
 # Static Methods
 | Name | Description |
 | - | - |
-| [FromLocalDateTime](ServerTimeStamp.FromLocalDateTime) |  |
-| [FromUTCDateTime](ServerTimeStamp.FromUTCDateTime) |  |
-| [ToLocalDateTime](ServerTimeStamp.ToLocalDateTime) |  |
-| [ToUTCDateTime](ServerTimeStamp.ToUTCDateTime) |  |
+| [FromLocalDateTime](ModIO.ServerTimeStamp.FromLocalDateTime) |  |
+| [FromUTCDateTime](ModIO.ServerTimeStamp.FromUTCDateTime) |  |
+| [ToLocalDateTime](ModIO.ServerTimeStamp.ToLocalDateTime) |  |
+| [ToUTCDateTime](ModIO.ServerTimeStamp.ToUTCDateTime) |  |

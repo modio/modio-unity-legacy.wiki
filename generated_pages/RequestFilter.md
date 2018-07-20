@@ -4,16 +4,16 @@ Placeholder Description
 # Constant Properties
 | Name | Description |
 | - | - |
-| [None](RequestFilter.None) |  |
+| [None](ModIO.RequestFilter.None) |  |
 
 # Properties
 | Name | Description |
 | - | - |
-| [sortFieldName](RequestFilter.sortFieldName) |  |
-| [isSortAscending](RequestFilter.isSortAscending) |  |
-| [fieldFilters](RequestFilter.fieldFilters) |  |
+| [fieldFilters](ModIO.RequestFilter.fieldFilters) |  |
+| [isSortAscending](ModIO.RequestFilter.isSortAscending) |  |
+| [sortFieldName](ModIO.RequestFilter.sortFieldName) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GenerateFilterString](RequestFilter.GenerateFilterString) |  |
+| [GenerateFilterString](ModIO.RequestFilter.GenerateFilterString) |  |

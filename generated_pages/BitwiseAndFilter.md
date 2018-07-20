@@ -4,9 +4,9 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [filterValue](BitwiseAndFilter.filterValue) |  |
+| [filterValue](ModIO.BitwiseAndFilter.filterValue) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GenerateFilterString](BitwiseAndFilter.GenerateFilterString) |  |
+| [GenerateFilterString](ModIO.BitwiseAndFilter.GenerateFilterString) |  |

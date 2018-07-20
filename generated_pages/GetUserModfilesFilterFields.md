@@ -4,15 +4,15 @@ Placeholder Description
 # Constant Properties
 | Name | Description |
 | - | - |
-| [id](GetUserModfilesFilterFields.id) |  |
-| [modId](GetUserModfilesFilterFields.modId) |  |
-| [dateAdded](GetUserModfilesFilterFields.dateAdded) |  |
-| [dateScanned](GetUserModfilesFilterFields.dateScanned) |  |
-| [virusStatus](GetUserModfilesFilterFields.virusStatus) |  |
-| [virusPositive](GetUserModfilesFilterFields.virusPositive) |  |
-| [filesize](GetUserModfilesFilterFields.filesize) |  |
-| [filehash](GetUserModfilesFilterFields.filehash) |  |
-| [filename](GetUserModfilesFilterFields.filename) |  |
-| [version](GetUserModfilesFilterFields.version) |  |
-| [changelog](GetUserModfilesFilterFields.changelog) |  |
-| [metadataBlob](GetUserModfilesFilterFields.metadataBlob) |  |
+| [changelog](ModIO.GetUserModfilesFilterFields.changelog) |  |
+| [dateAdded](ModIO.GetUserModfilesFilterFields.dateAdded) |  |
+| [dateScanned](ModIO.GetUserModfilesFilterFields.dateScanned) |  |
+| [filehash](ModIO.GetUserModfilesFilterFields.filehash) |  |
+| [filename](ModIO.GetUserModfilesFilterFields.filename) |  |
+| [filesize](ModIO.GetUserModfilesFilterFields.filesize) |  |
+| [id](ModIO.GetUserModfilesFilterFields.id) |  |
+| [metadataBlob](ModIO.GetUserModfilesFilterFields.metadataBlob) |  |
+| [modId](ModIO.GetUserModfilesFilterFields.modId) |  |
+| [version](ModIO.GetUserModfilesFilterFields.version) |  |
+| [virusPositive](ModIO.GetUserModfilesFilterFields.virusPositive) |  |
+| [virusStatus](ModIO.GetUserModfilesFilterFields.virusStatus) |  |

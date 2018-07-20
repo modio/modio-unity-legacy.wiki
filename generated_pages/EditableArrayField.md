@@ -4,5 +4,5 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [value](EditableArrayField.value) |  |
-| [isDirty](EditableArrayField.isDirty) |  |
+| [isDirty](ModIO.EditableArrayField.isDirty) |  |
+| [value](ModIO.EditableArrayField.value) |  |

@@ -4,5 +4,5 @@ Placeholder Description
 # Public Methods
 | Name | Description |
 | - | - |
-| [GetFileName](EditableImageLocatorField.GetFileName) |  |
-| [GetURL](EditableImageLocatorField.GetURL) |  |
+| [GetFileName](ModIO.EditableImageLocatorField.GetFileName) |  |
+| [GetURL](ModIO.EditableImageLocatorField.GetURL) |  |

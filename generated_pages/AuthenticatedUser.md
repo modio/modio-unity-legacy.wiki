@@ -4,7 +4,7 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [oAuthToken](AuthenticatedUser.oAuthToken) |  |
-| [userId](AuthenticatedUser.userId) |  |
-| [modIds](AuthenticatedUser.modIds) |  |
-| [subscribedModIds](AuthenticatedUser.subscribedModIds) |  |
+| [modIds](ModIO.CacheClient.AuthenticatedUser.modIds) |  |
+| [oAuthToken](ModIO.CacheClient.AuthenticatedUser.oAuthToken) |  |
+| [subscribedModIds](ModIO.CacheClient.AuthenticatedUser.subscribedModIds) |  |
+| [userId](ModIO.CacheClient.AuthenticatedUser.userId) |  |

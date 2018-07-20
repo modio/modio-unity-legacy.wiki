@@ -4,8 +4,8 @@ Placeholder Description
 # Constant Properties
 | Name | Description |
 | - | - |
-| [id](GetModEventsFilterFields.id) |  |
-| [userId](GetModEventsFilterFields.userId) |  |
-| [dateAdded](GetModEventsFilterFields.dateAdded) |  |
-| [eventType](GetModEventsFilterFields.eventType) |  |
-| [isLatestEventOfType](GetModEventsFilterFields.isLatestEventOfType) |  |
+| [dateAdded](ModIO.API.GetModEventsFilterFields.dateAdded) |  |
+| [eventType](ModIO.API.GetModEventsFilterFields.eventType) |  |
+| [id](ModIO.API.GetModEventsFilterFields.id) |  |
+| [isLatestEventOfType](ModIO.API.GetModEventsFilterFields.isLatestEventOfType) |  |
+| [userId](ModIO.API.GetModEventsFilterFields.userId) |  |

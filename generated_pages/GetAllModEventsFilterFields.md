@@ -4,10 +4,10 @@ Placeholder Description
 # Constant Properties
 | Name | Description |
 | - | - |
-| [id](GetAllModEventsFilterFields.id) |  |
-| [modId](GetAllModEventsFilterFields.modId) |  |
-| [userId](GetAllModEventsFilterFields.userId) |  |
-| [dateAdded](GetAllModEventsFilterFields.dateAdded) |  |
-| [eventType](GetAllModEventsFilterFields.eventType) |  |
-| [isLatestEventOfType](GetAllModEventsFilterFields.isLatestEventOfType) |  |
-| [isAuthenticatedUserSubscribed](GetAllModEventsFilterFields.isAuthenticatedUserSubscribed) |  |
+| [dateAdded](ModIO.API.GetAllModEventsFilterFields.dateAdded) |  |
+| [eventType](ModIO.API.GetAllModEventsFilterFields.eventType) |  |
+| [id](ModIO.API.GetAllModEventsFilterFields.id) |  |
+| [isAuthenticatedUserSubscribed](ModIO.API.GetAllModEventsFilterFields.isAuthenticatedUserSubscribed) |  |
+| [isLatestEventOfType](ModIO.API.GetAllModEventsFilterFields.isLatestEventOfType) |  |
+| [modId](ModIO.API.GetAllModEventsFilterFields.modId) |  |
+| [userId](ModIO.API.GetAllModEventsFilterFields.userId) |  |

@@ -4,8 +4,11 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [nameId](UserProfile.nameId) | <para>Path for the user on mod.io. For example: <ulink url="https://mod.io/members/username-id-here">https://mod.io/members/username-id-here</ulink> Usually a simplified version of their username.</para> |
-| [dateOnline](UserProfile.dateOnline) | <para>Unix timestamp of date the user was last online.</para> |
-| [timezone](UserProfile.timezone) | <para>Timezone of the user, format is country/city.</para> |
-| [language](UserProfile.language) | <para>Users language preference. See localization for the supported languages.</para> |
-| [profileURL](UserProfile.profileURL) | <para>URL to the user's mod.io profile.</para> |
+| [avatarLocator](ModIO.UserProfile.avatarLocator) | Contains avatar data. |
+| [dateOnline](ModIO.UserProfile.dateOnline) | Unix timestamp of date the user was last online. |
+| [id](ModIO.UserProfile.id) | Unique id of the user. |
+| [language](ModIO.UserProfile.language) | Users language preference. See localization for the supported languages. |
+| [nameId](ModIO.UserProfile.nameId) | Path for the user on mod.io. For example: [https://mod.io/members/username-id-here](https://mod.io/members/username-id-here) Usually a simplified version of their username. |
+| [profileURL](ModIO.UserProfile.profileURL) | URL to the user's mod.io profile. |
+| [timezone](ModIO.UserProfile.timezone) | Timezone of the user, format is country/city. |
+| [username](ModIO.UserProfile.username) | Username of the user. |

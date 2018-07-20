@@ -4,15 +4,15 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [fileName](IconImageLocator.fileName) | <para>Icon filename including extension.</para> |
-| [original](IconImageLocator.original) | <para>summary&gt;URL to the small icon thumbnail.</para> |
-| [thumbnail_64x64](IconImageLocator.thumbnail_64x64) | <para>summary&gt;URL to the medium icon thumbnail.</para> |
-| [thumbnail_128x128](IconImageLocator.thumbnail_128x128) | <para>summary&gt;URL to the large icon thumbnail.</para> |
-| [thumbnail_256x256](IconImageLocator.thumbnail_256x256) |  |
+| [fileName](ModIO.IconImageLocator.fileName) | Icon filename including extension. |
+| [original](ModIO.IconImageLocator.original) | summary>URL to the small icon thumbnail. |
+| [thumbnail_128x128](ModIO.IconImageLocator.thumbnail_128x128) | summary>URL to the large icon thumbnail. |
+| [thumbnail_256x256](ModIO.IconImageLocator.thumbnail_256x256) |  |
+| [thumbnail_64x64](ModIO.IconImageLocator.thumbnail_64x64) | summary>URL to the medium icon thumbnail. |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GetFileName](IconImageLocator.GetFileName) |  |
-| [GetURL](IconImageLocator.GetURL) |  |
-| [GetSizeURL](IconImageLocator.GetSizeURL) |  |
+| [GetFileName](ModIO.IconImageLocator.GetFileName) |  |
+| [GetSizeURL](ModIO.IconImageLocator.GetSizeURL) |  |
+| [GetURL](ModIO.IconImageLocator.GetURL) |  |

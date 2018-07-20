@@ -4,16 +4,16 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [version](EditableModfile.version) |  |
-| [changelog](EditableModfile.changelog) |  |
-| [metadataBlob](EditableModfile.metadataBlob) |  |
+| [changelog](ModIO.EditableModfile.changelog) |  |
+| [metadataBlob](ModIO.EditableModfile.metadataBlob) |  |
+| [version](ModIO.EditableModfile.version) |  |
 
 # Static Methods
 | Name | Description |
 | - | - |
-| [CreateFromModfile](EditableModfile.CreateFromModfile) |  |
+| [CreateFromModfile](ModIO.EditableModfile.CreateFromModfile) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [ApplyBaseModfileChanges](EditableModfile.ApplyBaseModfileChanges) |  |
+| [ApplyBaseModfileChanges](ModIO.EditableModfile.ApplyBaseModfileChanges) |  |

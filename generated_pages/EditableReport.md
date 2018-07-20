@@ -4,13 +4,13 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [resourceType](EditableReport.resourceType) |  |
-| [resourceId](EditableReport.resourceId) |  |
-| [isDMCA](EditableReport.isDMCA) |  |
-| [name](EditableReport.name) |  |
-| [summary](EditableReport.summary) |  |
+| [isDMCA](ModIO.EditableReport.isDMCA) |  |
+| [name](ModIO.EditableReport.name) |  |
+| [resourceId](ModIO.EditableReport.resourceId) |  |
+| [resourceType](ModIO.EditableReport.resourceType) |  |
+| [summary](ModIO.EditableReport.summary) |  |
 
 # Static Methods
 | Name | Description |
 | - | - |
-| [ResourceTypeToAPIString](EditableReport.ResourceTypeToAPIString) |  |
+| [ResourceTypeToAPIString](ModIO.EditableReport.ResourceTypeToAPIString) |  |

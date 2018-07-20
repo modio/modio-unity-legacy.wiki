@@ -4,10 +4,10 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [minimum](MinimumFilter.minimum) |  |
-| [isInclusive](MinimumFilter.isInclusive) |  |
+| [isInclusive](ModIO.MinimumFilter.isInclusive) |  |
+| [minimum](ModIO.MinimumFilter.minimum) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GenerateFilterString](MinimumFilter.GenerateFilterString) |  |
+| [GenerateFilterString](ModIO.MinimumFilter.GenerateFilterString) |  |

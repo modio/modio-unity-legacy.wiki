@@ -4,10 +4,10 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [maximum](MaximumFilter.maximum) |  |
-| [isInclusive](MaximumFilter.isInclusive) |  |
+| [isInclusive](ModIO.MaximumFilter.isInclusive) |  |
+| [maximum](ModIO.MaximumFilter.maximum) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GenerateFilterString](MaximumFilter.GenerateFilterString) |  |
+| [GenerateFilterString](ModIO.MaximumFilter.GenerateFilterString) |  |

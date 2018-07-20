@@ -4,12 +4,12 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [min](RangeFilter.min) |  |
-| [isMinInclusive](RangeFilter.isMinInclusive) |  |
-| [max](RangeFilter.max) |  |
-| [isMaxInclusive](RangeFilter.isMaxInclusive) |  |
+| [isMaxInclusive](ModIO.RangeFilter.isMaxInclusive) |  |
+| [isMinInclusive](ModIO.RangeFilter.isMinInclusive) |  |
+| [max](ModIO.RangeFilter.max) |  |
+| [min](ModIO.RangeFilter.min) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GenerateFilterString](RangeFilter.GenerateFilterString) |  |
+| [GenerateFilterString](ModIO.RangeFilter.GenerateFilterString) |  |

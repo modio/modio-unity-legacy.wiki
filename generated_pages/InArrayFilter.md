@@ -4,9 +4,9 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [filterArray](InArrayFilter.filterArray) |  |
+| [filterArray](ModIO.InArrayFilter.filterArray) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GenerateFilterString](InArrayFilter.GenerateFilterString) |  |
+| [GenerateFilterString](ModIO.InArrayFilter.GenerateFilterString) |  |

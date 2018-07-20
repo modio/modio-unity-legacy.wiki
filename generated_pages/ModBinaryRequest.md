@@ -4,8 +4,14 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [modfile](ModBinaryRequest.modfile) |  |
-| [binaryFilePath](ModBinaryRequest.binaryFilePath) |  |
-| [isDone](ModBinaryRequest.isDone) |  |
-| [error](ModBinaryRequest.error) |  |
-| [webRequest](ModBinaryRequest.webRequest) |  |
+| [binaryFilePath](ModIO.ModBinaryRequest.binaryFilePath) |  |
+| [error](ModIO.ModBinaryRequest.error) |  |
+| [isDone](ModIO.ModBinaryRequest.isDone) |  |
+| [modfile](ModIO.ModBinaryRequest.modfile) |  |
+| [webRequest](ModIO.ModBinaryRequest.webRequest) |  |
+
+# Public Methods
+| Name | Description |
+| - | - |
+| [NotifyFailed](ModIO.ModBinaryRequest.NotifyFailed) |  |
+| [NotifySucceeded](ModIO.ModBinaryRequest.NotifySucceeded) |  |

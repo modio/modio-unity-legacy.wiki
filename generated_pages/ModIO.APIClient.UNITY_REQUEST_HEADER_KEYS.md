@@ -1,0 +1,4 @@
+# [APIClient](ModIO.APIClient).UNITY_REQUEST_HEADER_KEYS
+
+public string[] UNITY_REQUEST_HEADER_KEYS;
+

@@ -4,11 +4,11 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [key](MetadataKVP.key) | <para>The key of the key-value pair.</para> |
-| [value](MetadataKVP.value) | <para>The value of the key-value pair.</para> |
+| [key](ModIO.MetadataKVP.key) | The key of the key-value pair. |
+| [value](ModIO.MetadataKVP.value) | The value of the key-value pair. |
 
 # Static Methods
 | Name | Description |
 | - | - |
-| [ArrayToDictionary](MetadataKVP.ArrayToDictionary) |  |
-| [DictionaryToArray](MetadataKVP.DictionaryToArray) |  |
+| [ArrayToDictionary](ModIO.MetadataKVP.ArrayToDictionary) |  |
+| [DictionaryToArray](ModIO.MetadataKVP.DictionaryToArray) |  |

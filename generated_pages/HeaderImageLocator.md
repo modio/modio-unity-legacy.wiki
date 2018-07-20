@@ -4,11 +4,11 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [fileName](HeaderImageLocator.fileName) | <para>Header image filename including extension.</para> |
-| [url](HeaderImageLocator.url) | <para>URL to the full-sized header image.</para> |
+| [fileName](ModIO.HeaderImageLocator.fileName) | Header image filename including extension. |
+| [url](ModIO.HeaderImageLocator.url) | URL to the full-sized header image. |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GetFileName](HeaderImageLocator.GetFileName) |  |
-| [GetURL](HeaderImageLocator.GetURL) |  |
+| [GetFileName](ModIO.HeaderImageLocator.GetFileName) |  |
+| [GetURL](ModIO.HeaderImageLocator.GetURL) |  |

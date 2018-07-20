@@ -4,5 +4,5 @@ Placeholder Description
 # Constant Properties
 | Name | Description |
 | - | - |
-| [dateAdded](GetModTagsFilterFields.dateAdded) |  |
-| [tagName](GetModTagsFilterFields.tagName) |  |
+| [dateAdded](ModIO.API.GetModTagsFilterFields.dateAdded) |  |
+| [tagName](ModIO.API.GetModTagsFilterFields.tagName) |  |

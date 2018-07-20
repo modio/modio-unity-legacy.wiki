@@ -1,7 +1,12 @@
 # Description
 Placeholder Description
 
+# Properties
+| Name | Description |
+| - | - |
+| [metadata](ModIO.API.AddModKVPMetadataParameters.metadata) | [REQUIRED] Array containing one or more key value pairs where the the key and value are separated by a colon ':' (if the string contains multiple colons the split will occur on the first matched, i.e. pistol-dmg:800:400 will become key: pistol-dmg, value: 800:400).  |
+
 # Static Methods
 | Name | Description |
 | - | - |
-| [ConvertMetadataKVPsToAPIStrings](AddModKVPMetadataParameters.ConvertMetadataKVPsToAPIStrings) | <para>Takes an array of <ref refid="class_mod_i_o_1_1_metadata_k_v_p" kindref="compound">ModIO.MetadataKVP</ref> and produces an array of <ref refid="namespace_mod_i_o_1_1_a_p_i" kindref="compound">API</ref> recognized strings to be assigned to ModIO.AddModKVPMetadataParameters.metadata </para> |
+| [ConvertMetadataKVPsToAPIStrings](ModIO.API.AddModKVPMetadataParameters.ConvertMetadataKVPsToAPIStrings) | Takes an array of [[ModIO.MetadataKVP]] and produces an array of API recognized strings to be assigned to [[ModIO.AddModKVPMetadataParameters.metadata]]  |

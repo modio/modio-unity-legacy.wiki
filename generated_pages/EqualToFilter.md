@@ -4,9 +4,9 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [filterValue](EqualToFilter.filterValue) |  |
+| [filterValue](ModIO.EqualToFilter.filterValue) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GenerateFilterString](EqualToFilter.GenerateFilterString) |  |
+| [GenerateFilterString](ModIO.EqualToFilter.GenerateFilterString) |  |

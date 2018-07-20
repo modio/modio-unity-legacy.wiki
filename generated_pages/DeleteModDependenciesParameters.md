@@ -1,7 +1,7 @@
 # Description
 Placeholder Description
 
-# Public Methods
+# Properties
 | Name | Description |
 | - | - |
-| [DeleteModDependenciesParameters](DeleteModDependenciesParameters.DeleteModDependenciesParameters) |  |
+| [dependencies](ModIO.API.DeleteModDependenciesParameters.dependencies) |  |

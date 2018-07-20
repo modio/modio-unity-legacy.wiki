@@ -4,9 +4,9 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [likeValue](StringLikeFilter.likeValue) |  |
+| [likeValue](ModIO.StringLikeFilter.likeValue) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GenerateFilterString](StringLikeFilter.GenerateFilterString) |  |
+| [GenerateFilterString](ModIO.StringLikeFilter.GenerateFilterString) |  |

@@ -4,5 +4,5 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [modId](ModDependency.modId) | <para>Unique id of the mod that is the dependency. </para> |
-| [dateAdded](ModDependency.dateAdded) | <para>Unix timestamp of date the dependency was added. </para> |
+| [dateAdded](ModIO.ModDependency.dateAdded) | Unix timestamp of date the dependency was added.  |
+| [modId](ModIO.ModDependency.modId) | Unique id of the mod that is the dependency.  |

@@ -4,25 +4,26 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [id](ModProfile.id) | <para>Unique mod id. </para> |
-| [gameId](ModProfile.gameId) | <para>Unique game id. </para> |
-| [status](ModProfile.status) | <para>Status of the mod. See: <ulink url="https://docs.mod.io/#status-amp-visibility">Status and Visibility Documentation</ulink></para> |
-| [visibility](ModProfile.visibility) | <para>Visibility of the mod. See: <ulink url="https://docs.mod.io/#status-amp-visibility">Status and Visibility Documentation</ulink></para> |
-| [submittedBy](ModProfile.submittedBy) | <para>Contains user data. </para> |
-| [dateAdded](ModProfile.dateAdded) | <para>Unix timestamp of date mod was registered. </para> |
-| [dateUpdated](ModProfile.dateUpdated) | <para>Unix timestamp of date mod was updated. </para> |
-| [dateLive](ModProfile.dateLive) | <para>Unix timestamp of date mod was set live. </para> |
-| [contentWarnings](ModProfile.contentWarnings) | <para>Maturity options flagged by the mod developer, this is only relevant if the parent game allows mods to be labelled as mature. </para> |
-| [logoLocator](ModProfile.logoLocator) | <para>Contains logo data. </para> |
-| [homepageURL](ModProfile.homepageURL) | <para>Official homepage of the mod. </para> |
-| [name](ModProfile.name) | <para>Name of the mod. </para> |
-| [nameId](ModProfile.nameId) | <para>Path for the mod on mod.io. For example: <ulink url="https://gamename.mod.io/mod-name-id-here">https://gamename.mod.io/mod-name-id-here</ulink></para> |
-| [summary](ModProfile.summary) | <para>Summary of the mod. </para> |
-| [description](ModProfile.description) | <para>Detailed description of the mod which allows HTML. </para> |
-| [metadataBlob](ModProfile.metadataBlob) | <para>Metadata stored by the game developer. </para> |
-| [profileURL](ModProfile.profileURL) | <para>URL to the mod's mod.io profile. </para> |
-| [activeBuild](ModProfile.activeBuild) | <para>Contains modfile data. </para> |
-| [media](ModProfile.media) | <para>Contains mod media data. </para> |
-| [ratingSummary](ModProfile.ratingSummary) | <para>Contains ratings summary. </para> |
-| [metadataKVPs](ModProfile.metadataKVPs) | <para>Contains key-value metadata. </para> |
-| [tags](ModProfile.tags) | <para>Contains mod tag data. </para> |
+| [activeBuild](ModIO.ModProfile.activeBuild) | Contains modfile data.  |
+| [contentWarnings](ModIO.ModProfile.contentWarnings) | Maturity options flagged by the mod developer, this is only relevant if the parent game allows mods to be labelled as mature.  |
+| [dateAdded](ModIO.ModProfile.dateAdded) | Unix timestamp of date mod was registered.  |
+| [dateLive](ModIO.ModProfile.dateLive) | Unix timestamp of date mod was set live.  |
+| [dateUpdated](ModIO.ModProfile.dateUpdated) | Unix timestamp of date mod was updated.  |
+| [description](ModIO.ModProfile.description) | Detailed description of the mod which allows HTML.  |
+| [gameId](ModIO.ModProfile.gameId) | Unique game id.  |
+| [homepageURL](ModIO.ModProfile.homepageURL) | Official homepage of the mod.  |
+| [id](ModIO.ModProfile.id) | Unique mod id.  |
+| [logoLocator](ModIO.ModProfile.logoLocator) | Contains logo data.  |
+| [media](ModIO.ModProfile.media) | Contains mod media data.  |
+| [metadataBlob](ModIO.ModProfile.metadataBlob) | Metadata stored by the game developer.  |
+| [metadataKVPs](ModIO.ModProfile.metadataKVPs) | Contains key-value metadata.  |
+| [name](ModIO.ModProfile.name) | Name of the mod.  |
+| [nameId](ModIO.ModProfile.nameId) | Path for the mod on mod.io. For example: [https://gamename.mod.io/mod-name-id-here](https://gamename.mod.io/mod-name-id-here) |
+| [profileURL](ModIO.ModProfile.profileURL) | URL to the mod's mod.io profile.  |
+| [ratingSummary](ModIO.ModProfile.ratingSummary) | Contains ratings summary.  |
+| [status](ModIO.ModProfile.status) | Status of the mod. See: [Status and Visibility Documentation](https://docs.mod.io/#status-amp-visibility) |
+| [submittedBy](ModIO.ModProfile.submittedBy) | Contains user data.  |
+| [summary](ModIO.ModProfile.summary) | Summary of the mod.  |
+| [tagNames](ModIO.ModProfile.tagNames) |  |
+| [tags](ModIO.ModProfile.tags) | Contains mod tag data.  |
+| [visibility](ModIO.ModProfile.visibility) | Visibility of the mod. See: [Status and Visibility Documentation](https://docs.mod.io/#status-amp-visibility) |

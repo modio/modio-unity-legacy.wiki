@@ -4,12 +4,12 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [key](BinaryDataParameter.key) |  |
-| [fileName](BinaryDataParameter.fileName) |  |
-| [mimeType](BinaryDataParameter.mimeType) |  |
-| [contents](BinaryDataParameter.contents) |  |
+| [contents](ModIO.API.BinaryDataParameter.contents) |  |
+| [fileName](ModIO.API.BinaryDataParameter.fileName) |  |
+| [key](ModIO.API.BinaryDataParameter.key) |  |
+| [mimeType](ModIO.API.BinaryDataParameter.mimeType) |  |
 
 # Static Methods
 | Name | Description |
 | - | - |
-| [Create](BinaryDataParameter.Create) |  |
+| [Create](ModIO.API.BinaryDataParameter.Create) |  |

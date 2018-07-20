@@ -4,27 +4,27 @@ Placeholder Description
 # Properties
 | Name | Description |
 | - | - |
-| [status](EditableModProfile.status) |  |
-| [visibility](EditableModProfile.visibility) |  |
-| [name](EditableModProfile.name) |  |
-| [nameId](EditableModProfile.nameId) |  |
-| [summary](EditableModProfile.summary) |  |
-| [description](EditableModProfile.description) |  |
-| [homepageURL](EditableModProfile.homepageURL) |  |
-| [tags](EditableModProfile.tags) |  |
-| [metadataBlob](EditableModProfile.metadataBlob) |  |
-| [metadataKVPs](EditableModProfile.metadataKVPs) |  |
-| [logoLocator](EditableModProfile.logoLocator) |  |
-| [youtubeURLs](EditableModProfile.youtubeURLs) |  |
-| [sketchfabURLs](EditableModProfile.sketchfabURLs) |  |
-| [galleryImageLocators](EditableModProfile.galleryImageLocators) |  |
+| [description](ModIO.EditableModProfile.description) |  |
+| [galleryImageLocators](ModIO.EditableModProfile.galleryImageLocators) |  |
+| [homepageURL](ModIO.EditableModProfile.homepageURL) |  |
+| [logoLocator](ModIO.EditableModProfile.logoLocator) |  |
+| [metadataBlob](ModIO.EditableModProfile.metadataBlob) |  |
+| [metadataKVPs](ModIO.EditableModProfile.metadataKVPs) |  |
+| [name](ModIO.EditableModProfile.name) |  |
+| [nameId](ModIO.EditableModProfile.nameId) |  |
+| [sketchfabURLs](ModIO.EditableModProfile.sketchfabURLs) |  |
+| [status](ModIO.EditableModProfile.status) |  |
+| [summary](ModIO.EditableModProfile.summary) |  |
+| [tags](ModIO.EditableModProfile.tags) |  |
+| [visibility](ModIO.EditableModProfile.visibility) |  |
+| [youtubeURLs](ModIO.EditableModProfile.youtubeURLs) |  |
 
 # Static Methods
 | Name | Description |
 | - | - |
-| [CreateFromProfile](EditableModProfile.CreateFromProfile) |  |
+| [CreateFromProfile](ModIO.EditableModProfile.CreateFromProfile) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [ApplyBaseProfileChanges](EditableModProfile.ApplyBaseProfileChanges) |  |
+| [ApplyBaseProfileChanges](ModIO.EditableModProfile.ApplyBaseProfileChanges) |  |
