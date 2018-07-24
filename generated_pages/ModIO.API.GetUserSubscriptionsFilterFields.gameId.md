@@ -1,4 +1,4 @@
 # [GetUserSubscriptionsFilterFields](ModIO.API.GetUserSubscriptionsFilterFields).gameId
 
-public string gameId;
+public const string gameId;
 

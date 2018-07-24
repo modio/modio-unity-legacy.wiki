@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).GenerateModGalleryImageDirectoryPath
 
-public string GenerateModGalleryImageDirectoryPath;
+public static string GenerateModGalleryImageDirectoryPath(int modId);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |

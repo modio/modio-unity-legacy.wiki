@@ -1,4 +1,4 @@
 # [APIClient](ModIO.APIClient).gameId
 
-public int gameId;
+public static int gameId;
 

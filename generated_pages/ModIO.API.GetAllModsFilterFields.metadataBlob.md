@@ -1,4 +1,4 @@
 # [GetAllModsFilterFields](ModIO.API.GetAllModsFilterFields).metadataBlob
 
-public string metadataBlob;
+public const string metadataBlob;
 

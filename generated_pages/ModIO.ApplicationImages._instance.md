@@ -1,4 +1,4 @@
 # [ApplicationImages](ModIO.ApplicationImages)._instance
 
-private [ApplicationImages](ModIO.ApplicationImages) _instance;
+private static [ApplicationImages](ModIO.ApplicationImages) _instance;
 

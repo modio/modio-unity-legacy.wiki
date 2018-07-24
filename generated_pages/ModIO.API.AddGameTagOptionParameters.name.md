@@ -1,6 +1,6 @@
 # [AddGameTagOptionParameters](ModIO.API.AddGameTagOptionParameters).name
 
-public string name;
+public string name { public set; }
 
 ## Description
 

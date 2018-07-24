@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).LoadAuthenticatedUserMods
 
-public List[int] LoadAuthenticatedUserMods;
+public static List[int] LoadAuthenticatedUserMods();
 

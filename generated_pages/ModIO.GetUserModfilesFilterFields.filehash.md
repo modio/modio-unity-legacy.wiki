@@ -1,4 +1,4 @@
 # [GetUserModfilesFilterFields](ModIO.GetUserModfilesFilterFields).filehash
 
-public string filehash;
+public const string filehash;
 

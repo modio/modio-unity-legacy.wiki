@@ -1,7 +1,9 @@
 # AddModDependenciesParameters
 
 class in ModIO.API
+
 inherits from: [RequestParameters](ModIO.API.RequestParameters)
+
 
 # Properties
 | Name | Description |

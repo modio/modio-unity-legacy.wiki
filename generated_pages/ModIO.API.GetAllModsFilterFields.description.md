@@ -1,4 +1,4 @@
 # [GetAllModsFilterFields](ModIO.API.GetAllModsFilterFields).description
 
-public string description;
+public const string description;
 

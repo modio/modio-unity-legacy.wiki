@@ -1,4 +1,4 @@
 # [GetAllModfilesFilterFields](ModIO.API.GetAllModfilesFilterFields).changelog
 
-public string changelog;
+public const string changelog;
 

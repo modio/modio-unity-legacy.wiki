@@ -1,4 +1,4 @@
 # [WebRequestError](ModIO.WebRequestError).ToUnityDebugString
 
-public string ToUnityDebugString;
+public string ToUnityDebugString();
 

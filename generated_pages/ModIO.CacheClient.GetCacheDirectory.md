@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).GetCacheDirectory
 
-public string GetCacheDirectory;
+public static string GetCacheDirectory();
 

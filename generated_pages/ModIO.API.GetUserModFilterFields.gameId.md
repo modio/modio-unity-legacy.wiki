@@ -1,4 +1,4 @@
 # [GetUserModFilterFields](ModIO.API.GetUserModFilterFields).gameId
 
-public string gameId;
+public const string gameId;
 

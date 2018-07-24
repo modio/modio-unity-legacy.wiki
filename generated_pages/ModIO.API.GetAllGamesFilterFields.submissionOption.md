@@ -1,4 +1,4 @@
 # [GetAllGamesFilterFields](ModIO.API.GetAllGamesFilterFields).submissionOption
 
-public string submissionOption;
+public const string submissionOption;
 

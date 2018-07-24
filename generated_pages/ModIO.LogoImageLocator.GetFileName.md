@@ -1,4 +1,4 @@
 # [LogoImageLocator](ModIO.LogoImageLocator).GetFileName
 
-public string GetFileName;
+public string GetFileName();
 

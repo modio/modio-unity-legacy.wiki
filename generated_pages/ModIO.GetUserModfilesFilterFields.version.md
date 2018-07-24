@@ -1,4 +1,4 @@
 # [GetUserModfilesFilterFields](ModIO.GetUserModfilesFilterFields).version
 
-public string version;
+public const string version;
 

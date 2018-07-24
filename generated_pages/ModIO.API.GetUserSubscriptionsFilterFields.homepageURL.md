@@ -1,4 +1,4 @@
 # [GetUserSubscriptionsFilterFields](ModIO.API.GetUserSubscriptionsFilterFields).homepageURL
 
-public string homepageURL;
+public const string homepageURL;
 

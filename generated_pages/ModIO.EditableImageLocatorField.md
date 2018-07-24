@@ -1,8 +1,11 @@
 # EditableImageLocatorField
 
 class in ModIO
+
 inherits from: [EditableField](ModIO.EditableField)[ImageLocatorData]
+
 implements interfaces: [IImageLocator](ModIO.IImageLocator)
+
 
 # Public Methods
 | Name | Description |

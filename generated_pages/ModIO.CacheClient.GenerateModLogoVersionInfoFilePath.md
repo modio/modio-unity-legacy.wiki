@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).GenerateModLogoVersionInfoFilePath
 
-public string GenerateModLogoVersionInfoFilePath;
+public static string GenerateModLogoVersionInfoFilePath(int modId);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |

@@ -1,4 +1,4 @@
 # [GetUserSubscriptionsFilterFields](ModIO.API.GetUserSubscriptionsFilterFields).rating
 
-public string rating;
+public const string rating;
 

@@ -1,4 +1,4 @@
 # [GetUserModFilterFields](ModIO.API.GetUserModFilterFields).rating
 
-public string rating;
+public const string rating;
 

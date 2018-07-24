@@ -1,4 +1,4 @@
 # [GetAllGamesFilterFields](ModIO.API.GetAllGamesFilterFields).dateUpdated
 
-public string dateUpdated;
+public const string dateUpdated;
 

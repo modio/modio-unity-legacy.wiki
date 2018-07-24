@@ -1,4 +1,4 @@
 # [ServerTimeStamp](ModIO.ServerTimeStamp).Now
 
-public int Now;
+public static int Now { public get; }
 

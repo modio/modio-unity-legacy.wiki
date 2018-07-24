@@ -1,4 +1,4 @@
 # [GetUserSubscriptionsFilterFields](ModIO.API.GetUserSubscriptionsFilterFields).summary
 
-public string summary;
+public const string summary;
 

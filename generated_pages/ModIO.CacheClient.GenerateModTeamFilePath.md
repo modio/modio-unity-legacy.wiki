@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).GenerateModTeamFilePath
 
-public string GenerateModTeamFilePath;
+public static string GenerateModTeamFilePath(int modId);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |

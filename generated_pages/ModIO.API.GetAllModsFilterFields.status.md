@@ -1,4 +1,4 @@
 # [GetAllModsFilterFields](ModIO.API.GetAllModsFilterFields).status
 
-public string status;
+public const string status;
 

@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).userFilePath
 
-public string userFilePath;
+public static string userFilePath { public get; }
 

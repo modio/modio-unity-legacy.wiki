@@ -1,4 +1,10 @@
 # [CacheClient](ModIO.CacheClient).LoadModBinaryZip
 
-public byte[] LoadModBinaryZip;
+public static byte[] LoadModBinaryZip(int modId, int modfileId);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |
+| modfileId |  |

@@ -1,4 +1,4 @@
 # [GetAllGamesFilterFields](ModIO.API.GetAllGamesFilterFields).matureContentPermission
 
-public string matureContentPermission;
+public const string matureContentPermission;
 

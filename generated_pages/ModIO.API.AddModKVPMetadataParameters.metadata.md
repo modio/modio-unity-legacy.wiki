@@ -1,6 +1,6 @@
 # [AddModKVPMetadataParameters](ModIO.API.AddModKVPMetadataParameters).metadata
 
-public string[] metadata;
+public string[] metadata { public set; }
 
 ## Description
 

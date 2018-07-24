@@ -1,4 +1,4 @@
 # [AvatarImageLocator](ModIO.AvatarImageLocator).GetURL
 
-public string GetURL;
+public string GetURL();
 

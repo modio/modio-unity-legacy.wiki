@@ -1,4 +1,4 @@
 # [GetAllModfilesFilterFields](ModIO.API.GetAllModfilesFilterFields).fileSize
 
-public string fileSize;
+public const string fileSize;
 

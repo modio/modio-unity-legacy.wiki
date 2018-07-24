@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).SaveUserProfile
 
-public void SaveUserProfile;
+public static void SaveUserProfile([UserProfile](ModIO.UserProfile) userProfile);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| userProfile |  |

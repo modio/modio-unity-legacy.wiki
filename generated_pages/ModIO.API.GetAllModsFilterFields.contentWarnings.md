@@ -1,4 +1,4 @@
 # [GetAllModsFilterFields](ModIO.API.GetAllModsFilterFields).contentWarnings
 
-public string contentWarnings;
+public const string contentWarnings;
 

@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).SaveAuthenticatedUserSubscriptions
 
-public void SaveAuthenticatedUserSubscriptions;
+public static void SaveAuthenticatedUserSubscriptions(List[int] subscribedModIds);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| subscribedModIds |  |

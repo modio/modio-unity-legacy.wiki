@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).DeleteAuthenticatedUser
 
-public void DeleteAuthenticatedUser;
+public static void DeleteAuthenticatedUser();
 

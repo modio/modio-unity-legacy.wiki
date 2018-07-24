@@ -1,4 +1,4 @@
 # [GetUserModFilterFields](ModIO.API.GetUserModFilterFields).dateAdded
 
-public string dateAdded;
+public const string dateAdded;
 

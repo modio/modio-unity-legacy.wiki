@@ -1,4 +1,4 @@
 # [APIClient](ModIO.APIClient).userAuthorizationToken
 
-public string userAuthorizationToken;
+public static string userAuthorizationToken;
 

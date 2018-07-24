@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).API_VERSION
 
-public string API_VERSION;
+public const string API_VERSION;
 
 ## Description
 

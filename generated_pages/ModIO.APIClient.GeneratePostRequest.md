@@ -1,4 +1,11 @@
 # [APIClient](ModIO.APIClient).GeneratePostRequest
 
-public UnityWebRequest GeneratePostRequest;
+public static UnityWebRequest GeneratePostRequest(string endpointURL, [StringValueParameter](ModIO.API.StringValueParameter) valueFields, [BinaryDataParameter](ModIO.API.BinaryDataParameter) dataFields);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| endpointURL |  |
+| valueFields |  |
+| dataFields |  |

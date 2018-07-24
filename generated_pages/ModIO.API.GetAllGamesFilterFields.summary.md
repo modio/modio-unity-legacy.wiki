@@ -1,4 +1,4 @@
 # [GetAllGamesFilterFields](ModIO.API.GetAllGamesFilterFields).summary
 
-public string summary;
+public const string summary;
 

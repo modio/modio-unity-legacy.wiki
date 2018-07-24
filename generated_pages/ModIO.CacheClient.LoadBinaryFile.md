@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).LoadBinaryFile
 
-public byte[] LoadBinaryFile;
+public static byte[] LoadBinaryFile(string filePath);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| filePath |  |

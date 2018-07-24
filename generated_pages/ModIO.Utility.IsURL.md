@@ -1,4 +1,9 @@
 # [Utility](ModIO.Utility).IsURL
 
-public bool IsURL;
+public static bool IsURL(string toCheck);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| toCheck |  |

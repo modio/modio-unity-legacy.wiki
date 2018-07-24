@@ -1,7 +1,9 @@
 # IconImageLocator
 
 class in ModIO
+
 implements interfaces: [IMultiSizeImageLocator](ModIO.IMultiSizeImageLocator)[IconSize]
+
 
 # Public Methods
 | Name | Description |

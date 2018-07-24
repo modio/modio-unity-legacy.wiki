@@ -1,6 +1,6 @@
 # [DeleteModKVPMetadataParameters](ModIO.API.DeleteModKVPMetadataParameters).metadataKeys
 
-public string[] metadataKeys;
+public string[] metadataKeys { public set; }
 
 ## Description
 

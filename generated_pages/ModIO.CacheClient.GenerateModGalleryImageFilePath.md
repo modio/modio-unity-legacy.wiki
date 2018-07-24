@@ -1,4 +1,11 @@
 # [CacheClient](ModIO.CacheClient).GenerateModGalleryImageFilePath
 
-public string GenerateModGalleryImageFilePath;
+public static string GenerateModGalleryImageFilePath(int modId, string imageFileName, [ModGalleryImageSize](ModIO.ModGalleryImageSize) size);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |
+| imageFileName |  |
+| size |  |

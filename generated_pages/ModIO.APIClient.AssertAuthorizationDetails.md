@@ -1,4 +1,9 @@
 # [APIClient](ModIO.APIClient).AssertAuthorizationDetails
 
-private bool AssertAuthorizationDetails;
+private static bool AssertAuthorizationDetails(bool isUserTokenRequired);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| isUserTokenRequired |  |

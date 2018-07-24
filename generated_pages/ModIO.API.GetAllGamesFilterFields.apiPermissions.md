@@ -1,4 +1,4 @@
 # [GetAllGamesFilterFields](ModIO.API.GetAllGamesFilterFields).apiPermissions
 
-public string apiPermissions;
+public const string apiPermissions;
 

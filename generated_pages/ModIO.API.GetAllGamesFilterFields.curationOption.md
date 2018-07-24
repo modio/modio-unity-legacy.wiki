@@ -1,4 +1,4 @@
 # [GetAllGamesFilterFields](ModIO.API.GetAllGamesFilterFields).curationOption
 
-public string curationOption;
+public const string curationOption;
 

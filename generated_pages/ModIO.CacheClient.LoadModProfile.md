@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).LoadModProfile
 
-public [ModProfile](ModIO.ModProfile) LoadModProfile;
+public static [ModProfile](ModIO.ModProfile) LoadModProfile(int modId);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |

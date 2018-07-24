@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).CacheClient
 
-private static CacheClient;
+private static static CacheClient();
 

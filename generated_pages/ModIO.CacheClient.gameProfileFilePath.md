@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).gameProfileFilePath
 
-public string gameProfileFilePath;
+public static string gameProfileFilePath { public get; }
 

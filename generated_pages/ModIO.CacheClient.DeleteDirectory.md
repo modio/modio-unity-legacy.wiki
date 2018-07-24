@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).DeleteDirectory
 
-public void DeleteDirectory;
+public static void DeleteDirectory(string directoryPath);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| directoryPath |  |

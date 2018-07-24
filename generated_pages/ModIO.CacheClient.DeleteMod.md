@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).DeleteMod
 
-public void DeleteMod;
+public static void DeleteMod(int modId);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |

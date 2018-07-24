@@ -1,4 +1,4 @@
 # [GetAllGamesFilterFields](ModIO.API.GetAllGamesFilterFields).instructionsURL
 
-public string instructionsURL;
+public const string instructionsURL;
 

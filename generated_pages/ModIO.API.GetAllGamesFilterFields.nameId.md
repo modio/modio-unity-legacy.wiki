@@ -1,4 +1,4 @@
 # [GetAllGamesFilterFields](ModIO.API.GetAllGamesFilterFields).nameId
 
-public string nameId;
+public const string nameId;
 

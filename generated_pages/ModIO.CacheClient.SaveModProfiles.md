@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).SaveModProfiles
 
-public void SaveModProfiles;
+public static void SaveModProfiles(IEnumerable[[ModProfile](ModIO.ModProfile)] modProfiles);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modProfiles |  |

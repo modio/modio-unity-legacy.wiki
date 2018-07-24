@@ -1,4 +1,9 @@
 # [EditableReport](ModIO.EditableReport).ResourceTypeToAPIString
 
-public string ResourceTypeToAPIString;
+public static string ResourceTypeToAPIString([ReportedResourceType](ModIO.ReportedResourceType) resourceType);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| resourceType |  |

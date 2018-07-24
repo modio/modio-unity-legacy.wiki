@@ -1,4 +1,4 @@
 # [GetAllUsersFilterFields](ModIO.API.GetAllUsersFilterFields).timezone
 
-public string timezone;
+public const string timezone;
 

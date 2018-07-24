@@ -1,4 +1,4 @@
 # [EditableImageLocatorField](ModIO.EditableImageLocatorField).GetURL
 
-public string GetURL;
+public string GetURL();
 

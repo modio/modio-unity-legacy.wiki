@@ -1,4 +1,4 @@
 # [GetUserSubscriptionsFilterFields](ModIO.API.GetUserSubscriptionsFilterFields).subscribers
 
-public string subscribers;
+public const string subscribers;
 

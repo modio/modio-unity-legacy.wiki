@@ -1,4 +1,4 @@
 # [ModBinaryRequest](ModIO.ModBinaryRequest).NotifySucceeded
 
-_unknown_ void NotifySucceeded;
+internal void NotifySucceeded();
 

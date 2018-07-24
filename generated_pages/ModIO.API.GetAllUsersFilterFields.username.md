@@ -1,4 +1,4 @@
 # [GetAllUsersFilterFields](ModIO.API.GetAllUsersFilterFields).username
 
-public string username;
+public const string username;
 

@@ -1,4 +1,4 @@
 # [GetModTagsFilterFields](ModIO.API.GetModTagsFilterFields).tagName
 
-public string tagName;
+public const string tagName;
 

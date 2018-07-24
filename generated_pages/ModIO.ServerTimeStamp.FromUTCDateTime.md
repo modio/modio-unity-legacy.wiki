@@ -1,4 +1,9 @@
 # [ServerTimeStamp](ModIO.ServerTimeStamp).FromUTCDateTime
 
-public int FromUTCDateTime;
+public static int FromUTCDateTime(DateTime utcDateTime);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| utcDateTime |  |

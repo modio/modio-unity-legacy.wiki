@@ -1,6 +1,6 @@
 # [ResponseArray](ModIO.API.ResponseArray).Items
 
-public T[] Items;
+public T[] Items { public get; }
 
 ## Description
 

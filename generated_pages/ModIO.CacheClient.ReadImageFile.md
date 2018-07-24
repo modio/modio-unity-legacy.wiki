@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).ReadImageFile
 
-public Texture2D ReadImageFile;
+public static Texture2D ReadImageFile(string filePath);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| filePath |  |

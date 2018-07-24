@@ -1,4 +1,4 @@
 # [GetAllUsersFilterFields](ModIO.API.GetAllUsersFilterFields).languageCode
 
-public string languageCode;
+public const string languageCode;
 

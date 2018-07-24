@@ -1,4 +1,4 @@
 # [GetUserModfilesFilterFields](ModIO.GetUserModfilesFilterFields).modId
 
-public string modId;
+public const string modId;
 

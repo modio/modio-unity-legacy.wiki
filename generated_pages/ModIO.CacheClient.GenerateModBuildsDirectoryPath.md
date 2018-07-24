@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).GenerateModBuildsDirectoryPath
 
-public string GenerateModBuildsDirectoryPath;
+public static string GenerateModBuildsDirectoryPath(int modId);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |

@@ -1,4 +1,4 @@
 # [GetUserModFilterFields](ModIO.API.GetUserModFilterFields).summary
 
-public string summary;
+public const string summary;
 

@@ -1,4 +1,4 @@
 # [GetUserModFilterFields](ModIO.API.GetUserModFilterFields).downloads
 
-public string downloads;
+public const string downloads;
 

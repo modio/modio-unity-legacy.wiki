@@ -1,4 +1,4 @@
 # [GetUserModfilesFilterFields](ModIO.GetUserModfilesFilterFields).filename
 
-public string filename;
+public const string filename;
 

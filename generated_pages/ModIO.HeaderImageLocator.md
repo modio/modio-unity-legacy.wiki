@@ -1,7 +1,9 @@
 # HeaderImageLocator
 
 class in ModIO
+
 implements interfaces: [IImageLocator](ModIO.IImageLocator)
+
 
 # Public Methods
 | Name | Description |

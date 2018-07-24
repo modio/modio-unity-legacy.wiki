@@ -1,4 +1,10 @@
 # [CacheClient](ModIO.CacheClient).GenerateModBinaryZipFilePath
 
-public string GenerateModBinaryZipFilePath;
+public static string GenerateModBinaryZipFilePath(int modId, int modfileId);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |
+| modfileId |  |

@@ -1,4 +1,4 @@
 # [GetUserModFilterFields](ModIO.API.GetUserModFilterFields).submittedByUserId
 
-public string submittedByUserId;
+public const string submittedByUserId;
 

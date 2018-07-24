@@ -1,4 +1,4 @@
 # [GetAllModCommentsFilterFields](ModIO.API.GetAllModCommentsFilterFields).replyPosition
 
-public string replyPosition;
+public const string replyPosition;
 

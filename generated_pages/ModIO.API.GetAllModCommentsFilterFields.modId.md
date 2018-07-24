@@ -1,4 +1,4 @@
 # [GetAllModCommentsFilterFields](ModIO.API.GetAllModCommentsFilterFields).modId
 
-public string modId;
+public const string modId;
 

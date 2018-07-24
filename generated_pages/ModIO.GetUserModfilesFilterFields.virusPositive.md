@@ -1,4 +1,4 @@
 # [GetUserModfilesFilterFields](ModIO.GetUserModfilesFilterFields).virusPositive
 
-public string virusPositive;
+public const string virusPositive;
 

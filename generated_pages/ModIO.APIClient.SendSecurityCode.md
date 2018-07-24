@@ -1,4 +1,11 @@
 # [APIClient](ModIO.APIClient).SendSecurityCode
 
-public void SendSecurityCode;
+public static void SendSecurityCode(string emailAddress, Action[[APIMessage](ModIO.APIMessage)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| emailAddress |  |
+| successCallback |  |
+| errorCallback |  |

@@ -1,4 +1,4 @@
 # [GetAllModfilesFilterFields](ModIO.API.GetAllModfilesFilterFields).version
 
-public string version;
+public const string version;
 

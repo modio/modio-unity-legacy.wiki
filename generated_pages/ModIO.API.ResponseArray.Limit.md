@@ -1,6 +1,6 @@
 # [ResponseArray](ModIO.API.ResponseArray).Limit
 
-public int Limit;
+public int Limit { public get; }
 
 ## Description
 

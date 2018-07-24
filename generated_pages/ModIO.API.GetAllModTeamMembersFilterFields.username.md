@@ -1,4 +1,4 @@
 # [GetAllModTeamMembersFilterFields](ModIO.API.GetAllModTeamMembersFilterFields).username
 
-public string username;
+public const string username;
 

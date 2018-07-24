@@ -1,4 +1,9 @@
 # [WebRequestError](ModIO.WebRequestError).LogAsWarning
 
-public void LogAsWarning;
+public static void LogAsWarning([WebRequestError](ModIO.WebRequestError) error);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| error |  |

@@ -1,4 +1,4 @@
 # [RequestFilter](ModIO.RequestFilter).GenerateFilterString
 
-public string GenerateFilterString;
+public string GenerateFilterString();
 

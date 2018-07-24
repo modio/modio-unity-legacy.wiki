@@ -1,4 +1,12 @@
 # [APIClient](ModIO.APIClient).GetModComment
 
-public void GetModComment;
+public static void GetModComment(int modId, int commentId, Action[[ModComment](ModIO.ModComment)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |
+| commentId |  |
+| successCallback |  |
+| errorCallback |  |

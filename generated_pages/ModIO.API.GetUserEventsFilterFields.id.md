@@ -1,4 +1,4 @@
 # [GetUserEventsFilterFields](ModIO.API.GetUserEventsFilterFields).id
 
-public string id;
+public const string id;
 

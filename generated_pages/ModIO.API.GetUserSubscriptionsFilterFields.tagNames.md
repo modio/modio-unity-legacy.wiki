@@ -1,4 +1,4 @@
 # [GetUserSubscriptionsFilterFields](ModIO.API.GetUserSubscriptionsFilterFields).tagNames
 
-public string tagNames;
+public const string tagNames;
 

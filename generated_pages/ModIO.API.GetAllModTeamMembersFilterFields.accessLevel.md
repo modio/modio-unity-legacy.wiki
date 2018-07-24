@@ -1,4 +1,4 @@
 # [GetAllModTeamMembersFilterFields](ModIO.API.GetAllModTeamMembersFilterFields).accessLevel
 
-public string accessLevel;
+public const string accessLevel;
 

@@ -1,4 +1,9 @@
 # [BitwiseAndFilter](ModIO.BitwiseAndFilter).GenerateFilterString
 
-public string GenerateFilterString;
+public string GenerateFilterString(string fieldName);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| fieldName |  |

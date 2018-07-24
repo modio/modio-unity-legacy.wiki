@@ -1,6 +1,6 @@
 # [ResponseArray](ModIO.API.ResponseArray).Count
 
-public int Count;
+public int Count { public get; }
 
 ## Description
 

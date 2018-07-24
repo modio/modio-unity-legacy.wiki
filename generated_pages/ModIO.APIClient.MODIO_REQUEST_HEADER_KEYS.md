@@ -1,4 +1,4 @@
 # [APIClient](ModIO.APIClient).MODIO_REQUEST_HEADER_KEYS
 
-public string[] MODIO_REQUEST_HEADER_KEYS;
+public const string[] MODIO_REQUEST_HEADER_KEYS;
 

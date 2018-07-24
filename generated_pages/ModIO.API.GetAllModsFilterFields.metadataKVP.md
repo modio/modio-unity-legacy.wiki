@@ -1,4 +1,4 @@
 # [GetAllModsFilterFields](ModIO.API.GetAllModsFilterFields).metadataKVP
 
-public string metadataKVP;
+public const string metadataKVP;
 

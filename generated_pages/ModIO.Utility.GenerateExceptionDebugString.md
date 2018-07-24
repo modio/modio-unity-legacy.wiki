@@ -1,4 +1,9 @@
 # [Utility](ModIO.Utility).GenerateExceptionDebugString
 
-public string GenerateExceptionDebugString;
+public static string GenerateExceptionDebugString(Exception e);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| e |  |

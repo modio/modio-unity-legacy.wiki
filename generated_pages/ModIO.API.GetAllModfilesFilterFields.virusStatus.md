@@ -1,4 +1,4 @@
 # [GetAllModfilesFilterFields](ModIO.API.GetAllModfilesFilterFields).virusStatus
 
-public string virusStatus;
+public const string virusStatus;
 

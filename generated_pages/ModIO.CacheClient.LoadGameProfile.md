@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).LoadGameProfile
 
-public [GameProfile](ModIO.GameProfile) LoadGameProfile;
+public static [GameProfile](ModIO.GameProfile) LoadGameProfile();
 

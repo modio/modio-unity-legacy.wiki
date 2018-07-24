@@ -1,4 +1,4 @@
 # [APIClient](ModIO.APIClient).gameAPIKey
 
-public string gameAPIKey;
+public static string gameAPIKey;
 

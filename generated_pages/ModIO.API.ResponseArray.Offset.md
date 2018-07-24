@@ -1,6 +1,6 @@
 # [ResponseArray](ModIO.API.ResponseArray).Offset
 
-public int Offset;
+public int Offset { public get; }
 
 ## Description
 

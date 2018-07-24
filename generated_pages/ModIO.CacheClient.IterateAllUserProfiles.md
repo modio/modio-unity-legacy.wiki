@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).IterateAllUserProfiles
 
-public IEnumerable[[UserProfileStub](ModIO.UserProfileStub)] IterateAllUserProfiles;
+public static IEnumerable[[UserProfileStub](ModIO.UserProfileStub)] IterateAllUserProfiles();
 

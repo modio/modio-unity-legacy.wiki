@@ -1,4 +1,9 @@
 # [CacheClient](ModIO.CacheClient).DeleteUserProfile
 
-public void DeleteUserProfile;
+public static void DeleteUserProfile(int userId);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| userId |  |

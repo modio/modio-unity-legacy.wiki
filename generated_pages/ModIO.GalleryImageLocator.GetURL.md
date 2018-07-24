@@ -1,4 +1,4 @@
 # [GalleryImageLocator](ModIO.GalleryImageLocator).GetURL
 
-public string GetURL;
+public string GetURL();
 

@@ -1,4 +1,4 @@
 # [GetUserModFilterFields](ModIO.API.GetUserModFilterFields).popular
 
-public string popular;
+public const string popular;
 

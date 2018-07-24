@@ -1,4 +1,4 @@
 # [GetUserModFilterFields](ModIO.API.GetUserModFilterFields).visibility
 
-public string visibility;
+public const string visibility;
 

@@ -1,4 +1,4 @@
 # [GetAllModsFilterFields](ModIO.API.GetAllModsFilterFields).visible
 
-public string visible;
+public const string visible;
 

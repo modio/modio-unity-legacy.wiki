@@ -1,4 +1,4 @@
 # [APIClient](ModIO.APIClient).languageCode
 
-public string languageCode;
+public static string languageCode;
 

@@ -1,4 +1,12 @@
 # [APIClient](ModIO.APIClient).DeleteModComment
 
-public void DeleteModComment;
+public static void DeleteModComment(int modId, int commentId, Action[[APIMessage](ModIO.APIMessage)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |
+| commentId |  |
+| successCallback |  |
+| errorCallback |  |

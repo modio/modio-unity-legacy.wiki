@@ -1,4 +1,4 @@
 # [GalleryImageLocator](ModIO.GalleryImageLocator).GetFileName
 
-public string GetFileName;
+public string GetFileName();
 

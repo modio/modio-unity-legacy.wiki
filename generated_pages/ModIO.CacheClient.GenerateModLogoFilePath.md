@@ -1,4 +1,10 @@
 # [CacheClient](ModIO.CacheClient).GenerateModLogoFilePath
 
-public string GenerateModLogoFilePath;
+public static string GenerateModLogoFilePath(int modId, [LogoSize](ModIO.LogoSize) size);
 
+## Parameters
+
+| Name | Description |
+| - | - |
+| modId |  |
+| size |  |

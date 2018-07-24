@@ -1,4 +1,4 @@
 # [GetUserModFilterFields](ModIO.API.GetUserModFilterFields).subscribers
 
-public string subscribers;
+public const string subscribers;
 

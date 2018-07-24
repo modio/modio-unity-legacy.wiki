@@ -1,4 +1,4 @@
 # [GetModEventsFilterFields](ModIO.API.GetModEventsFilterFields).isLatestEventOfType
 
-public string isLatestEventOfType;
+public const string isLatestEventOfType;
 

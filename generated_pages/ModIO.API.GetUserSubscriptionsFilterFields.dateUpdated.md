@@ -1,4 +1,4 @@
 # [GetUserSubscriptionsFilterFields](ModIO.API.GetUserSubscriptionsFilterFields).dateUpdated
 
-public string dateUpdated;
+public const string dateUpdated;
 
