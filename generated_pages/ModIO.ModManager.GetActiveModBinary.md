@@ -1,4 +1,4 @@
 # [ModManager](ModIO.ModManager).GetActiveModBinary
 
-public ModBinaryRequest GetActiveModBinary;
+public [ModBinaryRequest](ModIO.ModBinaryRequest) GetActiveModBinary;
 

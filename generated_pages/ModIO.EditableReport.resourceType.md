@@ -1,4 +1,4 @@
 # [EditableReport](ModIO.EditableReport).resourceType
 
-public EditableResourceTypeField resourceType;
+public [EditableResourceTypeField](ModIO.EditableResourceTypeField) resourceType;
 

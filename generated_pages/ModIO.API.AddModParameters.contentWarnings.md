@@ -1,4 +1,4 @@
 # [AddModParameters](ModIO.API.AddModParameters).contentWarnings
 
-public ModContentWarnings contentWarnings;
+public [ModContentWarnings](ModIO.ModContentWarnings) contentWarnings;
 

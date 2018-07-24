@@ -1,4 +1,4 @@
 # [EditGameParameters](ModIO.API.EditGameParameters).modCuration
 
-public GameModCuration modCuration;
+public [GameModCuration](ModIO.GameModCuration) modCuration;
 

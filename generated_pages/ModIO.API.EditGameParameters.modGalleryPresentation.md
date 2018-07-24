@@ -1,4 +1,4 @@
 # [EditGameParameters](ModIO.API.EditGameParameters).modGalleryPresentation
 
-public GameModGalleryPresentation modGalleryPresentation;
+public [GameModGalleryPresentation](ModIO.GameModGalleryPresentation) modGalleryPresentation;
 

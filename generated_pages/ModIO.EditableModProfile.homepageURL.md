@@ -1,4 +1,4 @@
 # [EditableModProfile](ModIO.EditableModProfile).homepageURL
 
-public EditableStringField homepageURL;
+public [EditableStringField](ModIO.EditableStringField) homepageURL;
 

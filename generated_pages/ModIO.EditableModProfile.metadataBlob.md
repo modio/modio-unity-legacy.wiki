@@ -1,4 +1,4 @@
 # [EditableModProfile](ModIO.EditableModProfile).metadataBlob
 
-public EditableStringField metadataBlob;
+public [EditableStringField](ModIO.EditableStringField) metadataBlob;
 

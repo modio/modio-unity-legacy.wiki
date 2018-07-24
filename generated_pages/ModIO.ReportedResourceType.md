@@ -1,0 +1,3 @@
+# ReportedResourceType
+
+enumeration in ModIO

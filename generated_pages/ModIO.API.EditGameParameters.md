@@ -5,17 +5,24 @@ class in ModIO.API
 # Properties
 | Name | Description |
 | - | - |
-| [apiPermissions](ModIO.API.EditGameParameters.apiPermissions) |  |
-| [communityFeatures](ModIO.API.EditGameParameters.communityFeatures) |  |
-| [contentPermission](ModIO.API.EditGameParameters.contentPermission) |  |
-| [instructions](ModIO.API.EditGameParameters.instructions) |  |
-| [instructionsURL](ModIO.API.EditGameParameters.instructionsURL) |  |
-| [modCuration](ModIO.API.EditGameParameters.modCuration) |  |
-| [modGalleryPresentation](ModIO.API.EditGameParameters.modGalleryPresentation) |  |
-| [modRevenuePermissions](ModIO.API.EditGameParameters.modRevenuePermissions) |  |
-| [modSubmissionPermission](ModIO.API.EditGameParameters.modSubmissionPermission) |  |
+| [status](ModIO.API.EditGameParameters.status) |  |
 | [name](ModIO.API.EditGameParameters.name) |  |
 | [nameId](ModIO.API.EditGameParameters.nameId) |  |
-| [status](ModIO.API.EditGameParameters.status) |  |
 | [summary](ModIO.API.EditGameParameters.summary) |  |
+| [instructions](ModIO.API.EditGameParameters.instructions) |  |
+| [instructionsURL](ModIO.API.EditGameParameters.instructionsURL) |  |
 | [ugcName](ModIO.API.EditGameParameters.ugcName) |  |
+| [modGalleryPresentation](ModIO.API.EditGameParameters.modGalleryPresentation) |  |
+| [modSubmissionPermission](ModIO.API.EditGameParameters.modSubmissionPermission) |  |
+| [modCuration](ModIO.API.EditGameParameters.modCuration) |  |
+| [communityFeatures](ModIO.API.EditGameParameters.communityFeatures) |  |
+| [modRevenuePermissions](ModIO.API.EditGameParameters.modRevenuePermissions) |  |
+| [apiPermissions](ModIO.API.EditGameParameters.apiPermissions) |  |
+| [contentPermission](ModIO.API.EditGameParameters.contentPermission) |  |
+
+# Public Methods
+| Name | Description |
+| - | - |
+| [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |
+| [SetStringArrayValue[T]](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
+| [SetStringValue[T]](ModIO.API.RequestParameters.SetStringValue[T]) |  |

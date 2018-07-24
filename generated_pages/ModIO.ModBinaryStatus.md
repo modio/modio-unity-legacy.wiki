@@ -1,0 +1,3 @@
+# ModBinaryStatus
+
+enumeration in ModIO

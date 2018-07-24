@@ -1,4 +1,4 @@
 # [EditableReport](ModIO.EditableReport).isDMCA
 
-public EditableBoolField isDMCA;
+public [EditableBoolField](ModIO.EditableBoolField) isDMCA;
 

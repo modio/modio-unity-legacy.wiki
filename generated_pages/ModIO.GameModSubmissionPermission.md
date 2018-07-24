@@ -1,0 +1,3 @@
+# GameModSubmissionPermission
+
+enumeration in ModIO

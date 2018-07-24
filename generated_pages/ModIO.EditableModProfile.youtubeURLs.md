@@ -1,4 +1,4 @@
 # [EditableModProfile](ModIO.EditableModProfile).youtubeURLs
 
-public EditableStringArrayField youtubeURLs;
+public [EditableStringArrayField](ModIO.EditableStringArrayField) youtubeURLs;
 

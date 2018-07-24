@@ -1,4 +1,4 @@
 # [EditableModProfile](ModIO.EditableModProfile).logoLocator
 
-public EditableImageLocatorField logoLocator;
+public [EditableImageLocatorField](ModIO.EditableImageLocatorField) logoLocator;
 

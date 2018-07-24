@@ -1,4 +1,4 @@
 # [EditModParameters](ModIO.API.EditModParameters).visibility
 
-public ModVisibility visibility;
+public [ModVisibility](ModIO.ModVisibility) visibility;
 

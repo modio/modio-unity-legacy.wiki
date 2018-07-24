@@ -1,4 +1,4 @@
 # [ModMediaCollection](ModIO.ModMediaCollection).GetGalleryImageWithFileName
 
-public GalleryImageLocator GetGalleryImageWithFileName;
+public [GalleryImageLocator](ModIO.GalleryImageLocator) GetGalleryImageWithFileName;
 

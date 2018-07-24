@@ -1,4 +1,4 @@
 # [EditGameParameters](ModIO.API.EditGameParameters).communityFeatures
 
-public GameCommunityFeatures communityFeatures;
+public [GameCommunityFeatures](ModIO.GameCommunityFeatures) communityFeatures;
 

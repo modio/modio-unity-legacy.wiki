@@ -1,0 +1,3 @@
+# ModGalleryImageSize
+
+enumeration in ModIO

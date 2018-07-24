@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).LoadModfile
 
-public Modfile LoadModfile;
+public [Modfile](ModIO.Modfile) LoadModfile;
 

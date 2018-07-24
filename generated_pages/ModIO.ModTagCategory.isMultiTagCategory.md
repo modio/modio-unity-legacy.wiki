@@ -6,3 +6,5 @@ public bool isMultiTagCategory;
 
 Can multiple tags be selected (ie. checkboxes) or should only a single tag be selectable (ie. dropdown). 
 
+
+

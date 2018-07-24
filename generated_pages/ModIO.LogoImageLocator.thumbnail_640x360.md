@@ -6,3 +6,5 @@ public string thumbnail_640x360;
 
 URL to the medium logo thumbnail. </summmary> 
 
+
+

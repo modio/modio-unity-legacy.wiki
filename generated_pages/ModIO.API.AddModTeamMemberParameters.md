@@ -5,6 +5,13 @@ class in ModIO.API
 # Properties
 | Name | Description |
 | - | - |
-| [accessLevel](ModIO.API.AddModTeamMemberParameters.accessLevel) |  |
 | [email](ModIO.API.AddModTeamMemberParameters.email) |  |
+| [accessLevel](ModIO.API.AddModTeamMemberParameters.accessLevel) |  |
 | [title](ModIO.API.AddModTeamMemberParameters.title) |  |
+
+# Public Methods
+| Name | Description |
+| - | - |
+| [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |
+| [SetStringArrayValue[T]](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
+| [SetStringValue[T]](ModIO.API.RequestParameters.SetStringValue[T]) |  |

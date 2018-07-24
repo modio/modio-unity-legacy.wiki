@@ -1,0 +1,3 @@
+# APIResourceType
+
+enumeration in ModIO

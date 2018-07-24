@@ -1,4 +1,4 @@
 # [AddModTeamMemberParameters](ModIO.API.AddModTeamMemberParameters).accessLevel
 
-public ModTeamMemberAccessLevel accessLevel;
+public [ModTeamMemberAccessLevel](ModIO.ModTeamMemberAccessLevel) accessLevel;
 

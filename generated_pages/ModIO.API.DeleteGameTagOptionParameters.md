@@ -7,3 +7,10 @@ class in ModIO.API
 | - | - |
 | [name](ModIO.API.DeleteGameTagOptionParameters.name) |  |
 | [tags](ModIO.API.DeleteGameTagOptionParameters.tags) |  |
+
+# Public Methods
+| Name | Description |
+| - | - |
+| [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |
+| [SetStringArrayValue[T]](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
+| [SetStringValue[T]](ModIO.API.RequestParameters.SetStringValue[T]) |  |

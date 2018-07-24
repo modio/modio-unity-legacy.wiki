@@ -1,4 +1,4 @@
 # [ModBinaryRequest](ModIO.ModBinaryRequest).modfile
 
-public Modfile modfile;
+public [Modfile](ModIO.Modfile) modfile;
 

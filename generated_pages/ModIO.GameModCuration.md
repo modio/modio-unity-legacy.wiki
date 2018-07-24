@@ -1,0 +1,3 @@
+# GameModCuration
+
+enumeration in ModIO

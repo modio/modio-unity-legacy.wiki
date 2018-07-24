@@ -2,11 +2,6 @@
 
 static class in ModIO
 
-# Constant Properties
-| Name | Description |
-| - | - |
-| [UNIX_EPOCH](ModIO.ServerTimeStamp.UNIX_EPOCH) |  |
-
 # Static Properties
 | Name | Description |
 | - | - |

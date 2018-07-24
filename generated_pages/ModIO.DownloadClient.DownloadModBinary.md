@@ -1,4 +1,4 @@
 # [DownloadClient](ModIO.DownloadClient).DownloadModBinary
 
-public ModBinaryRequest DownloadModBinary;
+public [ModBinaryRequest](ModIO.ModBinaryRequest) DownloadModBinary;
 

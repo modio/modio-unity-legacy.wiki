@@ -6,3 +6,5 @@ public string displayText;
 
 Textual representation of the rating
 
+
+

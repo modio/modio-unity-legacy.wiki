@@ -1,4 +1,4 @@
 # [EditableModProfile](ModIO.EditableModProfile).tags
 
-public EditableStringArrayField tags;
+public [EditableStringArrayField](ModIO.EditableStringArrayField) tags;
 

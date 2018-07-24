@@ -6,3 +6,5 @@ public int karma;
 
 Karma received for the comment (can be postive or negative). 
 
+
+

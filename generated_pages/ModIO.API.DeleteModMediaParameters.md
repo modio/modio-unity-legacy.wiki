@@ -6,5 +6,12 @@ class in ModIO.API
 | Name | Description |
 | - | - |
 | [images](ModIO.API.DeleteModMediaParameters.images) |  |
-| [sketchfab](ModIO.API.DeleteModMediaParameters.sketchfab) |  |
 | [youtube](ModIO.API.DeleteModMediaParameters.youtube) |  |
+| [sketchfab](ModIO.API.DeleteModMediaParameters.sketchfab) |  |
+
+# Public Methods
+| Name | Description |
+| - | - |
+| [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |
+| [SetStringArrayValue[T]](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
+| [SetStringValue[T]](ModIO.API.RequestParameters.SetStringValue[T]) |  |

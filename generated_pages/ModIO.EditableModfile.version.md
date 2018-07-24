@@ -1,4 +1,4 @@
 # [EditableModfile](ModIO.EditableModfile).version
 
-public EditableStringField version;
+public [EditableStringField](ModIO.EditableStringField) version;
 

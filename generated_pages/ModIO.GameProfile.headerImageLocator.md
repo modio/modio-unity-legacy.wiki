@@ -1,8 +1,10 @@
 # [GameProfile](ModIO.GameProfile).headerImageLocator
 
-public HeaderImageLocator headerImageLocator;
+public [HeaderImageLocator](ModIO.HeaderImageLocator) headerImageLocator;
 
 ## Description
 
 Contains header data. 
+
+
 

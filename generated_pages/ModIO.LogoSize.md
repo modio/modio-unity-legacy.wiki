@@ -1,0 +1,3 @@
+# LogoSize
+
+enumeration in ModIO

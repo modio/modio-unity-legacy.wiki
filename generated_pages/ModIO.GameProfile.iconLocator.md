@@ -1,8 +1,10 @@
 # [GameProfile](ModIO.GameProfile).iconLocator
 
-public IconImageLocator iconLocator;
+public [IconImageLocator](ModIO.IconImageLocator) iconLocator;
 
 ## Description
 
 Contains icon data. 
+
+
 

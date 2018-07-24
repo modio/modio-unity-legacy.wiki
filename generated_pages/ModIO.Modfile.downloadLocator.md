@@ -1,8 +1,10 @@
 # [Modfile](ModIO.Modfile).downloadLocator
 
-public ModfileLocator downloadLocator;
+public [ModfileLocator](ModIO.ModfileLocator) downloadLocator;
 
 ## Description
 
 Contains download data.
+
+
 

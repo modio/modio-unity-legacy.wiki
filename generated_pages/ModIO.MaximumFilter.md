@@ -2,12 +2,6 @@
 
 class in ModIO
 
-# Properties
-| Name | Description |
-| - | - |
-| [isInclusive](ModIO.MaximumFilter.isInclusive) |  |
-| [maximum](ModIO.MaximumFilter.maximum) |  |
-
 # Public Methods
 | Name | Description |
 | - | - |

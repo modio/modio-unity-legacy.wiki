@@ -6,3 +6,5 @@ public int dateScanned;
 
 Unix timestamp of date file was virus scanned.
 
+
+

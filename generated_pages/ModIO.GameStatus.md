@@ -1,0 +1,3 @@
+# GameStatus
+
+enumeration in ModIO

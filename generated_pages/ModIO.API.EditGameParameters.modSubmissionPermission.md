@@ -1,4 +1,4 @@
 # [EditGameParameters](ModIO.API.EditGameParameters).modSubmissionPermission
 
-public GameModSubmissionPermission modSubmissionPermission;
+public [GameModSubmissionPermission](ModIO.GameModSubmissionPermission) modSubmissionPermission;
 

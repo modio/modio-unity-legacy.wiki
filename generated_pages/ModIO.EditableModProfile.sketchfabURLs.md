@@ -1,4 +1,4 @@
 # [EditableModProfile](ModIO.EditableModProfile).sketchfabURLs
 
-public EditableStringArrayField sketchfabURLs;
+public [EditableStringArrayField](ModIO.EditableStringArrayField) sketchfabURLs;
 

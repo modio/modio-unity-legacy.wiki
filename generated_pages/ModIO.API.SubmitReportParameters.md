@@ -5,8 +5,15 @@ class in ModIO.API
 # Properties
 | Name | Description |
 | - | - |
-| [id](ModIO.API.SubmitReportParameters.id) |  |
-| [name](ModIO.API.SubmitReportParameters.name) |  |
 | [resource](ModIO.API.SubmitReportParameters.resource) |  |
-| [summary](ModIO.API.SubmitReportParameters.summary) |  |
+| [id](ModIO.API.SubmitReportParameters.id) |  |
 | [type](ModIO.API.SubmitReportParameters.type) |  |
+| [name](ModIO.API.SubmitReportParameters.name) |  |
+| [summary](ModIO.API.SubmitReportParameters.summary) |  |
+
+# Public Methods
+| Name | Description |
+| - | - |
+| [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |
+| [SetStringArrayValue[T]](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
+| [SetStringValue[T]](ModIO.API.RequestParameters.SetStringValue[T]) |  |

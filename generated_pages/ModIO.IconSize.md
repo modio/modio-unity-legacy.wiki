@@ -1,0 +1,3 @@
+# IconSize
+
+enumeration in ModIO

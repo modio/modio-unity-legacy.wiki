@@ -1,4 +1,4 @@
 # [DownloadClient](ModIO.DownloadClient).DownloadModGalleryImage
 
-public ImageRequest DownloadModGalleryImage;
+public [ImageRequest](ModIO.ImageRequest) DownloadModGalleryImage;
 

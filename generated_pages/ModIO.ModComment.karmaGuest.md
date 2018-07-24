@@ -6,3 +6,5 @@ public int karmaGuest;
 
 Karma received for guest comments (can be postive or negative). 
 
+
+

@@ -1,12 +1,6 @@
 # BinaryUpload
 
-class in ModIO.API
-
-# Properties
-| Name | Description |
-| - | - |
-| [data](ModIO.API.BinaryUpload.data) |  |
-| [fileName](ModIO.API.BinaryUpload.fileName) |  |
+static class in ModIO.API
 
 # Static Methods
 | Name | Description |

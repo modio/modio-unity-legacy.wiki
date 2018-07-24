@@ -1,4 +1,4 @@
 # [EditGameParameters](ModIO.API.EditGameParameters).apiPermissions
 
-public GameAPIPermissions apiPermissions;
+public [GameAPIPermissions](ModIO.GameAPIPermissions) apiPermissions;
 

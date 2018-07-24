@@ -1,4 +1,4 @@
 # [EditableReport](ModIO.EditableReport).summary
 
-public EditableStringField summary;
+public [EditableStringField](ModIO.EditableStringField) summary;
 

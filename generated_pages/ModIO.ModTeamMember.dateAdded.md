@@ -6,3 +6,5 @@ public int dateAdded;
 
 Unix timestamp of the date the user was added to the team. 
 
+
+

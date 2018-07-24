@@ -1,4 +1,4 @@
 # [StringValueParameter](ModIO.API.StringValueParameter).Create
 
-public StringValueParameter Create;
+public [StringValueParameter](ModIO.API.StringValueParameter) Create;
 

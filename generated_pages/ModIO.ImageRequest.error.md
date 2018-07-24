@@ -1,4 +1,4 @@
 # [ImageRequest](ModIO.ImageRequest).error
 
-public WebRequestError error;
+public [WebRequestError](ModIO.WebRequestError) error;
 

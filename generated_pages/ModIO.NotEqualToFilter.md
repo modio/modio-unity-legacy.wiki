@@ -2,11 +2,6 @@
 
 class in ModIO
 
-# Properties
-| Name | Description |
-| - | - |
-| [filterValue](ModIO.NotEqualToFilter.filterValue) |  |
-
 # Public Methods
 | Name | Description |
 | - | - |

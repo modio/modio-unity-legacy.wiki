@@ -1,15 +1,6 @@
 # EditableReport
 
-class in ModIO
-
-# Properties
-| Name | Description |
-| - | - |
-| [isDMCA](ModIO.EditableReport.isDMCA) |  |
-| [name](ModIO.EditableReport.name) |  |
-| [resourceId](ModIO.EditableReport.resourceId) |  |
-| [resourceType](ModIO.EditableReport.resourceType) |  |
-| [summary](ModIO.EditableReport.summary) |  |
+static class in ModIO
 
 # Static Methods
 | Name | Description |

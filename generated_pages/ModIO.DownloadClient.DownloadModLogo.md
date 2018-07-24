@@ -1,4 +1,4 @@
 # [DownloadClient](ModIO.DownloadClient).DownloadModLogo
 
-public ImageRequest DownloadModLogo;
+public [ImageRequest](ModIO.ImageRequest) DownloadModLogo;
 

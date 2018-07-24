@@ -1,8 +1,10 @@
 # [ModProfile](ModIO.ModProfile).logoLocator
 
-public LogoImageLocator logoLocator;
+public [LogoImageLocator](ModIO.LogoImageLocator) logoLocator;
 
 ## Description
 
 Contains logo data. 
+
+
 

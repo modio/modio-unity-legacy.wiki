@@ -1,0 +1,3 @@
+# GameModRevenuePermissions
+
+enumeration in ModIO

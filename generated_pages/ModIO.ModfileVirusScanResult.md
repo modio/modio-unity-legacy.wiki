@@ -1,0 +1,3 @@
+# ModfileVirusScanResult
+
+enumeration in ModIO

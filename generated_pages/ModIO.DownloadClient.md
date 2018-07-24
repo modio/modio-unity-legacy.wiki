@@ -5,9 +5,9 @@ static class in ModIO
 # Static Methods
 | Name | Description |
 | - | - |
-| [DownloadModBinary](ModIO.DownloadClient.DownloadModBinary) |  |
-| [DownloadModGalleryImage](ModIO.DownloadClient.DownloadModGalleryImage) |  |
 | [DownloadModLogo](ModIO.DownloadClient.DownloadModLogo) |  |
-| [OnGetModfile](ModIO.DownloadClient.OnGetModfile) |  |
+| [DownloadModGalleryImage](ModIO.DownloadClient.DownloadModGalleryImage) |  |
+| [DownloadModBinary](ModIO.DownloadClient.DownloadModBinary) |  |
 | [OnImageDownloadCompleted](ModIO.DownloadClient.OnImageDownloadCompleted) |  |
+| [OnGetModfile](ModIO.DownloadClient.OnGetModfile) |  |
 | [OnModBinaryRequestCompleted](ModIO.DownloadClient.OnModBinaryRequestCompleted) |  |

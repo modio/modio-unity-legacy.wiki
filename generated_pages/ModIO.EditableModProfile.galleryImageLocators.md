@@ -1,4 +1,4 @@
 # [EditableModProfile](ModIO.EditableModProfile).galleryImageLocators
 
-public EditableImageLocatorArrayField galleryImageLocators;
+public [EditableImageLocatorArrayField](ModIO.EditableImageLocatorArrayField) galleryImageLocators;
 

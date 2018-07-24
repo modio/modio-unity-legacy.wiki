@@ -1,4 +1,4 @@
 # [EditableModProfile](ModIO.EditableModProfile).metadataKVPs
 
-public EditableKVPArrayField metadataKVPs;
+public [EditableKVPArrayField](ModIO.EditableKVPArrayField) metadataKVPs;
 

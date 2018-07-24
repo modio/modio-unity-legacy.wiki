@@ -1,8 +1,10 @@
 # [ModTeamMember](ModIO.ModTeamMember).user
 
-public UserProfileStub user;
+public [UserProfileStub](ModIO.UserProfileStub) user;
 
 ## Description
 
 Contains user data. 
+
+
 

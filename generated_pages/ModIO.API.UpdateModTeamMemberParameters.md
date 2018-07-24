@@ -7,3 +7,10 @@ class in ModIO.API
 | - | - |
 | [accessLevel](ModIO.API.UpdateModTeamMemberParameters.accessLevel) |  |
 | [title](ModIO.API.UpdateModTeamMemberParameters.title) |  |
+
+# Public Methods
+| Name | Description |
+| - | - |
+| [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |
+| [SetStringArrayValue[T]](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
+| [SetStringValue[T]](ModIO.API.RequestParameters.SetStringValue[T]) |  |

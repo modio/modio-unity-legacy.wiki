@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).LoadAuthenticatedUserProfile
 
-public UserProfile LoadAuthenticatedUserProfile;
+public [UserProfile](ModIO.UserProfile) LoadAuthenticatedUserProfile;
 

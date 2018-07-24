@@ -1,4 +1,4 @@
-# [ApplicationImages](ModIO.ApplicationImages).LoadingPlaceholder
+# [ApplicationImages](ModIO.ApplicationImages).loadingPlaceholder
 
-public Texture2D LoadingPlaceholder;
+public Texture2D loadingPlaceholder;
 

@@ -1,4 +1,4 @@
 # [EditModParameters](ModIO.API.EditModParameters).contentWarnings
 
-public ModContentWarnings contentWarnings;
+public [ModContentWarnings](ModIO.ModContentWarnings) contentWarnings;
 

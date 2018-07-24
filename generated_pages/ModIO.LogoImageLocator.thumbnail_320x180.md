@@ -6,3 +6,5 @@ public string thumbnail_320x180;
 
 URL to the small logo thumbnail. </summmary> 
 
+
+

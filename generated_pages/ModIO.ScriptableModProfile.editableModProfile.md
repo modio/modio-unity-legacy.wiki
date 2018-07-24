@@ -1,4 +1,4 @@
 # [ScriptableModProfile](ModIO.ScriptableModProfile).editableModProfile
 
-public EditableModProfile editableModProfile;
+public [EditableModProfile](ModIO.EditableModProfile) editableModProfile;
 

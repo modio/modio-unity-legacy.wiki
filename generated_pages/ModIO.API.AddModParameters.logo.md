@@ -1,4 +1,4 @@
 # [AddModParameters](ModIO.API.AddModParameters).logo
 
-public BinaryUpload logo;
+public [BinaryUpload](ModIO.API.BinaryUpload) logo;
 

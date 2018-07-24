@@ -1,0 +1,3 @@
+# UserEventType
+
+enumeration in ModIO

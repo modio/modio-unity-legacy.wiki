@@ -1,0 +1,3 @@
+# GameCommunityFeatures
+
+enumeration in ModIO

@@ -1,4 +1,4 @@
-# [ColorScheme](ModIO.ColorScheme).PrimaryColor
+# [ColorScheme](ModIO.ColorScheme).primaryColor
 
-public Color PrimaryColor;
+public Color primaryColor;
 

@@ -1,4 +1,4 @@
 # [EditGameParameters](ModIO.API.EditGameParameters).status
 
-public GameStatus status;
+public [GameStatus](ModIO.GameStatus) status;
 

@@ -1,4 +1,4 @@
-# [EditorImages](ModIO.EditorImages).ClearButton
+# [EditorImages](ModIO.EditorImages).clearButton
 
-public Texture2D ClearButton;
+public Texture2D clearButton;
 

@@ -6,3 +6,5 @@ public int negativeRatingCount;
 
 Number of negative ratings.
 
+
+

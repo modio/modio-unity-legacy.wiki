@@ -2,11 +2,6 @@
 
 class in ModIO
 
-# Properties
-| Name | Description |
-| - | - |
-| [likeValue](ModIO.StringLikeFilter.likeValue) |  |
-
 # Public Methods
 | Name | Description |
 | - | - |

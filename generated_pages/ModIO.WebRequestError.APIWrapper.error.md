@@ -1,4 +1,4 @@
 # [APIWrapper](ModIO.WebRequestError.APIWrapper).error
 
-public WebRequestError error;
+public [WebRequestError](ModIO.WebRequestError) error;
 

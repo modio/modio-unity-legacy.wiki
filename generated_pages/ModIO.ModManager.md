@@ -5,32 +5,32 @@ class in ModIO
 # Static Methods
 | Name | Description |
 | - | - |
-| [ApplyModEventsToCache](ModIO.ModManager.ApplyModEventsToCache) |  |
-| [ApplyUserEventsToCache](ModIO.ModManager.ApplyUserEventsToCache) |  |
-| [DeleteInactiveBuilds](ModIO.ModManager.DeleteInactiveBuilds) |  |
-| [FetchAllModEvents](ModIO.ModManager.FetchAllModEvents) |  |
-| [FetchAllResultsForQuery[T]](ModIO.ModManager.FetchAllResultsForQuery[T]) |  |
-| [FetchAllUserEvents](ModIO.ModManager.FetchAllUserEvents) |  |
-| [FetchAndCacheAllModProfiles](ModIO.ModManager.FetchAndCacheAllModProfiles) |  |
-| [FetchQueryResultsRecursively[T]](ModIO.ModManager.FetchQueryResultsRecursively[T]) |  |
-| [GetActiveModBinary](ModIO.ModManager.GetActiveModBinary) |  |
-| [GetAuthenticatedUserMods](ModIO.ModManager.GetAuthenticatedUserMods) |  |
 | [GetAuthenticatedUserProfile](ModIO.ModManager.GetAuthenticatedUserProfile) |  |
-| [GetDownloadedBinaryStatus](ModIO.ModManager.GetDownloadedBinaryStatus) |  |
+| [GetAuthenticatedUserMods](ModIO.ModManager.GetAuthenticatedUserMods) |  |
 | [GetGameProfile](ModIO.ModManager.GetGameProfile) |  |
-| [GetModfile](ModIO.ModManager.GetModfile) |  |
-| [GetModGalleryImage](ModIO.ModManager.GetModGalleryImage) |  |
-| [GetModLogo](ModIO.ModManager.GetModLogo) |  |
 | [GetModProfile](ModIO.ModManager.GetModProfile) |  |
 | [GetModProfiles](ModIO.ModManager.GetModProfiles) |  |
-| [GetModTeam](ModIO.ModManager.GetModTeam) |  |
-| [SubmitModChanges](ModIO.ModManager.SubmitModChanges) |  |
-| [SubmitModProfileComponents](ModIO.ModManager.SubmitModProfileComponents) |  |
-| [SubmitNewMod](ModIO.ModManager.SubmitNewMod) |  |
+| [FetchAndCacheAllModProfiles](ModIO.ModManager.FetchAndCacheAllModProfiles) |  |
+| [FetchAllModEvents](ModIO.ModManager.FetchAllModEvents) |  |
+| [ApplyModEventsToCache](ModIO.ModManager.ApplyModEventsToCache) |  |
+| [FetchAllUserEvents](ModIO.ModManager.FetchAllUserEvents) |  |
+| [ApplyUserEventsToCache](ModIO.ModManager.ApplyUserEventsToCache) |  |
+| [GetModLogo](ModIO.ModManager.GetModLogo) |  |
+| [GetModGalleryImage](ModIO.ModManager.GetModGalleryImage) |  |
+| [GetModfile](ModIO.ModManager.GetModfile) |  |
+| [GetDownloadedBinaryStatus](ModIO.ModManager.GetDownloadedBinaryStatus) |  |
+| [GetActiveModBinary](ModIO.ModManager.GetActiveModBinary) |  |
+| [DeleteInactiveBuilds](ModIO.ModManager.DeleteInactiveBuilds) |  |
 | [UnzipModBinaryToLocation](ModIO.ModManager.UnzipModBinaryToLocation) |  |
+| [GetModTeam](ModIO.ModManager.GetModTeam) |  |
+| [SubmitNewMod](ModIO.ModManager.SubmitNewMod) |  |
+| [SubmitModChanges](ModIO.ModManager.SubmitModChanges) |  |
+| [UploadModBinaryDirectory](ModIO.ModManager.UploadModBinaryDirectory) |  |
 | [UploadModBinary_Unzipped](ModIO.ModManager.UploadModBinary_Unzipped) |  |
 | [UploadModBinary_Zipped](ModIO.ModManager.UploadModBinary_Zipped) |  |
-| [UploadModBinaryDirectory](ModIO.ModManager.UploadModBinaryDirectory) |  |
+| [SubmitModProfileComponents](ModIO.ModManager.SubmitModProfileComponents) |  |
+| [FetchAllResultsForQuery[T]](ModIO.ModManager.FetchAllResultsForQuery[T]) |  |
+| [FetchQueryResultsRecursively[T]](ModIO.ModManager.FetchQueryResultsRecursively[T]) |  |
 
 # Public Methods
 | Name | Description |

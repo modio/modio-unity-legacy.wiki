@@ -1,0 +1,3 @@
+# ModEventType
+
+enumeration in ModIO

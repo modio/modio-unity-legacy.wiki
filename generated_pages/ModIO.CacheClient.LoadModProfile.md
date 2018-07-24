@@ -1,4 +1,4 @@
 # [CacheClient](ModIO.CacheClient).LoadModProfile
 
-public ModProfile LoadModProfile;
+public [ModProfile](ModIO.ModProfile) LoadModProfile;
 

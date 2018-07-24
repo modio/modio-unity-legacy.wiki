@@ -1,4 +1,4 @@
 # [EditableModfile](ModIO.EditableModfile).changelog
 
-public EditableStringField changelog;
+public [EditableStringField](ModIO.EditableStringField) changelog;
 

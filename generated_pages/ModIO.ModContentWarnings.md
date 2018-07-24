@@ -1,0 +1,3 @@
+# ModContentWarnings
+
+enumeration in ModIO

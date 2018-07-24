@@ -1,4 +1,4 @@
 # [EditableModProfile](ModIO.EditableModProfile).summary
 
-public EditableStringField summary;
+public [EditableStringField](ModIO.EditableStringField) summary;
 

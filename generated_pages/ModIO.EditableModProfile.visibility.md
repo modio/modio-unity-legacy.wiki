@@ -1,4 +1,4 @@
 # [EditableModProfile](ModIO.EditableModProfile).visibility
 
-public EditableModVisibilityField visibility;
+public [EditableModVisibilityField](ModIO.EditableModVisibilityField) visibility;
 

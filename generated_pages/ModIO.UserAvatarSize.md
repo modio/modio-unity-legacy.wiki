@@ -1,0 +1,3 @@
+# UserAvatarSize
+
+enumeration in ModIO

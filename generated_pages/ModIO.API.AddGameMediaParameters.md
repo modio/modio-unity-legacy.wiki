@@ -5,15 +5,13 @@ class in ModIO.API
 # Properties
 | Name | Description |
 | - | - |
-| [binaryData](ModIO.API.AddGameMediaParameters.binaryData) |  |
-| [headerImage](ModIO.API.AddGameMediaParameters.headerImage) |  |
-| [icon](ModIO.API.AddGameMediaParameters.icon) |  |
 | [logo](ModIO.API.AddGameMediaParameters.logo) |  |
-| [stringValues](ModIO.API.AddGameMediaParameters.stringValues) |  |
+| [icon](ModIO.API.AddGameMediaParameters.icon) |  |
+| [headerImage](ModIO.API.AddGameMediaParameters.headerImage) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [SetBinaryData](ModIO.API.AddGameMediaParameters.SetBinaryData) |  |
-| [SetStringArrayValue[T]](ModIO.API.AddGameMediaParameters.SetStringArrayValue[T]) |  |
-| [SetStringValue[T]](ModIO.API.AddGameMediaParameters.SetStringValue[T]) |  |
+| [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |
+| [SetStringArrayValue[T]](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
+| [SetStringValue[T]](ModIO.API.RequestParameters.SetStringValue[T]) |  |

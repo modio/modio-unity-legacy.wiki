@@ -1,4 +1,4 @@
 # [RequestFilter](ModIO.RequestFilter).None
 
-public RequestFilter None;
+public [RequestFilter](ModIO.RequestFilter) None;
 

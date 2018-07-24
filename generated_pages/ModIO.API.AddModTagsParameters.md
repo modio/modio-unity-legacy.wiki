@@ -6,3 +6,10 @@ class in ModIO.API
 | Name | Description |
 | - | - |
 | [tagNames](ModIO.API.AddModTagsParameters.tagNames) |  |
+
+# Public Methods
+| Name | Description |
+| - | - |
+| [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |
+| [SetStringArrayValue[T]](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
+| [SetStringValue[T]](ModIO.API.RequestParameters.SetStringValue[T]) |  |

@@ -1,0 +1,3 @@
+# GameAPIPermissions
+
+enumeration in ModIO

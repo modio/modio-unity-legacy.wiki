@@ -1,4 +1,4 @@
 # [EditGameParameters](ModIO.API.EditGameParameters).contentPermission
 
-public GameModContentPermission contentPermission;
+public [GameModContentPermission](ModIO.GameModContentPermission) contentPermission;
 

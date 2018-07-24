@@ -1,8 +1,10 @@
 # [ModProfile](ModIO.ModProfile).metadataKVPs
 
-public MetadataKVP[] metadataKVPs;
+public [MetadataKVP](ModIO.MetadataKVP) metadataKVPs;
 
 ## Description
 
 Contains key-value metadata. 
+
+
 
