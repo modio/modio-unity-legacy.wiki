@@ -1,6 +1,7 @@
 # EditorImages
 
 static class in ModIO
+inherits from: ScriptableObject
 
 # Static Properties
 | Name | Description |

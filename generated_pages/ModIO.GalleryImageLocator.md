@@ -1,6 +1,7 @@
 # GalleryImageLocator
 
 class in ModIO
+implements interfaces: [IMultiSizeImageLocator](ModIO.IMultiSizeImageLocator)[ModGalleryImageSize]
 
 # Public Methods
 | Name | Description |

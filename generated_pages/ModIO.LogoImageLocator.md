@@ -1,6 +1,7 @@
 # LogoImageLocator
 
 class in ModIO
+implements interfaces: [IMultiSizeImageLocator](ModIO.IMultiSizeImageLocator)[LogoSize]
 
 # Public Methods
 | Name | Description |

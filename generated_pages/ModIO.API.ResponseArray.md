@@ -1,6 +1,7 @@
 # ResponseArray
 
 class in ModIO.API
+inherits from: IEnumerable[T]
 
 # Properties
 | Name | Description |

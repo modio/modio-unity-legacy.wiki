@@ -1,6 +1,7 @@
 # AvatarImageLocator
 
 class in ModIO
+implements interfaces: [IMultiSizeImageLocator](ModIO.IMultiSizeImageLocator)[UserAvatarSize]
 
 # Public Methods
 | Name | Description |
