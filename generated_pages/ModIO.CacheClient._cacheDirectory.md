@@ -2,3 +2,9 @@
 
 private static string _cacheDirectory;
 
+## Initialized Value
+
+```c#
+null
+```
+

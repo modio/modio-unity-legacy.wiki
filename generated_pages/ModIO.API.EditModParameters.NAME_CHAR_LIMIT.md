@@ -2,3 +2,9 @@
 
 public const int NAME_CHAR_LIMIT;
 
+## Initialized Value
+
+```c#
+80
+```
+

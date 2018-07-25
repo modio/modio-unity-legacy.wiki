@@ -2,3 +2,9 @@
 
 public const string matureContentPermission;
 
+## Initialized Value
+
+```c#
+"maturity_options"
+```
+

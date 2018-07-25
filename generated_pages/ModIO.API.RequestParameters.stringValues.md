@@ -2,3 +2,9 @@
 
 public List[[StringValueParameter](ModIO.API.StringValueParameter)] stringValues;
 
+## Initialized Value
+
+```c#
+new List[StringValueParameter]()
+```
+

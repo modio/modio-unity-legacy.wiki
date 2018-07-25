@@ -2,3 +2,9 @@
 
 public string sortFieldName;
 
+## Initialized Value
+
+```c#
+string.Empty
+```
+

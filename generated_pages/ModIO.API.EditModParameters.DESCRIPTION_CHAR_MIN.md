@@ -2,3 +2,9 @@
 
 public const int DESCRIPTION_CHAR_MIN;
 
+## Initialized Value
+
+```c#
+100
+```
+

@@ -2,3 +2,9 @@
 
 public const string subscribers;
 
+## Initialized Value
+
+```c#
+"subscribers"
+```
+

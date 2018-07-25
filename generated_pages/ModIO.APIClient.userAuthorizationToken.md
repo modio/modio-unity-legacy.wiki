@@ -2,3 +2,9 @@
 
 public static string userAuthorizationToken;
 
+## Initialized Value
+
+```c#
+null
+```
+

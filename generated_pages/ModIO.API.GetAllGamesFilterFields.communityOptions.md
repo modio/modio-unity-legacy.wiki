@@ -2,3 +2,9 @@
 
 public const string communityOptions;
 
+## Initialized Value
+
+```c#
+"community_options"
+```
+

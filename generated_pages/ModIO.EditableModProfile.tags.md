@@ -2,3 +2,9 @@
 
 public [EditableStringArrayField](ModIO.EditableStringArrayField) tags;
 
+## Initialized Value
+
+```c#
+new EditableStringArrayField()
+```
+

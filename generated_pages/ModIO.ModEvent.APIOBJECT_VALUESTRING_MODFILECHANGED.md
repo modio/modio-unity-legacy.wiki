@@ -2,3 +2,9 @@
 
 private const string APIOBJECT_VALUESTRING_MODFILECHANGED;
 
+## Initialized Value
+
+```c#
+"MODFILE_CHANGED"
+```
+

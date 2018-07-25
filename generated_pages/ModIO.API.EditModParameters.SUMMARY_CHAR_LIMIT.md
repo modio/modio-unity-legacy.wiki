@@ -2,3 +2,9 @@
 
 public const int SUMMARY_CHAR_LIMIT;
 
+## Initialized Value
+
+```c#
+250
+```
+

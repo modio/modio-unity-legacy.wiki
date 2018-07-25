@@ -2,3 +2,9 @@
 
 public bool isDirty;
 
+## Initialized Value
+
+```c#
+false
+```
+

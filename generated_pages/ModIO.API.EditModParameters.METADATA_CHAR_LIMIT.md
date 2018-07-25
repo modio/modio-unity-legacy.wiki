@@ -2,3 +2,9 @@
 
 public const int METADATA_CHAR_LIMIT;
 
+## Initialized Value
+
+```c#
+50000
+```
+

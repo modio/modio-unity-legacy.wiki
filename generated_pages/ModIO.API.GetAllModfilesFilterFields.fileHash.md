@@ -2,3 +2,9 @@
 
 public const string fileHash;
 
+## Initialized Value
+
+```c#
+"filehash"
+```
+

@@ -2,3 +2,9 @@
 
 public [EditableModStatusField](ModIO.EditableModStatusField) status;
 
+## Initialized Value
+
+```c#
+new EditableModStatusField()
+```
+

@@ -2,3 +2,9 @@
 
 public const string apiPermissions;
 
+## Initialized Value
+
+```c#
+"api_access_options"
+```
+

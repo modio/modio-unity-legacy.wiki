@@ -2,3 +2,9 @@
 
 public const string filesize;
 
+## Initialized Value
+
+```c#
+"filesize"
+```
+

@@ -2,3 +2,9 @@
 
 public bool isSortAscending;
 
+## Initialized Value
+
+```c#
+true
+```
+

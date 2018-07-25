@@ -2,3 +2,9 @@
 
 public [EditableStringField](ModIO.EditableStringField) homepageURL;
 
+## Initialized Value
+
+```c#
+new EditableStringField()
+```
+

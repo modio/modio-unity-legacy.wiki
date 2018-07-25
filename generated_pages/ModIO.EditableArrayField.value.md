@@ -2,3 +2,9 @@
 
 public T[] value;
 
+## Initialized Value
+
+```c#
+new T[0]
+```
+

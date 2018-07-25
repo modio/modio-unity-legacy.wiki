@@ -2,3 +2,9 @@
 
 public const string submittedByUserId;
 
+## Initialized Value
+
+```c#
+"submitted_by"
+```
+

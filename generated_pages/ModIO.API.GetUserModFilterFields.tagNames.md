@@ -2,3 +2,9 @@
 
 public const string tagNames;
 
+## Initialized Value
+
+```c#
+"tags"
+```
+

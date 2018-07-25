@@ -2,3 +2,9 @@
 
 public string value;
 
+## Initialized Value
+
+```c#
+""
+```
+

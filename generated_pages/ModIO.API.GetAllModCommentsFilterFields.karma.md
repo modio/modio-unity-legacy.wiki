@@ -2,3 +2,9 @@
 
 public const string karma;
 
+## Initialized Value
+
+```c#
+"karma"
+```
+

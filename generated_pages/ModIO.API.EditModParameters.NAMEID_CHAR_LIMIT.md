@@ -2,3 +2,9 @@
 
 public const int NAMEID_CHAR_LIMIT;
 
+## Initialized Value
+
+```c#
+80
+```
+

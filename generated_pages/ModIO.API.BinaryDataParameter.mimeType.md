@@ -2,3 +2,9 @@
 
 public string mimeType;
 
+## Initialized Value
+
+```c#
+null
+```
+

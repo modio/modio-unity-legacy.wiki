@@ -2,3 +2,9 @@
 
 public const string languageCode;
 
+## Initialized Value
+
+```c#
+"language"
+```
+

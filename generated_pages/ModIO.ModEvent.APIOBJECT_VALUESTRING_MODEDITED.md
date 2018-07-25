@@ -2,3 +2,9 @@
 
 private const string APIOBJECT_VALUESTRING_MODEDITED;
 
+## Initialized Value
+
+```c#
+"MOD_EDITED"
+```
+

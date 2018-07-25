@@ -2,3 +2,9 @@
 
 public const string isAuthenticatedUserSubscribed;
 
+## Initialized Value
+
+```c#
+"subscribed"
+```
+

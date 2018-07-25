@@ -2,3 +2,9 @@
 
 public [EditableStringArrayField](ModIO.EditableStringArrayField) sketchfabURLs;
 
+## Initialized Value
+
+```c#
+new EditableStringArrayField()
+```
+

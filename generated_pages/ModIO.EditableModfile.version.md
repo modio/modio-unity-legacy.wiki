@@ -2,3 +2,9 @@
 
 public [EditableStringField](ModIO.EditableStringField) version;
 
+## Initialized Value
+
+```c#
+new EditableStringField()
+```
+

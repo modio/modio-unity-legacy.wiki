@@ -2,3 +2,9 @@
 
 public string fileName;
 
+## Initialized Value
+
+```c#
+null
+```
+

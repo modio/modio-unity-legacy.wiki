@@ -2,3 +2,9 @@
 
 public const string APIOBJECT_VALUESTRING_ISMULTITAG;
 
+## Initialized Value
+
+```c#
+"CHECKBOXES"
+```
+

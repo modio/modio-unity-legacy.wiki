@@ -2,3 +2,13 @@
 
 public const string[] MODIO_REQUEST_HEADER_KEYS;
 
+## Initialized Value
+
+```c#
+new string[]
+        {
+            "Authorization",
+            "Accept-Language",
+        }
+```
+

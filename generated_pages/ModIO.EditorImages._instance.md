@@ -2,3 +2,9 @@
 
 private static [EditorImages](ModIO.EditorImages) _instance;
 
+## Initialized Value
+
+```c#
+null
+```
+

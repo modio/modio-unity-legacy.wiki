@@ -2,3 +2,9 @@
 
 public [EditableModProfile](ModIO.EditableModProfile) editableModProfile;
 
+## Initialized Value
+
+```c#
+null
+```
+

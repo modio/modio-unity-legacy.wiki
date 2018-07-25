@@ -2,3 +2,9 @@
 
 public const int LIMIT_MAX;
 
+## Initialized Value
+
+```c#
+100
+```
+

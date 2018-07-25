@@ -2,3 +2,9 @@
 
 public byte[] data;
 
+## Initialized Value
+
+```c#
+null
+```
+

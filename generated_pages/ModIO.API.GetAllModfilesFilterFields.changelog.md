@@ -2,3 +2,9 @@
 
 public const string changelog;
 
+## Initialized Value
+
+```c#
+"changelog"
+```
+

@@ -2,3 +2,9 @@
 
 public [EditableImageLocatorField](ModIO.EditableImageLocatorField) logoLocator;
 
+## Initialized Value
+
+```c#
+new EditableImageLocatorField()
+```
+

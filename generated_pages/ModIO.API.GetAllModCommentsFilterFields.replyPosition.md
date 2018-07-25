@@ -2,3 +2,9 @@
 
 public const string replyPosition;
 
+## Initialized Value
+
+```c#
+"reply_position"
+```
+

@@ -2,3 +2,9 @@
 
 public const string status;
 
+## Initialized Value
+
+```c#
+"status"
+```
+

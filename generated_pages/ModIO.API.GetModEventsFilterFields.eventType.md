@@ -2,3 +2,9 @@
 
 public const string eventType;
 
+## Initialized Value
+
+```c#
+"event_type"
+```
+

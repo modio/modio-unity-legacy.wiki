@@ -2,3 +2,9 @@
 
 public const string isLatestEventOfType;
 
+## Initialized Value
+
+```c#
+"latest"
+```
+

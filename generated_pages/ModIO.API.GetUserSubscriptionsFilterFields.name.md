@@ -2,3 +2,9 @@
 
 public const string name;
 
+## Initialized Value
+
+```c#
+"name"
+```
+

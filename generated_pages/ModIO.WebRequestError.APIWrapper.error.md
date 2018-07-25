@@ -2,3 +2,9 @@
 
 public [WebRequestError](ModIO.WebRequestError) error;
 
+## Initialized Value
+
+```c#
+null
+```
+

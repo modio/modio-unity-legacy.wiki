@@ -2,3 +2,36 @@
 
 public const string[] UNITY_REQUEST_HEADER_KEYS;
 
+## Initialized Value
+
+```c#
+new string[]
+        {
+            
+            "accept-charset",
+            "access-control-request-headers",
+            "access-control-request-method",
+            "connection",
+            "cookie",
+            "cookie2",
+            "date",
+            "dnt",
+            "expect",
+            "host",
+            "keep-alive",
+            "origin",
+            "referer",
+            "te",
+            "trailer",
+            "transfer-encoding",
+            "upgrade",
+            "via",
+            
+            "accept-encoding",
+            "Content-Type",
+            "content-length",
+            "x-unity-version",
+            "user-agent",
+        }
+```
+

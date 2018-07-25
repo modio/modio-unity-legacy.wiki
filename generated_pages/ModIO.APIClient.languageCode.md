@@ -2,3 +2,9 @@
 
 public static string languageCode;
 
+## Initialized Value
+
+```c#
+"en"
+```
+

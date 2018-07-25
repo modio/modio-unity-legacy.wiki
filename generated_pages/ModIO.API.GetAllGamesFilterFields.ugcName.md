@@ -2,3 +2,9 @@
 
 public const string ugcName;
 
+## Initialized Value
+
+```c#
+"ugc_name"
+```
+

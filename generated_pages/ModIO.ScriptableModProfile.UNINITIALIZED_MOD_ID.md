@@ -2,3 +2,9 @@
 
 public const int UNINITIALIZED_MOD_ID;
 
+## Initialized Value
+
+```c#
+-1
+```
+

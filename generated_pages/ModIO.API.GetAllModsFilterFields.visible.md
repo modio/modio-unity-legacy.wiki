@@ -2,3 +2,9 @@
 
 public const string visible;
 
+## Initialized Value
+
+```c#
+"visible"
+```
+

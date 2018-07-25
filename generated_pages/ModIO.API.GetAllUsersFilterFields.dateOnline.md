@@ -2,3 +2,9 @@
 
 public const string dateOnline;
 
+## Initialized Value
+
+```c#
+"date_online"
+```
+

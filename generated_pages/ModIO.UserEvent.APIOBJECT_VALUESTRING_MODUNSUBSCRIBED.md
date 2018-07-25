@@ -2,3 +2,9 @@
 
 private const string APIOBJECT_VALUESTRING_MODUNSUBSCRIBED;
 
+## Initialized Value
+
+```c#
+"USER_UNSUBSCRIBE"
+```
+

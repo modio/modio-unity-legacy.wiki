@@ -2,3 +2,9 @@
 
 private const string APIOBJECT_VALUESTRING_MODUNAVAILABLE;
 
+## Initialized Value
+
+```c#
+"MOD_UNAVAILABLE"
+```
+

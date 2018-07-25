@@ -2,3 +2,9 @@
 
 public const string modfileId;
 
+## Initialized Value
+
+```c#
+"modfile"
+```
+
