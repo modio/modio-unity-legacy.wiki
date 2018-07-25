@@ -6,5 +6,3 @@ public [GalleryImageLocator](ModIO.GalleryImageLocator) galleryImageLocators;
 
 Array of image objects (a gallery).
 
-
-

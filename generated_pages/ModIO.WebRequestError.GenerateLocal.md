@@ -7,3 +7,7 @@ public static [WebRequestError](ModIO.WebRequestError) GenerateLocal(string erro
 | Name | Description |
 | - | - |
 | errorMessage |  |
+
+## Returns
+
+**[WebRequestError](ModIO.WebRequestError)**: Result of the function calculations

@@ -7,3 +7,7 @@ public static Dictionary[string,string] ArrayToDictionary([MetadataKVP](ModIO.Me
 | Name | Description |
 | - | - |
 | kvpArray |  |
+
+## Returns
+
+**Dictionary[string,string]**: Result of the function calculations

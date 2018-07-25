@@ -6,5 +6,3 @@ public int totalRatingCount;
 
 Number of times this item has been rated.
 
-
-

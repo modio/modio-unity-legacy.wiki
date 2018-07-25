@@ -7,3 +7,7 @@ public static [EditableModfile](ModIO.EditableModfile) CreateFromModfile([Modfil
 | Name | Description |
 | - | - |
 | modfile |  |
+
+## Returns
+
+**[EditableModfile](ModIO.EditableModfile)**: Result of the function calculations

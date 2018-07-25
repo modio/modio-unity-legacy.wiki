@@ -4,7 +4,5 @@ public int modId;
 
 ## Description
 
-Unique id of the parent mod. 
-
-
+Unique id of the parent mod.
 

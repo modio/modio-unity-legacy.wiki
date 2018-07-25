@@ -7,3 +7,7 @@ public static byte[] LoadBinaryFile(string filePath);
 | Name | Description |
 | - | - |
 | filePath |  |
+
+## Returns
+
+**byte[]**: Result of the function calculations

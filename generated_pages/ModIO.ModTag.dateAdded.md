@@ -6,5 +6,3 @@ public int dateAdded;
 
 Unix timestamp of date tag was applied.
 
-
-

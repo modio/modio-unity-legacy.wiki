@@ -4,7 +4,5 @@ public int limit;
 
 ## Description
 
-Maximum number of results returned. 
-
-
+Maximum number of results returned.
 

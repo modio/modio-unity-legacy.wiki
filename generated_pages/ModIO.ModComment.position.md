@@ -4,7 +4,5 @@ public [ModCommentPosition](ModIO.ModCommentPosition) position;
 
 ## Description
 
-Levels of nesting in a comment thread. 
-
-
+Levels of nesting in a comment thread.
 

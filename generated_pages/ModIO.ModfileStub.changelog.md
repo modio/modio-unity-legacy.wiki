@@ -6,5 +6,3 @@ public string changelog;
 
 Changelog for the file.
 
-
-

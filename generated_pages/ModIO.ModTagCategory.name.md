@@ -4,7 +4,5 @@ public string name;
 
 ## Description
 
-Name of the tag group. 
-
-
+Name of the tag group.
 

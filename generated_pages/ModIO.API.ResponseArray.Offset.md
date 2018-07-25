@@ -4,7 +4,5 @@ public int Offset { public get; }
 
 ## Description
 
-Number of results skipped over. 
-
-
+Number of results skipped over.
 

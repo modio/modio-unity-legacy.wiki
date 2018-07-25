@@ -7,3 +7,7 @@ public [GalleryImageLocator](ModIO.GalleryImageLocator) GetGalleryImageWithFileN
 | Name | Description |
 | - | - |
 | fileName |  |
+
+## Returns
+
+**[GalleryImageLocator](ModIO.GalleryImageLocator)**: Result of the function calculations

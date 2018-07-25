@@ -9,9 +9,8 @@ public static void SubscribeToMod(int modId, Action[[ModProfile](ModIO.ModProfil
 | modId |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Subscribe the authenticated user to a corresponding mod. No body parameters are required for this action. Successful request will return the [[ModIO.ModProfile]] of the newly subscribed mod. 
-
-
+Subscribe the authenticated user to a corresponding mod. No body parameters are required for this action. Successful request will return the [[ModIO.ModProfile]] of the newly subscribed mod.
 

@@ -4,7 +4,5 @@ public int dateLive;
 
 ## Description
 
-Unix timestamp of date mod was set live. 
-
-
+Unix timestamp of date mod was set live.
 

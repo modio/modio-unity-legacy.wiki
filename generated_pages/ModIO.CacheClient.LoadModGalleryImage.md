@@ -9,3 +9,7 @@ public static Texture2D LoadModGalleryImage(int modId, string imageFileName, [Mo
 | modId |  |
 | imageFileName |  |
 | size |  |
+
+## Returns
+
+**Texture2D**: Result of the function calculations

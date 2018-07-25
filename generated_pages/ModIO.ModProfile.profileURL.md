@@ -4,7 +4,5 @@ public string profileURL;
 
 ## Description
 
-URL to the mod's mod.io profile. 
-
-
+URL to the mod's mod.io profile.
 

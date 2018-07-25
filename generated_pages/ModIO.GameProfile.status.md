@@ -4,7 +4,5 @@ public [GameStatus](ModIO.GameStatus) status;
 
 ## Description
 
-Status of the game (see status and visibility for details): 
-
-
+Status of the game (see status and visibility for details):
 

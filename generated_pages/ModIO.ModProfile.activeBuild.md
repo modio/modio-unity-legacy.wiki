@@ -4,7 +4,5 @@ public [ModfileStub](ModIO.ModfileStub) activeBuild;
 
 ## Description
 
-Contains modfile data. 
-
-
+Contains modfile data.
 

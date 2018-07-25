@@ -10,9 +10,8 @@ public static void DeleteModTags(int modId, [DeleteModTagsParameters](ModIO.API.
 | parameters |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Delete tags from a mod's profile. Deleting tags is identical to adding tags except the request method is DELETE instead of POST. Successful request will return 204 No Content. 
-
-
+Delete tags from a mod's profile. Deleting tags is identical to adding tags except the request method is DELETE instead of POST. Successful request will return 204 No Content.
 

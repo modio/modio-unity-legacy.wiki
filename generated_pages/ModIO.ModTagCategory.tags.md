@@ -4,7 +4,5 @@ public string[] tags;
 
 ## Description
 
-Array of tags in this group. 
-
-
+Array of tags in this group.
 

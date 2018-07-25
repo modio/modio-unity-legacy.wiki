@@ -4,7 +4,5 @@ public string homepageURL;
 
 ## Description
 
-Official homepage of the mod. 
-
-
+Official homepage of the mod.
 

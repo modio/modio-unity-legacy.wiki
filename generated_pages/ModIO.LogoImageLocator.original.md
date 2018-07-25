@@ -4,7 +4,5 @@ public string original;
 
 ## Description
 
-URL to the full-sized logo. </summmary> 
-
-
+URL to the full-sized logo. </summmary>
 

@@ -4,7 +4,5 @@ public [ModTag](ModIO.ModTag) tags;
 
 ## Description
 
-Contains mod tag data. 
-
-
+Contains mod tag data.
 

@@ -6,5 +6,3 @@ public string fileName;
 
 Icon filename including extension.
 
-
-

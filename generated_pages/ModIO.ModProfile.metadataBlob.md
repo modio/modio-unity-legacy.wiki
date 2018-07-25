@@ -4,7 +4,5 @@ public string metadataBlob;
 
 ## Description
 
-Metadata stored by the game developer. 
-
-
+Metadata stored by the game developer.
 

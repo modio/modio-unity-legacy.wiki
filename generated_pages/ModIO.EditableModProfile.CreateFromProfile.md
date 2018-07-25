@@ -7,3 +7,7 @@ public static [EditableModProfile](ModIO.EditableModProfile) CreateFromProfile([
 | Name | Description |
 | - | - |
 | profile |  |
+
+## Returns
+
+**[EditableModProfile](ModIO.EditableModProfile)**: Result of the function calculations

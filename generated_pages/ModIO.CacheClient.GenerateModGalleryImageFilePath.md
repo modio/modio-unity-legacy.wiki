@@ -9,3 +9,7 @@ public static string GenerateModGalleryImageFilePath(int modId, string imageFile
 | modId |  |
 | imageFileName |  |
 | size |  |
+
+## Returns
+
+**string**: Result of the function calculations

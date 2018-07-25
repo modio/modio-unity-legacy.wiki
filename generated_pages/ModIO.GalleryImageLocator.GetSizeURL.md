@@ -7,3 +7,7 @@ public string GetSizeURL([ModGalleryImageSize](ModIO.ModGalleryImageSize) size);
 | Name | Description |
 | - | - |
 | size |  |
+
+## Returns
+
+**string**: Result of the function calculations

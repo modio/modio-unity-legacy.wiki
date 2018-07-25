@@ -7,3 +7,7 @@ public static [ImageLocatorData](ModIO.ImageLocatorData) CreateFromImageLocator(
 | Name | Description |
 | - | - |
 | locator |  |
+
+## Returns
+
+**[ImageLocatorData](ModIO.ImageLocatorData)**: Result of the function calculations

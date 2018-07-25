@@ -8,3 +8,7 @@ public static [Modfile](ModIO.Modfile) LoadModfile(int modId, int modfileId);
 | - | - |
 | modId |  |
 | modfileId |  |
+
+## Returns
+
+**[Modfile](ModIO.Modfile)**: Result of the function calculations

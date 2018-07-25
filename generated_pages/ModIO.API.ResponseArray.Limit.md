@@ -4,7 +4,5 @@ public int Limit { public get; }
 
 ## Description
 
-Maximum number of results returned. 
-
-
+Maximum number of results returned.
 

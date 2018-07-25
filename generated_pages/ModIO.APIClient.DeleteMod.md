@@ -9,9 +9,8 @@ public static void DeleteMod(int modId, Action[[APIMessage](ModIO.APIMessage)] s
 | modId |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Delete a mod profile. Successful request will return 204 No Content and create a [[ModIO.ModEvent]] with the type [[ModIO.ModEventType.ModUnavailable]]. 
-
-
+Delete a mod profile. Successful request will return 204 No Content and create a [[ModIO.ModEvent]] with the type [[ModIO.ModEventType.ModUnavailable]].
 

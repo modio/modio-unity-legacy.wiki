@@ -4,7 +4,5 @@ public int karmaGuest;
 
 ## Description
 
-Karma received for guest comments (can be postive or negative). 
-
-
+Karma received for guest comments (can be postive or negative).
 

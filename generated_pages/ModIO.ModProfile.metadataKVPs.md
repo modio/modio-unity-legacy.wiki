@@ -4,7 +4,5 @@ public [MetadataKVP](ModIO.MetadataKVP) metadataKVPs;
 
 ## Description
 
-Contains key-value metadata. 
-
-
+Contains key-value metadata.
 

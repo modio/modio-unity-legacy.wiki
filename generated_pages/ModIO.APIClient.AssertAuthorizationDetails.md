@@ -7,3 +7,7 @@ private static bool AssertAuthorizationDetails(bool isUserTokenRequired);
 | Name | Description |
 | - | - |
 | isUserTokenRequired |  |
+
+## Returns
+
+**bool**: Result of the function calculations

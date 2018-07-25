@@ -6,13 +6,12 @@ public static void GetUserModfiles([RequestFilter](ModIO.RequestFilter) filter, 
 
 | Name | Description |
 | - | - |
-| filter |  |
+| filter | The filter to be applied to the request |
 | pagination |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Get all modfiles the authenticated user uploaded. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.Modfile]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. 
-
-
+Get all modfiles the authenticated user uploaded. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.Modfile]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want.
 

@@ -10,9 +10,8 @@ public static void GetAllModEvents([RequestFilter](ModIO.RequestFilter) filter, 
 | pagination |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Get all mods events for the corresponding game sorted by latest event first. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModEvent]]. 
-
-
+Get all mods events for the corresponding game sorted by latest event first. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModEvent]].
 

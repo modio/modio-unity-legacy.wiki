@@ -4,7 +4,5 @@ public int modId;
 
 ## Description
 
-Unique id of the mod that is the dependency. 
-
-
+Unique id of the mod that is the dependency.
 

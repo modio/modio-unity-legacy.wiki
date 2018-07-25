@@ -8,3 +8,7 @@ public static string GenerateModLogoFilePath(int modId, [LogoSize](ModIO.LogoSiz
 | - | - |
 | modId |  |
 | size |  |
+
+## Returns
+
+**string**: Result of the function calculations

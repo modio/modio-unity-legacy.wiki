@@ -6,5 +6,3 @@ public string timezone;
 
 Timezone of the user, format is country/city.
 
-
-

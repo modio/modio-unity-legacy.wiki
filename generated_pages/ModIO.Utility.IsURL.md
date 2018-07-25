@@ -7,3 +7,7 @@ public static bool IsURL(string toCheck);
 | Name | Description |
 | - | - |
 | toCheck |  |
+
+## Returns
+
+**bool**: Result of the function calculations

@@ -7,3 +7,7 @@ public string GetSizeURL([IconSize](ModIO.IconSize) size);
 | Name | Description |
 | - | - |
 | size |  |
+
+## Returns
+
+**string**: Result of the function calculations

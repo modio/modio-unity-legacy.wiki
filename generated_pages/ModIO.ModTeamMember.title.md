@@ -4,7 +4,5 @@ public string title;
 
 ## Description
 
-Custom title given to the user in this team. 
-
-
+Custom title given to the user in this team.
 

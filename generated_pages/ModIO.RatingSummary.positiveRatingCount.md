@@ -6,5 +6,3 @@ public int positiveRatingCount;
 
 Number of positive ratings.
 
-
-

@@ -6,5 +6,3 @@ public [AvatarImageLocator](ModIO.AvatarImageLocator) avatarLocator;
 
 Contains avatar data.
 
-
-

@@ -6,5 +6,3 @@ public [ModfileVirusScanResult](ModIO.ModfileVirusScanResult) virusScanResult;
 
 Was a virus detected:
 
-
-

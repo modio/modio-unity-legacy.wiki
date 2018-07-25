@@ -6,5 +6,3 @@ public string url;
 
 URL to the full-sized header image.
 
-
-

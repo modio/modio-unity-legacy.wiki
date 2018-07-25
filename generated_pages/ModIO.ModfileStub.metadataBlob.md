@@ -6,5 +6,3 @@ public string metadataBlob;
 
 Metadata stored by the game developer for this file.
 
-
-

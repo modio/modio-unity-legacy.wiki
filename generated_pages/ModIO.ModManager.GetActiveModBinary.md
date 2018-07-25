@@ -7,3 +7,7 @@ public static [ModBinaryRequest](ModIO.ModBinaryRequest) GetActiveModBinary([Mod
 | Name | Description |
 | - | - |
 | profile |  |
+
+## Returns
+
+**[ModBinaryRequest](ModIO.ModBinaryRequest)**: Result of the function calculations

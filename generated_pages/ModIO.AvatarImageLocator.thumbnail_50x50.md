@@ -6,5 +6,3 @@ public string thumbnail_50x50;
 
 URL to the small avatar thumbnail.
 
-
-

@@ -6,5 +6,3 @@ public string virusScanHash;
 
 VirusTotal proprietary hash to view the scan results.
 
-
-

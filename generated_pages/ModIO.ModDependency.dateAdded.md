@@ -4,7 +4,5 @@ public int dateAdded;
 
 ## Description
 
-Unix timestamp of date the dependency was added. 
-
-
+Unix timestamp of date the dependency was added.
 

@@ -4,7 +4,5 @@ public int dateUpdated;
 
 ## Description
 
-Unix timestamp of date mod was updated. 
-
-
+Unix timestamp of date mod was updated.
 

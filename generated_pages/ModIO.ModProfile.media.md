@@ -4,7 +4,5 @@ public [ModMediaCollection](ModIO.ModMediaCollection) media;
 
 ## Description
 
-Contains mod media data. 
-
-
+Contains mod media data.
 

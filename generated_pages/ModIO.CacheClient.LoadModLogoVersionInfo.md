@@ -7,3 +7,7 @@ public static Dictionary[[LogoSize](ModIO.LogoSize),,string] LoadModLogoVersionI
 | Name | Description |
 | - | - |
 | modId |  |
+
+## Returns
+
+**Dictionary[[LogoSize](ModIO.LogoSize),,string]**: Result of the function calculations

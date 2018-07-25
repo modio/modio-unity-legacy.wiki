@@ -7,3 +7,7 @@ public string GenerateFilterString(string fieldName);
 | Name | Description |
 | - | - |
 | fieldName |  |
+
+## Returns
+
+**string**: Result of the function calculations

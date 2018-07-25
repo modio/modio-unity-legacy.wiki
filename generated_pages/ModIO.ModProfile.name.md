@@ -4,7 +4,5 @@ public string name;
 
 ## Description
 
-Name of the mod. 
-
-
+Name of the mod.
 

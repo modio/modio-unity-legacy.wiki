@@ -6,5 +6,3 @@ public string original;
 
 summary>URL to the small icon thumbnail.
 
-
-

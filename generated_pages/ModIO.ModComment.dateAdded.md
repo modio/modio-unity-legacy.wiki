@@ -4,7 +4,5 @@ public int dateAdded;
 
 ## Description
 
-Unix timestamp of date the comment was posted. 
-
-
+Unix timestamp of date the comment was posted.
 

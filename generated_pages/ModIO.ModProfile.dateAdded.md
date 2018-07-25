@@ -4,7 +4,5 @@ public int dateAdded;
 
 ## Description
 
-Unix timestamp of date mod was registered. 
-
-
+Unix timestamp of date mod was registered.
 

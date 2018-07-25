@@ -8,3 +8,7 @@ public static [BinaryUpload](ModIO.API.BinaryUpload) Create(string fileName, byt
 | - | - |
 | fileName |  |
 | data |  |
+
+## Returns
+
+**[BinaryUpload](ModIO.API.BinaryUpload)**: Result of the function calculations

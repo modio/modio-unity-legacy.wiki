@@ -4,7 +4,5 @@ public int id;
 
 ## Description
 
-Unique team member id. 
-
-
+Unique team member id.
 

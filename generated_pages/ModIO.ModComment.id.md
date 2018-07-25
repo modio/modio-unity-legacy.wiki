@@ -4,7 +4,5 @@ public int id;
 
 ## Description
 
-Unique id of the comment. 
-
-
+Unique id of the comment.
 

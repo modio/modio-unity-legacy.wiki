@@ -4,7 +4,5 @@ public string description;
 
 ## Description
 
-Detailed description of the mod which allows HTML. 
-
-
+Detailed description of the mod which allows HTML.
 

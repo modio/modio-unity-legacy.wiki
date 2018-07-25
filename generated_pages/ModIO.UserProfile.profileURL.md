@@ -6,5 +6,3 @@ public string profileURL;
 
 URL to the user's mod.io profile.
 
-
-

@@ -8,3 +8,7 @@ public static bool Like(thisstring toSearch, string toFind);
 | - | - |
 | toSearch |  |
 | toFind |  |
+
+## Returns
+
+**bool**: Result of the function calculations

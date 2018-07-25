@@ -8,3 +8,7 @@ public static UnityWebRequest GeneratePutRequest(string endpointURL, [StringValu
 | - | - |
 | endpointURL |  |
 | valueFields |  |
+
+## Returns
+
+**UnityWebRequest**: Result of the function calculations

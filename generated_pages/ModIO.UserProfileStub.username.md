@@ -6,5 +6,3 @@ public string username;
 
 Username of the user.
 
-
-

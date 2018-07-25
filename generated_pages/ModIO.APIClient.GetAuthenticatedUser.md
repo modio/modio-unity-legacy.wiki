@@ -8,9 +8,8 @@ public static void GetAuthenticatedUser(Action[[UserProfile](ModIO.UserProfile)]
 | - | - |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Get the authenticated user details. Successful request will return a single [[ModIO.UserProfile]]. 
-
-
+Get the authenticated user details. Successful request will return a single [[ModIO.UserProfile]].
 

@@ -6,5 +6,3 @@ public int dateOnline;
 
 Unix timestamp of date the user was last online.
 
-
-

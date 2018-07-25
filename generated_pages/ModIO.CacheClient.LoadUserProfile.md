@@ -7,3 +7,7 @@ public static [UserProfile](ModIO.UserProfile) LoadUserProfile(int userId);
 | Name | Description |
 | - | - |
 | userId |  |
+
+## Returns
+
+**[UserProfile](ModIO.UserProfile)**: Result of the function calculations

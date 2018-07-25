@@ -4,7 +4,5 @@ public int dateUpdated;
 
 ## Description
 
-Unix timestamp of date game was updated. 
-
-
+Unix timestamp of date game was updated.
 

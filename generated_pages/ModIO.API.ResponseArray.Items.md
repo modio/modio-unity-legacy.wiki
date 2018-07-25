@@ -4,7 +4,5 @@ public T[] Items { public get; }
 
 ## Description
 
-The data returned by the request 
-
-
+The data returned by the request
 

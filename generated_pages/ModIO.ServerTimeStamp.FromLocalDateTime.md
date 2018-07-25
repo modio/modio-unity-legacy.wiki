@@ -7,3 +7,7 @@ public static int FromLocalDateTime(DateTime localDateTime);
 | Name | Description |
 | - | - |
 | localDateTime |  |
+
+## Returns
+
+**int**: Result of the function calculations

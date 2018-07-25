@@ -4,7 +4,5 @@ public int userId;
 
 ## Description
 
-Unique id of the user who performed the action. 
-
-
+Unique id of the user who performed the action.
 

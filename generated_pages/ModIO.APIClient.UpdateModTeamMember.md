@@ -11,9 +11,8 @@ public static void UpdateModTeamMember(int modId, int teamMemberId, [UpdateModTe
 | parameters |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Update a mod team members details. Successful request will return an [[ModIO.APIMessage]]. 
-
-
+Update a mod team members details. Successful request will return an [[ModIO.APIMessage]].
 

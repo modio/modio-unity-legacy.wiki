@@ -7,3 +7,7 @@ public static List[[ModTeamMember](ModIO.ModTeamMember)] LoadModTeam(int modId);
 | Name | Description |
 | - | - |
 | modId |  |
+
+## Returns
+
+**List[[ModTeamMember](ModIO.ModTeamMember)]**: Result of the function calculations

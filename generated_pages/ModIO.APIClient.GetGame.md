@@ -8,9 +8,8 @@ public static void GetGame(Action[[GameProfile](ModIO.GameProfile)] successCallb
 | - | - |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Get a game. Successful request will return a single [[ModIO.GameProfile]]. 
-
-
+Get a game. Successful request will return a single [[ModIO.GameProfile]].
 

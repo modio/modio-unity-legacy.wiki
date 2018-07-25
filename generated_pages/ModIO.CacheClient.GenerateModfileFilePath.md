@@ -8,3 +8,7 @@ public static string GenerateModfileFilePath(int modId, int modfileId);
 | - | - |
 | modId |  |
 | modfileId |  |
+
+## Returns
+
+**string**: Result of the function calculations

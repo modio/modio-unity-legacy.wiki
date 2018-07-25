@@ -10,9 +10,8 @@ public static void GetModfile(int modId, int modfileId, Action[[Modfile](ModIO.M
 | modfileId |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Get a file. Successful request will return a single [[ModIO.Modfile]]. 
-
-
+Get a file. Successful request will return a single [[ModIO.Modfile]].
 

@@ -6,5 +6,3 @@ public string version;
 
 Release version this file represents.
 
-
-

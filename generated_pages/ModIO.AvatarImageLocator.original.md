@@ -6,5 +6,3 @@ public string original;
 
 URL to the full-sized avatar.
 
-
-

@@ -7,3 +7,7 @@ public static string GenerateUserProfileFilePath(int userId);
 | Name | Description |
 | - | - |
 | userId |  |
+
+## Returns
+
+**string**: Result of the function calculations

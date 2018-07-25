@@ -9,3 +9,7 @@ public static [ModBinaryRequest](ModIO.ModBinaryRequest) DownloadModBinary(int m
 | modId |  |
 | modfileId |  |
 | downloadFilePath |  |
+
+## Returns
+
+**[ModBinaryRequest](ModIO.ModBinaryRequest)**: Result of the function calculations

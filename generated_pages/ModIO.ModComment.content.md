@@ -4,7 +4,5 @@ public string content;
 
 ## Description
 
-Contents of the comment. 
-
-
+Contents of the comment.
 

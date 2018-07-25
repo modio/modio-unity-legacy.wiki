@@ -4,7 +4,5 @@ public [HeaderImageLocator](ModIO.HeaderImageLocator) headerImageLocator;
 
 ## Description
 
-Contains header data. 
-
-
+Contains header data.
 

@@ -6,5 +6,3 @@ public int id;
 
 Unique id of the user.
 
-
-

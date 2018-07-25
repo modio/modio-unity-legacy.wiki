@@ -6,5 +6,3 @@ public int fileSize;
 
 Size of the file in bytes.
 
-
-

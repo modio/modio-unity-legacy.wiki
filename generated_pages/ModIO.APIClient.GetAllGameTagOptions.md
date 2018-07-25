@@ -8,9 +8,8 @@ public static void GetAllGameTagOptions(Action[[ResponseArray](ModIO.API.Respons
 | - | - |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Get all tags for the corresponding game, that can be applied to any of its mods. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModTagCategory]]. 
-
-
+Get all tags for the corresponding game, that can be applied to any of its mods. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModTagCategory]].
 

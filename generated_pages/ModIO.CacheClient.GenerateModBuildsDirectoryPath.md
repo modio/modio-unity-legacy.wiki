@@ -7,3 +7,7 @@ public static string GenerateModBuildsDirectoryPath(int modId);
 | Name | Description |
 | - | - |
 | modId |  |
+
+## Returns
+
+**string**: Result of the function calculations

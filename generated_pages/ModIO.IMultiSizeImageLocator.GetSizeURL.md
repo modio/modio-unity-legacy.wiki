@@ -7,3 +7,7 @@ public string GetSizeURL(E size);
 | Name | Description |
 | - | - |
 | size |  |
+
+## Returns
+
+**string**: Result of the function calculations

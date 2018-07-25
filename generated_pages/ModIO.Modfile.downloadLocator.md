@@ -6,5 +6,3 @@ public [ModfileLocator](ModIO.ModfileLocator) downloadLocator;
 
 Contains download data.
 
-
-

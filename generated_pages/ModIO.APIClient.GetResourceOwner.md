@@ -10,9 +10,8 @@ public static void GetResourceOwner([APIResourceType](ModIO.APIResourceType) res
 | resourceID |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Get the user that is the original submitter of a resource. Successful request will return a single [[ModIO.UserProfile]]. 
-
-
+Get the user that is the original submitter of a resource. Successful request will return a single [[ModIO.UserProfile]].
 

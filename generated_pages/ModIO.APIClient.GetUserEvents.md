@@ -10,9 +10,8 @@ public static void GetUserEvents([RequestFilter](ModIO.RequestFilter) filter, [P
 | pagination |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Get events that have been fired specific to the user. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.UserEvent]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. 
-
-
+Get events that have been fired specific to the user. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.UserEvent]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want.
 

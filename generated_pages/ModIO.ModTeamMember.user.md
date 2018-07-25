@@ -4,7 +4,5 @@ public [UserProfileStub](ModIO.UserProfileStub) user;
 
 ## Description
 
-Contains user data. 
-
-
+Contains user data.
 

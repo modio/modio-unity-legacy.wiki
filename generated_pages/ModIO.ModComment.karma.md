@@ -4,7 +4,5 @@ public int karma;
 
 ## Description
 
-Karma received for the comment (can be postive or negative). 
-
-
+Karma received for the comment (can be postive or negative).
 

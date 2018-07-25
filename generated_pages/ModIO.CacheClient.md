@@ -13,7 +13,7 @@ static class in ModIO
 | Name | Description |
 | - | - |
 | [CacheClient](ModIO.CacheClient.CacheClient) |  |
-| [TrySetCacheDirectory](ModIO.CacheClient.TrySetCacheDirectory) |  |
+| [TrySetCacheDirectory](ModIO.CacheClient.TrySetCacheDirectory) | Attempts to set the directory used for the cache by the cache client |
 | [GetCacheDirectory](ModIO.CacheClient.GetCacheDirectory) |  |
 | [GenerateModDirectoryPath](ModIO.CacheClient.GenerateModDirectoryPath) |  |
 | [GenerateModBuildsDirectoryPath](ModIO.CacheClient.GenerateModBuildsDirectoryPath) |  |

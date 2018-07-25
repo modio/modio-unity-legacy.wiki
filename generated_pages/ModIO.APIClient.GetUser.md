@@ -9,9 +9,8 @@ public static void GetUser(int userID, Action[[UserProfile](ModIO.UserProfile)] 
 | userID |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Get a user. Successful request will return a single [[ModIO.UserProfile]]. 
-
-
+Get a user. Successful request will return a single [[ModIO.UserProfile]].
 

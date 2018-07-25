@@ -8,3 +8,7 @@ public static byte[] LoadModBinaryZip(int modId, int modfileId);
 | - | - |
 | modId |  |
 | modfileId |  |
+
+## Returns
+
+**byte[]**: Result of the function calculations

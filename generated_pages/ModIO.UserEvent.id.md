@@ -4,7 +4,5 @@ public int id;
 
 ## Description
 
-Unique id of the event object. 
-
-
+Unique id of the event object.
 

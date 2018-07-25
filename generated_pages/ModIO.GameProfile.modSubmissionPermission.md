@@ -4,7 +4,5 @@ public [GameModSubmissionPermission](ModIO.GameModSubmissionPermission) modSubmi
 
 ## Description
 
-Submission process modders must follow: 
-
-
+Submission process modders must follow:
 

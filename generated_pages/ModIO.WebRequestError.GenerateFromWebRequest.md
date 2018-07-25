@@ -7,3 +7,7 @@ public static [WebRequestError](ModIO.WebRequestError) GenerateFromWebRequest(Un
 | Name | Description |
 | - | - |
 | webRequest |  |
+
+## Returns
+
+**[WebRequestError](ModIO.WebRequestError)**: Result of the function calculations

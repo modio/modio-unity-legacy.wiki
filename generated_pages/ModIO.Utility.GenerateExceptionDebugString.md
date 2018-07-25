@@ -7,3 +7,7 @@ public static string GenerateExceptionDebugString(Exception e);
 | Name | Description |
 | - | - |
 | e |  |
+
+## Returns
+
+**string**: Result of the function calculations

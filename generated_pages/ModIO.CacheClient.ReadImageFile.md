@@ -7,3 +7,7 @@ public static Texture2D ReadImageFile(string filePath);
 | Name | Description |
 | - | - |
 | filePath |  |
+
+## Returns
+
+**Texture2D**: Result of the function calculations

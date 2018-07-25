@@ -4,7 +4,5 @@ public [ModTagCategory](ModIO.ModTagCategory) tagCategories;
 
 ## Description
 
-Groups of tags configured by the game developer, that mods can select. 
-
-
+Groups of tags configured by the game developer, that mods can select.
 

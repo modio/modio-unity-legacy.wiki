@@ -9,3 +9,7 @@ public static UnityWebRequest GenerateGetRequest(string endpointURL, string filt
 | endpointURL |  |
 | filterString |  |
 | pagination |  |
+
+## Returns
+
+**UnityWebRequest**: Result of the function calculations

@@ -2,3 +2,7 @@
 
 private IEnumeratorIEnumerable. GetEnumerator();
 
+
+## Returns
+
+**IEnumeratorIEnumerable.**: Result of the function calculations

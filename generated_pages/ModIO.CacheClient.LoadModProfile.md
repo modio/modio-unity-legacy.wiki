@@ -7,3 +7,7 @@ public static [ModProfile](ModIO.ModProfile) LoadModProfile(int modId);
 | Name | Description |
 | - | - |
 | modId |  |
+
+## Returns
+
+**[ModProfile](ModIO.ModProfile)**: Result of the function calculations

@@ -9,3 +9,7 @@ public static [ImageRequest](ModIO.ImageRequest) DownloadModGalleryImage([ModPro
 | profile |  |
 | imageFileName |  |
 | size |  |
+
+## Returns
+
+**[ImageRequest](ModIO.ImageRequest)**: Result of the function calculations

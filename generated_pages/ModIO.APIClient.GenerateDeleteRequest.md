@@ -8,3 +8,7 @@ public static UnityWebRequest GenerateDeleteRequest(string endpointURL, [StringV
 | - | - |
 | endpointURL |  |
 | valueFields |  |
+
+## Returns
+
+**UnityWebRequest**: Result of the function calculations

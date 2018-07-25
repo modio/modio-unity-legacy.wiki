@@ -4,7 +4,5 @@ public string fileName;
 
 ## Description
 
-Logo filename including extension. </summmary> 
-
-
+Logo filename including extension. </summmary>
 

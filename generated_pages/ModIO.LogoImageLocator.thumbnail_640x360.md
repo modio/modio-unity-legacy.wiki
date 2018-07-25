@@ -4,7 +4,5 @@ public string thumbnail_640x360;
 
 ## Description
 
-URL to the medium logo thumbnail. </summmary> 
-
-
+URL to the medium logo thumbnail. </summmary>
 

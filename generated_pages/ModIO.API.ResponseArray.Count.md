@@ -4,7 +4,5 @@ public int Count { public get; }
 
 ## Description
 
-Number of results returned in the current request. 
-
-
+Number of results returned in the current request.
 

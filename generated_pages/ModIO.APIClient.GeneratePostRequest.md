@@ -9,3 +9,7 @@ public static UnityWebRequest GeneratePostRequest(string endpointURL, [StringVal
 | endpointURL |  |
 | valueFields |  |
 | dataFields |  |
+
+## Returns
+
+**UnityWebRequest**: Result of the function calculations

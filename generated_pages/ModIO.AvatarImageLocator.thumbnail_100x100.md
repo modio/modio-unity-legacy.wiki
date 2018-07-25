@@ -6,5 +6,3 @@ public string thumbnail_100x100;
 
 URL to the medium avatar thumbnail.
 
-
-

@@ -2,3 +2,7 @@
 
 public static string GetCacheDirectory();
 
+
+## Returns
+
+**string**: Result of the function calculations

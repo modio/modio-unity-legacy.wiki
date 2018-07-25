@@ -7,3 +7,7 @@ public static [MetadataKVP](ModIO.MetadataKVP) DictionaryToArray(Dictionary[stri
 | Name | Description |
 | - | - |
 | metaDictionary |  |
+
+## Returns
+
+**[MetadataKVP](ModIO.MetadataKVP)**: Result of the function calculations

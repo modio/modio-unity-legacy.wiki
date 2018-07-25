@@ -8,3 +8,7 @@ public static Texture2D LoadModLogo(int modId, [LogoSize](ModIO.LogoSize) size);
 | - | - |
 | modId |  |
 | size |  |
+
+## Returns
+
+**Texture2D**: Result of the function calculations

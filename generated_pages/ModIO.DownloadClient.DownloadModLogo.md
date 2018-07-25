@@ -8,3 +8,7 @@ public static [ImageRequest](ModIO.ImageRequest) DownloadModLogo([ModProfile](Mo
 | - | - |
 | profile |  |
 | size |  |
+
+## Returns
+
+**[ImageRequest](ModIO.ImageRequest)**: Result of the function calculations

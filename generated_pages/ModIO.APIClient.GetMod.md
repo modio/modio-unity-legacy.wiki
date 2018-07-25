@@ -9,9 +9,8 @@ public static void GetMod(int modId, Action[[ModProfile](ModIO.ModProfile)] succ
 | modId |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Get a mod. Successful request will return a single [[ModIO.ModProfile]]. 
-
-
+Get a mod. Successful request will return a single [[ModIO.ModProfile]].
 

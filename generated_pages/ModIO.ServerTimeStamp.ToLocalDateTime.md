@@ -7,3 +7,7 @@ public static DateTime ToLocalDateTime(int serverTimeStamp);
 | Name | Description |
 | - | - |
 | serverTimeStamp |  |
+
+## Returns
+
+**DateTime**: Result of the function calculations

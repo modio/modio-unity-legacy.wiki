@@ -7,3 +7,7 @@ public static string ResourceTypeToAPIString([ReportedResourceType](ModIO.Report
 | Name | Description |
 | - | - |
 | resourceType |  |
+
+## Returns
+
+**string**: Result of the function calculations

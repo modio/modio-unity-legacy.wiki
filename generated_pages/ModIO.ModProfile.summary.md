@@ -4,7 +4,5 @@ public string summary;
 
 ## Description
 
-Summary of the mod. 
-
-
+Summary of the mod.
 

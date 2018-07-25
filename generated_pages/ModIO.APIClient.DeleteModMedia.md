@@ -10,9 +10,8 @@ public static void DeleteModMedia(int modId, [DeleteModMediaParameters](ModIO.AP
 | parameters |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Delete images, sketchfab or youtube links from a mod profile. Successful request will return 204 No Content. 
-
-
+Delete images, sketchfab or youtube links from a mod profile. Successful request will return 204 No Content.
 

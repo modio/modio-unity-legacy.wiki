@@ -4,7 +4,5 @@ public [RatingSummary](ModIO.RatingSummary) ratingSummary;
 
 ## Description
 
-Contains ratings summary. 
-
-
+Contains ratings summary.
 

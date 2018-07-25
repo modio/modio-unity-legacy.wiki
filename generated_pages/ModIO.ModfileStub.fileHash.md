@@ -6,5 +6,3 @@ public [FileHash](ModIO.FileHash) fileHash;
 
 Contains filehash data.
 
-
-

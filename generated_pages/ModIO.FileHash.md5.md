@@ -6,5 +6,3 @@ public string md5;
 
 MD5 hash of a file.
 
-
-

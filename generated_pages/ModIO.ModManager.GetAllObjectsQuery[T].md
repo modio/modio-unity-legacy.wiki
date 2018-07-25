@@ -9,3 +9,7 @@ private delegatevoid GetAllObjectsQuery[T]([PaginationParameters](ModIO.API.Pagi
 | pagination |  |
 | onSuccess |  |
 | onError |  |
+
+## Returns
+
+**delegatevoid**: Result of the function calculations

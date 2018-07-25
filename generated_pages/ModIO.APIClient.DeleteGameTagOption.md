@@ -9,9 +9,8 @@ public static void DeleteGameTagOption([DeleteGameTagOptionParameters](ModIO.API
 | parameters |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Delete an entire group of tags or individual tags. Successful request will return 204 No Content. 
-
-
+Delete an entire group of tags or individual tags. Successful request will return 204 No Content.
 

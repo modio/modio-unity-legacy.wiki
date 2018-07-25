@@ -4,7 +4,5 @@ public int gameId;
 
 ## Description
 
-Unique game id. 
-
-
+Unique game id.
 

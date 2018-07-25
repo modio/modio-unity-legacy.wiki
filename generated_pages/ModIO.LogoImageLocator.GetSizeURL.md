@@ -7,3 +7,7 @@ public string GetSizeURL([LogoSize](ModIO.LogoSize) size);
 | Name | Description |
 | - | - |
 | size |  |
+
+## Returns
+
+**string**: Result of the function calculations

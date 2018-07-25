@@ -7,3 +7,7 @@ public static int FromUTCDateTime(DateTime utcDateTime);
 | Name | Description |
 | - | - |
 | utcDateTime |  |
+
+## Returns
+
+**int**: Result of the function calculations

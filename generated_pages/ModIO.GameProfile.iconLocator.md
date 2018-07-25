@@ -4,7 +4,5 @@ public [IconImageLocator](ModIO.IconImageLocator) iconLocator;
 
 ## Description
 
-Contains icon data. 
-
-
+Contains icon data.
 

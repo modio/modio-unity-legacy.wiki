@@ -9,9 +9,8 @@ public static void AddGameMedia([AddGameMediaParameters](ModIO.API.AddGameMediaP
 | parameters |  |
 | successCallback |  |
 | errorCallback |  |
+
 ## Description
 
-Upload new media to a game. Successful request will return an [[ModIO.APIMessage]]. 
-
-
+Upload new media to a game. Successful request will return an [[ModIO.APIMessage]].
 

@@ -7,3 +7,7 @@ public static T ReadJsonObjectFile[T](string filePath);
 | Name | Description |
 | - | - |
 | filePath |  |
+
+## Returns
+
+**T**: Result of the function calculations
