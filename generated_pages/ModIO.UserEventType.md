@@ -5,8 +5,8 @@ enumeration in ModIO
 # Properties
 | Name | Description |
 | - | - |
-| _UNKNOWN |  |
-| TeamJoined |  |
-| TeamLeft |  |
-| ModSubscribed |  |
-| ModUnsubscribed |  |
+| [_UNKNOWN](ModIO.UserEventType._UNKNOWN) |  |
+| [TeamJoined](ModIO.UserEventType.TeamJoined) |  |
+| [TeamLeft](ModIO.UserEventType.TeamLeft) |  |
+| [ModSubscribed](ModIO.UserEventType.ModSubscribed) |  |
+| [ModUnsubscribed](ModIO.UserEventType.ModUnsubscribed) |  |

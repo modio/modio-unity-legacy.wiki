@@ -5,5 +5,5 @@ enumeration in ModIO
 # Properties
 | Name | Description |
 | - | - |
-| Clean |  |
-| FlaggedAsMalicious |  |
+| [Clean](ModIO.ModfileVirusScanResult.Clean) |  |
+| [FlaggedAsMalicious](ModIO.ModfileVirusScanResult.FlaggedAsMalicious) |  |

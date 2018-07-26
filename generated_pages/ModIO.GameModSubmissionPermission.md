@@ -5,5 +5,5 @@ enumeration in ModIO
 # Properties
 | Name | Description |
 | - | - |
-| ToolOnly |  |
-| Unrestricted |  |
+| [ToolOnly](ModIO.GameModSubmissionPermission.ToolOnly) |  |
+| [Unrestricted](ModIO.GameModSubmissionPermission.Unrestricted) |  |

@@ -1,0 +1,2 @@
+# [UserEventType](ModIO.UserEventType).TeamJoined
+

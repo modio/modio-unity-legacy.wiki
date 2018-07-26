@@ -5,5 +5,5 @@ enumeration in ModIO
 # Properties
 | Name | Description |
 | - | - |
-| GridView |  |
-| TableView |  |
+| [GridView](ModIO.GameModGalleryPresentation.GridView) |  |
+| [TableView](ModIO.GameModGalleryPresentation.TableView) |  |

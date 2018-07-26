@@ -5,5 +5,5 @@ enumeration in ModIO
 # Properties
 | Name | Description |
 | - | - |
-| ForbidMatureContent |  |
-| AllowMatureContent |  |
+| [ForbidMatureContent](ModIO.GameModContentPermission.ForbidMatureContent) |  |
+| [AllowMatureContent](ModIO.GameModContentPermission.AllowMatureContent) |  |

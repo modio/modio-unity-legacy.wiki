@@ -5,6 +5,6 @@ enumeration in ModIO
 # Properties
 | Name | Description |
 | - | - |
-| Game |  |
-| Mod |  |
-| User |  |
+| [Game](ModIO.ReportedResourceType.Game) |  |
+| [Mod](ModIO.ReportedResourceType.Mod) |  |
+| [User](ModIO.ReportedResourceType.User) |  |
