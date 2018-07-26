@@ -6,9 +6,14 @@ public static UnityWebRequest GeneratePutRequest(string endpointURL, [StringValu
 
 | Name | Description |
 | - | - |
-| endpointURL |  |
-| valueFields |  |
+| endpointURL | Endpoint URL for the request |
+| valueFields | The string values to be submitted with the PUT request |
 
 ## Returns
 
-**UnityWebRequest**: Result of the function calculations
+**UnityWebRequest**: A [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) initialized with the data for sending the API request
+
+## Description
+
+Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'PUT' request
+

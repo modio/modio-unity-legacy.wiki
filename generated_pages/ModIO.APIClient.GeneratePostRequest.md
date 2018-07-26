@@ -6,10 +6,15 @@ public static UnityWebRequest GeneratePostRequest(string endpointURL, [StringVal
 
 | Name | Description |
 | - | - |
-| endpointURL |  |
-| valueFields |  |
-| dataFields |  |
+| endpointURL | Endpoint URL for the request |
+| valueFields | The string values to be submitted with the POST request |
+| dataFields | The binary data to be submitted with the POST request |
 
 ## Returns
 
-**UnityWebRequest**: Result of the function calculations
+**UnityWebRequest**: A [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) initialized with the data for sending the API request
+
+## Description
+
+Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'POST' request
+

@@ -2,7 +2,7 @@
 
 | Class | Description |
 | - | - |
-| [APIClient](ModIO.APIClient) |  |
+| [APIClient](ModIO.APIClient) | This class provides a native wrapper for each of the endpoints available via the mod.io web API. |
 | [APIMessage](ModIO.APIMessage) |  |
 | [ApplicationImages](ModIO.ApplicationImages) |  |
 | [AvatarImageLocator](ModIO.AvatarImageLocator) |  |

@@ -2,33 +2,37 @@
 
 static class in ModIO
 
+## Description
+
+This class provides a native wrapper for each of the endpoints available via the mod.io web API.
 
 ## Constant Properties
 | Name | Description |
 | - | - |
-| [API_VERSION](ModIO.APIClient.API_VERSION) | Denotes the version of the mod.io web API that this class is compatible with |
-| [API_URL](ModIO.APIClient.API_URL) |  |
-| [UNITY_REQUEST_HEADER_KEYS](ModIO.APIClient.UNITY_REQUEST_HEADER_KEYS) |  |
-| [MODIO_REQUEST_HEADER_KEYS](ModIO.APIClient.MODIO_REQUEST_HEADER_KEYS) |  |
+| [API_VERSION](ModIO.APIClient.API_VERSION) | Denotes which version of the mod.io web API that this class is compatible with. |
+| [API_URL](ModIO.APIClient.API_URL) | The base URL for the web API |
+| [UNITY_REQUEST_HEADER_KEYS](ModIO.APIClient.UNITY_REQUEST_HEADER_KEYS) | Collection of the HTTP request header keys used by Unity |
+| [MODIO_REQUEST_HEADER_KEYS](ModIO.APIClient.MODIO_REQUEST_HEADER_KEYS) | Collection of the HTTP request header keys used by mod.io |
 
 ## Static Properties
 | Name | Description |
 | - | - |
-| [gameId](ModIO.APIClient.gameId) |  |
-| [gameAPIKey](ModIO.APIClient.gameAPIKey) |  |
-| [userAuthorizationToken](ModIO.APIClient.userAuthorizationToken) |  |
-| [languageCode](ModIO.APIClient.languageCode) |  |
+| [gameId](ModIO.APIClient.gameId) | Game ID that the APIClient should use when contacting the API |
+| [gameAPIKey](ModIO.APIClient.gameAPIKey) | Game API that the APIClient should use when contacting the API |
+| [userAuthorizationToken](ModIO.APIClient.userAuthorizationToken) | The user's OAuthToken that the APIClient should include when contacting the API |
+| [languageCode](ModIO.APIClient.languageCode) | The language code that designates requested language for the API response messages |
 
 ## Static Methods
 | Name | Description |
 | - | - |
-| [GenerateQuery](ModIO.APIClient.GenerateQuery) |  |
-| [GenerateGetRequest](ModIO.APIClient.GenerateGetRequest) |  |
-| [GeneratePutRequest](ModIO.APIClient.GeneratePutRequest) |  |
-| [GeneratePostRequest](ModIO.APIClient.GeneratePostRequest) |  |
-| [GenerateDeleteRequest](ModIO.APIClient.GenerateDeleteRequest) |  |
-| [SendRequest](ModIO.APIClient.SendRequest) |  |
-| [SendRequest\<T>](ModIO.APIClient.SendRequest[T]) |  |
+| [AssertAuthorizationDetails](ModIO.APIClient.AssertAuthorizationDetails) | Asserts that the required authorization data for making API requests is set. |
+| [GenerateQuery](ModIO.APIClient.GenerateQuery) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint request that requires no user authentication |
+| [GenerateGetRequest](ModIO.APIClient.GenerateGetRequest) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'GET' request |
+| [GeneratePutRequest](ModIO.APIClient.GeneratePutRequest) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'PUT' request |
+| [GeneratePostRequest](ModIO.APIClient.GeneratePostRequest) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'POST' request |
+| [GenerateDeleteRequest](ModIO.APIClient.GenerateDeleteRequest) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'DELETE' request |
+| [SendRequest](ModIO.APIClient.SendRequest) | Sends the request and attaches the callbacks to the [UnityWebRequestAsyncOperation](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequestAsyncOperation.html) that is created. |
+| [SendRequest\<T>](ModIO.APIClient.SendRequest[T]) | Sends the request and attaches the callbacks to the [UnityWebRequestAsyncOperation](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequestAsyncOperation.html) that is created, and attempts to parse the response. |
 | [SendSecurityCode](ModIO.APIClient.SendSecurityCode) |  |
 | [GetOAuthToken](ModIO.APIClient.GetOAuthToken) |  |
 | [GetAllGames](ModIO.APIClient.GetAllGames) | Get all games. Successful request will return an [[ModIO.API.ResponseArray]] of [[ModIO.GameProfile]]. We recommended reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
