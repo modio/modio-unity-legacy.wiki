@@ -1,8 +1,8 @@
 # [ResponseArray](ModIO.API.ResponseArray).GetEnumerator
 
-private IEnumeratorIEnumerable. GetEnumerator();
+public IEnumerator\<T> GetEnumerator();
 
 
 ## Returns
 
-**IEnumeratorIEnumerable.**: Result of the function calculations
+**IEnumerator\<T>**: Result of the function calculations

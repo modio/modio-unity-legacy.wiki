@@ -6,5 +6,3 @@ public int id;
 
 Unique game id.
 
-------[ FIELDS ]------
-
