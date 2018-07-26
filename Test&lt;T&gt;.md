@@ -1,1 +1,1 @@
-[[Test\<T>]]
+[Test\<T>](Test[T])
