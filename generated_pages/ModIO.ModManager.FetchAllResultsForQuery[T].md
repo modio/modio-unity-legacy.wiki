@@ -1,6 +1,6 @@
-# [ModManager](ModIO.ModManager).FetchAllResultsForQuery[T]
+# [ModManager](ModIO.ModManager).FetchAllResultsForQuery<T>
 
-private static void FetchAllResultsForQuery[T](GetAllObjectsQuery[T] query, Action[List[T]] onSuccess, Action[[WebRequestError](ModIO.WebRequestError)] onError);
+private static void FetchAllResultsForQuery<T>(GetAllObjectsQuery\<T> query, Action\<List\<T>> onSuccess, Action\<[WebRequestError](ModIO.WebRequestError)> onError);
 
 ## Parameters
 

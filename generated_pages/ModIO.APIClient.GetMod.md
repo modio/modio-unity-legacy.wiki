@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).GetMod
 
-public static void GetMod(int modId, Action[[ModProfile](ModIO.ModProfile)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void GetMod(int modId, Action\<[ModProfile](ModIO.ModProfile)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

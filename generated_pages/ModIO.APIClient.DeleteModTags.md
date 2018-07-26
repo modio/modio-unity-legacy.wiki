@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).DeleteModTags
 
-public static void DeleteModTags(int modId, [DeleteModTagsParameters](ModIO.API.DeleteModTagsParameters) parameters, Action[[APIMessage](ModIO.APIMessage)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void DeleteModTags(int modId, [DeleteModTagsParameters](ModIO.API.DeleteModTagsParameters) parameters, Action\<[APIMessage](ModIO.APIMessage)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

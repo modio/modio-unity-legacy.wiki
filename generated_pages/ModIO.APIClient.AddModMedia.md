@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).AddModMedia
 
-public static void AddModMedia(int modId, [AddModMediaParameters](ModIO.API.AddModMediaParameters) parameters, Action[[APIMessage](ModIO.APIMessage)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void AddModMedia(int modId, [AddModMediaParameters](ModIO.API.AddModMediaParameters) parameters, Action\<[APIMessage](ModIO.APIMessage)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

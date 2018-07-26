@@ -1,6 +1,6 @@
-# [CacheClient](ModIO.CacheClient).ReadJsonObjectFile[T]
+# [CacheClient](ModIO.CacheClient).ReadJsonObjectFile<T>
 
-public static T ReadJsonObjectFile[T](string filePath);
+public static T ReadJsonObjectFile<T>(string filePath);
 
 ## Parameters
 

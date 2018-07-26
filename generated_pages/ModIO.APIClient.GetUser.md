@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).GetUser
 
-public static void GetUser(int userID, Action[[UserProfile](ModIO.UserProfile)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void GetUser(int userID, Action\<[UserProfile](ModIO.UserProfile)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

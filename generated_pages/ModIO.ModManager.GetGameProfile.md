@@ -1,6 +1,6 @@
 # [ModManager](ModIO.ModManager).GetGameProfile
 
-public static void GetGameProfile(Action[[GameProfile](ModIO.GameProfile)] onSuccess, Action[[WebRequestError](ModIO.WebRequestError)] onError);
+public static void GetGameProfile(Action\<[GameProfile](ModIO.GameProfile)> onSuccess, Action\<[WebRequestError](ModIO.WebRequestError)> onError);
 
 ## Parameters
 

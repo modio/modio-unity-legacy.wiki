@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).GetUserGames
 
-public static void GetUserGames(Action[[ResponseArray](ModIO.API.ResponseArray)[[GameProfile](ModIO.GameProfile)]] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void GetUserGames(Action\<[ResponseArray](ModIO.API.ResponseArray)\<[GameProfile](ModIO.GameProfile)>> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

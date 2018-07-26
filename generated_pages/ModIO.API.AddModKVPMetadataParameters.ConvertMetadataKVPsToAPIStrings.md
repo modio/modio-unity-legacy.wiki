@@ -1,6 +1,6 @@
 # [AddModKVPMetadataParameters](ModIO.API.AddModKVPMetadataParameters).ConvertMetadataKVPsToAPIStrings
 
-public static string[] ConvertMetadataKVPsToAPIStrings([MetadataKVP](ModIO.MetadataKVP) kvps);
+public static string[] ConvertMetadataKVPsToAPIStrings([MetadataKVP](ModIO.MetadataKVP)[] kvps);
 
 ## Parameters
 

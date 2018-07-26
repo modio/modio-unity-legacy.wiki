@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).DeleteModDependencies
 
-public static void DeleteModDependencies(int modId, [DeleteModDependenciesParameters](ModIO.API.DeleteModDependenciesParameters) parameters, Action[[APIMessage](ModIO.APIMessage)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void DeleteModDependencies(int modId, [DeleteModDependenciesParameters](ModIO.API.DeleteModDependenciesParameters) parameters, Action\<[APIMessage](ModIO.APIMessage)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

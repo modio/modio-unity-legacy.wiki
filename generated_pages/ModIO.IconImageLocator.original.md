@@ -4,5 +4,5 @@ public string original;
 
 ## Description
 
-summary>URL to the small icon thumbnail.
+URL to the full-sized icon.
 

@@ -1,6 +1,6 @@
 # [CacheClient](ModIO.CacheClient).LoadModTeam
 
-public static List[[ModTeamMember](ModIO.ModTeamMember)] LoadModTeam(int modId);
+public static List\<[ModTeamMember](ModIO.ModTeamMember)> LoadModTeam(int modId);
 
 ## Parameters
 
@@ -10,4 +10,4 @@ public static List[[ModTeamMember](ModIO.ModTeamMember)] LoadModTeam(int modId);
 
 ## Returns
 
-**List[[ModTeamMember](ModIO.ModTeamMember)]**: Result of the function calculations
+**List\<[ModTeamMember](ModIO.ModTeamMember)>**: Result of the function calculations

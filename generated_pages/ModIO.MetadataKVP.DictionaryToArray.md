@@ -1,6 +1,6 @@
 # [MetadataKVP](ModIO.MetadataKVP).DictionaryToArray
 
-public static [MetadataKVP](ModIO.MetadataKVP) DictionaryToArray(Dictionary[string,string] metaDictionary);
+public static [MetadataKVP](ModIO.MetadataKVP)[] DictionaryToArray(Dictionary\<string,string> metaDictionary);
 
 ## Parameters
 
@@ -10,4 +10,4 @@ public static [MetadataKVP](ModIO.MetadataKVP) DictionaryToArray(Dictionary[stri
 
 ## Returns
 
-**[MetadataKVP](ModIO.MetadataKVP)**: Result of the function calculations
+**[MetadataKVP](ModIO.MetadataKVP)[]**: Result of the function calculations

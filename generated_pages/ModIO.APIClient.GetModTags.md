@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).GetModTags
 
-public static void GetModTags(int modId, [RequestFilter](ModIO.RequestFilter) filter, [PaginationParameters](ModIO.API.PaginationParameters) pagination, Action[[ResponseArray](ModIO.API.ResponseArray)[[ModTag](ModIO.ModTag)]] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void GetModTags(int modId, [RequestFilter](ModIO.RequestFilter) filter, [PaginationParameters](ModIO.API.PaginationParameters) pagination, Action\<[ResponseArray](ModIO.API.ResponseArray)\<[ModTag](ModIO.ModTag)>> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

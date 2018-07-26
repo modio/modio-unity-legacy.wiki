@@ -2,7 +2,7 @@
 
 class in ModIO
 
-implements interfaces: [IMultiSizeImageLocator](ModIO.IMultiSizeImageLocator)[ModGalleryImageSize]
+implements interfaces: [IMultiSizeImageLocator](ModIO.IMultiSizeImageLocator)\<ModGalleryImageSize>
 
 
 # Public Methods

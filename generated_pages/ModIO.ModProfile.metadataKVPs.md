@@ -1,6 +1,6 @@
 # [ModProfile](ModIO.ModProfile).metadataKVPs
 
-public [MetadataKVP](ModIO.MetadataKVP) metadataKVPs;
+public [MetadataKVP](ModIO.MetadataKVP)[] metadataKVPs;
 
 ## Description
 

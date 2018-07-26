@@ -1,6 +1,6 @@
 # [ModProfile](ModIO.ModProfile).tags
 
-public [ModTag](ModIO.ModTag) tags;
+public [ModTag](ModIO.ModTag)[] tags;
 
 ## Description
 

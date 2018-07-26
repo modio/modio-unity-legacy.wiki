@@ -1,6 +1,6 @@
 # [ModManager](ModIO.ModManager).GetDownloadedBinaryStatus
 
-public static void GetDownloadedBinaryStatus([ModfileStub](ModIO.ModfileStub) modfile, Action[[ModBinaryStatus](ModIO.ModBinaryStatus)] callback);
+public static void GetDownloadedBinaryStatus([ModfileStub](ModIO.ModfileStub) modfile, Action\<[ModBinaryStatus](ModIO.ModBinaryStatus)> callback);
 
 ## Parameters
 

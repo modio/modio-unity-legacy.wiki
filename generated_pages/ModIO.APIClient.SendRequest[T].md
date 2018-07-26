@@ -1,6 +1,6 @@
-# [APIClient](ModIO.APIClient).SendRequest[T]
+# [APIClient](ModIO.APIClient).SendRequest<T>
 
-public static void SendRequest[T](UnityWebRequest webRequest, Action[T] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void SendRequest<T>(UnityWebRequest webRequest, Action\<T> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

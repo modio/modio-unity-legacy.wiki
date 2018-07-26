@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).GetAllGameTagOptions
 
-public static void GetAllGameTagOptions(Action[[ResponseArray](ModIO.API.ResponseArray)[[ModTagCategory](ModIO.ModTagCategory)]] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void GetAllGameTagOptions(Action\<[ResponseArray](ModIO.API.ResponseArray)\<[ModTagCategory](ModIO.ModTagCategory)>> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

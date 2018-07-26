@@ -2,5 +2,5 @@
 
 static class in ModIO
 
-inherits from: [EditableField](ModIO.EditableField)[int]
+inherits from: [EditableField](ModIO.EditableField)\<int>
 

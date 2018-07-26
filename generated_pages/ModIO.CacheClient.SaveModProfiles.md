@@ -1,6 +1,6 @@
 # [CacheClient](ModIO.CacheClient).SaveModProfiles
 
-public static void SaveModProfiles(IEnumerable[[ModProfile](ModIO.ModProfile)] modProfiles);
+public static void SaveModProfiles(IEnumerable\<[ModProfile](ModIO.ModProfile)> modProfiles);
 
 ## Parameters
 

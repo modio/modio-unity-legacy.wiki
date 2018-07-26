@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).AddModTeamMember
 
-public static void AddModTeamMember(int modId, [AddModTeamMemberParameters](ModIO.API.AddModTeamMemberParameters) parameters, Action[[APIMessage](ModIO.APIMessage)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void AddModTeamMember(int modId, [AddModTeamMemberParameters](ModIO.API.AddModTeamMemberParameters) parameters, Action\<[APIMessage](ModIO.APIMessage)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

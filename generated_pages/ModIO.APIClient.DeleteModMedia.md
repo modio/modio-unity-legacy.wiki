@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).DeleteModMedia
 
-public static void DeleteModMedia(int modId, [DeleteModMediaParameters](ModIO.API.DeleteModMediaParameters) parameters, Action successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void DeleteModMedia(int modId, [DeleteModMediaParameters](ModIO.API.DeleteModMediaParameters) parameters, Action successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

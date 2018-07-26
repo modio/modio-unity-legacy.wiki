@@ -6,3 +6,5 @@ public int Offset { public get; }
 
 Number of results skipped over.
 
+Defaults to 0 unless overridden by _offset.
+

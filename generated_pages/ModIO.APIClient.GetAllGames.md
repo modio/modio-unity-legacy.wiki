@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).GetAllGames
 
-public static void GetAllGames([RequestFilter](ModIO.RequestFilter) filter, [PaginationParameters](ModIO.API.PaginationParameters) pagination, Action[[ResponseArray](ModIO.API.ResponseArray)[[GameProfile](ModIO.GameProfile)]] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void GetAllGames([RequestFilter](ModIO.RequestFilter) filter, [PaginationParameters](ModIO.API.PaginationParameters) pagination, Action\<[ResponseArray](ModIO.API.ResponseArray)\<[GameProfile](ModIO.GameProfile)>> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

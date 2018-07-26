@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).AddModTags
 
-public static void AddModTags(int modId, [AddModTagsParameters](ModIO.API.AddModTagsParameters) parameters, Action[[APIMessage](ModIO.APIMessage)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void AddModTags(int modId, [AddModTagsParameters](ModIO.API.AddModTagsParameters) parameters, Action\<[APIMessage](ModIO.APIMessage)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

@@ -1,6 +1,6 @@
 # [ModMediaCollection](ModIO.ModMediaCollection).galleryImageLocators
 
-public [GalleryImageLocator](ModIO.GalleryImageLocator) galleryImageLocators;
+public [GalleryImageLocator](ModIO.GalleryImageLocator)[] galleryImageLocators;
 
 ## Description
 

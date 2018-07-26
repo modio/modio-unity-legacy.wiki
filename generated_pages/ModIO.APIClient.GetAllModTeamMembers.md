@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).GetAllModTeamMembers
 
-public static void GetAllModTeamMembers(int modId, [RequestFilter](ModIO.RequestFilter) filter, [PaginationParameters](ModIO.API.PaginationParameters) pagination, Action[[ResponseArray](ModIO.API.ResponseArray)[[ModTeamMember](ModIO.ModTeamMember)]] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void GetAllModTeamMembers(int modId, [RequestFilter](ModIO.RequestFilter) filter, [PaginationParameters](ModIO.API.PaginationParameters) pagination, Action\<[ResponseArray](ModIO.API.ResponseArray)\<[ModTeamMember](ModIO.ModTeamMember)>> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

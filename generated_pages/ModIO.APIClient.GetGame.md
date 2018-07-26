@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).GetGame
 
-public static void GetGame(Action[[GameProfile](ModIO.GameProfile)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void GetGame(Action\<[GameProfile](ModIO.GameProfile)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

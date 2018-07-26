@@ -6,6 +6,6 @@ class in ModIO.API
 # Public Methods
 | Name | Description |
 | - | - |
-| [SetStringValue[T]](ModIO.API.RequestParameters.SetStringValue[T]) |  |
-| [SetStringArrayValue[T]](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
+| [SetStringValue\<T>](ModIO.API.RequestParameters.SetStringValue[T]) |  |
+| [SetStringArrayValue\<T>](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
 | [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |

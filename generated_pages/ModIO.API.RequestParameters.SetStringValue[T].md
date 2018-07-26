@@ -1,6 +1,6 @@
-# [RequestParameters](ModIO.API.RequestParameters).SetStringValue[T]
+# [RequestParameters](ModIO.API.RequestParameters).SetStringValue<T>
 
-protected void SetStringValue[T](string key, T value);
+protected void SetStringValue<T>(string key, T value);
 
 ## Parameters
 

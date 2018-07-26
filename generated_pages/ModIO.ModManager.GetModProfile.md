@@ -1,6 +1,6 @@
 # [ModManager](ModIO.ModManager).GetModProfile
 
-public static void GetModProfile(int modId, Action[[ModProfile](ModIO.ModProfile)] onSuccess, Action[[WebRequestError](ModIO.WebRequestError)] onError);
+public static void GetModProfile(int modId, Action\<[ModProfile](ModIO.ModProfile)> onSuccess, Action\<[WebRequestError](ModIO.WebRequestError)> onError);
 
 ## Parameters
 

@@ -16,5 +16,5 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | Name | Description |
 | - | - |
 | [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |
-| [SetStringArrayValue[T]](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
-| [SetStringValue[T]](ModIO.API.RequestParameters.SetStringValue[T]) |  |
+| [SetStringArrayValue\<T>](ModIO.API.RequestParameters.SetStringArrayValue[T]) |  |
+| [SetStringValue\<T>](ModIO.API.RequestParameters.SetStringValue[T]) |  |

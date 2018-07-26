@@ -13,7 +13,7 @@ static class in ModIO
 | [GeneratePostRequest](ModIO.APIClient.GeneratePostRequest) |  |
 | [GenerateDeleteRequest](ModIO.APIClient.GenerateDeleteRequest) |  |
 | [SendRequest](ModIO.APIClient.SendRequest) |  |
-| [SendRequest[T]](ModIO.APIClient.SendRequest[T]) |  |
+| [SendRequest\<T>](ModIO.APIClient.SendRequest[T]) |  |
 | [SendSecurityCode](ModIO.APIClient.SendSecurityCode) |  |
 | [GetOAuthToken](ModIO.APIClient.GetOAuthToken) |  |
 | [GetAllGames](ModIO.APIClient.GetAllGames) | Get all games. Successful request will return an [[ModIO.API.ResponseArray]] of [[ModIO.GameProfile]]. We recommended reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |

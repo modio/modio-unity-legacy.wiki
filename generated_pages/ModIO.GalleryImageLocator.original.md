@@ -4,5 +4,5 @@ public string original;
 
 ## Description
 
-summary>URL to the image thumbnail.
+URL to the full-sized image.
 

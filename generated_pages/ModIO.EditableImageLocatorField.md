@@ -2,7 +2,7 @@
 
 class in ModIO
 
-inherits from: [EditableField](ModIO.EditableField)[ImageLocatorData]
+inherits from: [EditableField](ModIO.EditableField)\<ImageLocatorData>
 
 implements interfaces: [IImageLocator](ModIO.IImageLocator)
 

@@ -4,5 +4,5 @@ public string thumbnail_128x128;
 
 ## Description
 
-summary>URL to the large icon thumbnail.
+URL to the medium icon thumbnail.
 

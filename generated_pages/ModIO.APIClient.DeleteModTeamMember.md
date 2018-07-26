@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).DeleteModTeamMember
 
-public static void DeleteModTeamMember(int modId, int teamMemberId, Action[[APIMessage](ModIO.APIMessage)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void DeleteModTeamMember(int modId, int teamMemberId, Action\<[APIMessage](ModIO.APIMessage)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

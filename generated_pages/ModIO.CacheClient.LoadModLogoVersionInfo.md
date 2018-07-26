@@ -1,6 +1,6 @@
 # [CacheClient](ModIO.CacheClient).LoadModLogoVersionInfo
 
-public static Dictionary[[LogoSize](ModIO.LogoSize),,string] LoadModLogoVersionInfo(int modId);
+public static Dictionary\<[LogoSize](ModIO.LogoSize),,string> LoadModLogoVersionInfo(int modId);
 
 ## Parameters
 
@@ -10,4 +10,4 @@ public static Dictionary[[LogoSize](ModIO.LogoSize),,string] LoadModLogoVersionI
 
 ## Returns
 
-**Dictionary[[LogoSize](ModIO.LogoSize),,string]**: Result of the function calculations
+**Dictionary\<[LogoSize](ModIO.LogoSize),,string>**: Result of the function calculations

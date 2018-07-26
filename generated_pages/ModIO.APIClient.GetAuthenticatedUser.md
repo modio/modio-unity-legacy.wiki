@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).GetAuthenticatedUser
 
-public static void GetAuthenticatedUser(Action[[UserProfile](ModIO.UserProfile)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void GetAuthenticatedUser(Action\<[UserProfile](ModIO.UserProfile)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

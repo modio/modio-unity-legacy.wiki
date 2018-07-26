@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).AddModfile
 
-public static void AddModfile(int modId, [AddModfileParameters](ModIO.API.AddModfileParameters) parameters, Action[[Modfile](ModIO.Modfile)] successCallback, Action[[WebRequestError](ModIO.WebRequestError)] errorCallback);
+public static void AddModfile(int modId, [AddModfileParameters](ModIO.API.AddModfileParameters) parameters, Action\<[Modfile](ModIO.Modfile)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 

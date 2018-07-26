@@ -17,8 +17,8 @@ static class in ModIO
 | [GetCacheDirectory](ModIO.CacheClient.GetCacheDirectory) |  |
 | [GenerateModDirectoryPath](ModIO.CacheClient.GenerateModDirectoryPath) |  |
 | [GenerateModBuildsDirectoryPath](ModIO.CacheClient.GenerateModBuildsDirectoryPath) |  |
-| [ReadJsonObjectFile[T]](ModIO.CacheClient.ReadJsonObjectFile[T]) |  |
-| [WriteJsonObjectFile[T]](ModIO.CacheClient.WriteJsonObjectFile[T]) |  |
+| [ReadJsonObjectFile\<T>](ModIO.CacheClient.ReadJsonObjectFile[T]) |  |
+| [WriteJsonObjectFile\<T>](ModIO.CacheClient.WriteJsonObjectFile[T]) |  |
 | [LoadBinaryFile](ModIO.CacheClient.LoadBinaryFile) |  |
 | [WriteBinaryFile](ModIO.CacheClient.WriteBinaryFile) |  |
 | [ReadImageFile](ModIO.CacheClient.ReadImageFile) |  |

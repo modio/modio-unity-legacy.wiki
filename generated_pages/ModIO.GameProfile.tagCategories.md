@@ -1,6 +1,6 @@
 # [GameProfile](ModIO.GameProfile).tagCategories
 
-public [ModTagCategory](ModIO.ModTagCategory) tagCategories;
+public [ModTagCategory](ModIO.ModTagCategory)[] tagCategories;
 
 ## Description
 

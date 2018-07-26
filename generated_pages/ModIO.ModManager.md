@@ -30,10 +30,10 @@ class in ModIO
 | [UploadModBinary_Unzipped](ModIO.ModManager.UploadModBinary_Unzipped) |  |
 | [UploadModBinary_Zipped](ModIO.ModManager.UploadModBinary_Zipped) |  |
 | [SubmitModProfileComponents](ModIO.ModManager.SubmitModProfileComponents) |  |
-| [FetchAllResultsForQuery[T]](ModIO.ModManager.FetchAllResultsForQuery[T]) |  |
-| [FetchQueryResultsRecursively[T]](ModIO.ModManager.FetchQueryResultsRecursively[T]) |  |
+| [FetchAllResultsForQuery\<T>](ModIO.ModManager.FetchAllResultsForQuery[T]) |  |
+| [FetchQueryResultsRecursively\<T>](ModIO.ModManager.FetchQueryResultsRecursively[T]) |  |
 
 # Public Methods
 | Name | Description |
 | - | - |
-| [GetAllObjectsQuery[T]](ModIO.ModManager.GetAllObjectsQuery[T]) |  |
+| [GetAllObjectsQuery\<T>](ModIO.ModManager.GetAllObjectsQuery[T]) |  |

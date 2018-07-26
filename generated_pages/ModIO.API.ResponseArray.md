@@ -2,7 +2,7 @@
 
 class in ModIO.API
 
-inherits from: IEnumerable[T]
+inherits from: IEnumerable\<T>
 
 
 # Properties

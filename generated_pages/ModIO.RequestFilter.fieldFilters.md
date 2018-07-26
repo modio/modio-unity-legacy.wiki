@@ -1,6 +1,6 @@
 # [RequestFilter](ModIO.RequestFilter).fieldFilters
 
-public Dictionary[string,,[IRequestFieldFilter](ModIO.IRequestFieldFilter)] fieldFilters;
+public Dictionary\<string,,[IRequestFieldFilter](ModIO.IRequestFieldFilter)> fieldFilters;
 
 ## Initialized Value
 

@@ -1,6 +1,6 @@
-# [CacheClient](ModIO.CacheClient).WriteJsonObjectFile[T]
+# [CacheClient](ModIO.CacheClient).WriteJsonObjectFile<T>
 
-public static void WriteJsonObjectFile[T](string filePath, T jsonObject);
+public static void WriteJsonObjectFile<T>(string filePath, T jsonObject);
 
 ## Parameters
 
