@@ -1,6 +1,6 @@
 # ColorScheme
 
-static class in ModIO
+class in ModIO
 
 inherits from: ScriptableObject
 
@@ -14,3 +14,12 @@ inherits from: ScriptableObject
 | [LightColor](ModIO.ColorScheme.LightColor) |  |
 | [DarkColor](ModIO.ColorScheme.DarkColor) |  |
 | [DarkestColor](ModIO.ColorScheme.DarkestColor) |  |
+
+# Properties
+| Name | Description |
+| - | - |
+| [primaryColor](ModIO.ColorScheme.primaryColor) |  |
+| [whiteColor](ModIO.ColorScheme.whiteColor) |  |
+| [lightColor](ModIO.ColorScheme.lightColor) |  |
+| [darkColor](ModIO.ColorScheme.darkColor) |  |
+| [darkestColor](ModIO.ColorScheme.darkestColor) |  |

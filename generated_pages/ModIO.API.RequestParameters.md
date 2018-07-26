@@ -3,6 +3,12 @@
 class in ModIO.API
 
 
+# Properties
+| Name | Description |
+| - | - |
+| [stringValues](ModIO.API.RequestParameters.stringValues) |  |
+| [binaryData](ModIO.API.RequestParameters.binaryData) |  |
+
 # Public Methods
 | Name | Description |
 | - | - |

@@ -1,4 +1,10 @@
 # EditableArrayField
 
-static class in ModIO
+class in ModIO
 
+
+# Properties
+| Name | Description |
+| - | - |
+| [value](ModIO.EditableArrayField.value) |  |
+| [isDirty](ModIO.EditableArrayField.isDirty) |  |

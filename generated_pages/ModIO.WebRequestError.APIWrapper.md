@@ -1,4 +1,9 @@
 # APIWrapper
 
-static class in ModIO.WebRequestError
+class in ModIO.WebRequestError
 
+
+# Properties
+| Name | Description |
+| - | - |
+| [error](ModIO.WebRequestError.APIWrapper.error) |  |

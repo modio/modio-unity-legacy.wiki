@@ -1,6 +1,12 @@
 # EditableModVisibilityField
 
-static class in ModIO
+class in ModIO
 
 inherits from: [EditableField](ModIO.EditableField)\<ModVisibility>
 
+
+# Properties
+| Name | Description |
+| - | - |
+| [isDirty](ModIO.EditableField.isDirty) |  |
+| [value](ModIO.EditableField.value) |  |

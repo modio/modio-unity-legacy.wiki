@@ -3,10 +3,25 @@
 static class in ModIO
 
 
+# Constant Properties
+| Name | Description |
+| - | - |
+| [API_VERSION](ModIO.APIClient.API_VERSION) | Denotes the version of the mod.io web API that this class is compatible with |
+| [API_URL](ModIO.APIClient.API_URL) |  |
+| [UNITY_REQUEST_HEADER_KEYS](ModIO.APIClient.UNITY_REQUEST_HEADER_KEYS) |  |
+| [MODIO_REQUEST_HEADER_KEYS](ModIO.APIClient.MODIO_REQUEST_HEADER_KEYS) |  |
+
+# Static Properties
+| Name | Description |
+| - | - |
+| [gameId](ModIO.APIClient.gameId) |  |
+| [gameAPIKey](ModIO.APIClient.gameAPIKey) |  |
+| [userAuthorizationToken](ModIO.APIClient.userAuthorizationToken) |  |
+| [languageCode](ModIO.APIClient.languageCode) |  |
+
 # Static Methods
 | Name | Description |
 | - | - |
-| [AssertAuthorizationDetails](ModIO.APIClient.AssertAuthorizationDetails) |  |
 | [GenerateQuery](ModIO.APIClient.GenerateQuery) |  |
 | [GenerateGetRequest](ModIO.APIClient.GenerateGetRequest) |  |
 | [GeneratePutRequest](ModIO.APIClient.GeneratePutRequest) |  |

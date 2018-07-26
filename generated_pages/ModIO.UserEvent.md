@@ -3,7 +3,11 @@
 class in ModIO
 
 
-# Public Methods
+# Properties
 | Name | Description |
 | - | - |
-| [OnDeserialized](ModIO.UserEvent.OnDeserialized) |  |
+| [id](ModIO.UserEvent.id) | Unique id of the event object. |
+| [modId](ModIO.UserEvent.modId) | Unique id of the parent mod. |
+| [userId](ModIO.UserEvent.userId) | Unique id of the user who performed the action. |
+| [dateAdded](ModIO.UserEvent.dateAdded) | Unix timestamp of date the event occurred. |
+| [eventType](ModIO.UserEvent.eventType) | Type of event was 'USER_TEAM_JOIN', 'USER_TEAM_LEAVE', 'USER_SUBSCRIBE', 'USER_UNSUBSCRIBE'. |

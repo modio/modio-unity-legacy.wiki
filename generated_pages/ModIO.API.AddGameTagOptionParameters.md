@@ -12,6 +12,8 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [isMultiTagCategory](ModIO.API.AddGameTagOptionParameters.isMultiTagCategory) |  |
 | [tags](ModIO.API.AddGameTagOptionParameters.tags) |  |
 | [isHidden](ModIO.API.AddGameTagOptionParameters.isHidden) |  |
+| [binaryData](ModIO.API.RequestParameters.binaryData) |  |
+| [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
 # Public Methods
 | Name | Description |

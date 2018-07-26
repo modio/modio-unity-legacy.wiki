@@ -22,6 +22,8 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [modRevenuePermissions](ModIO.API.EditGameParameters.modRevenuePermissions) |  |
 | [apiPermissions](ModIO.API.EditGameParameters.apiPermissions) |  |
 | [contentPermission](ModIO.API.EditGameParameters.contentPermission) |  |
+| [binaryData](ModIO.API.RequestParameters.binaryData) |  |
+| [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
 # Public Methods
 | Name | Description |

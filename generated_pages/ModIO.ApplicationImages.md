@@ -1,6 +1,6 @@
 # ApplicationImages
 
-static class in ModIO
+class in ModIO
 
 inherits from: ScriptableObject
 
@@ -10,3 +10,8 @@ inherits from: ScriptableObject
 | - | - |
 | [Instance](ModIO.ApplicationImages.Instance) |  |
 | [LoadingPlaceholder](ModIO.ApplicationImages.LoadingPlaceholder) |  |
+
+# Properties
+| Name | Description |
+| - | - |
+| [loadingPlaceholder](ModIO.ApplicationImages.loadingPlaceholder) |  |

@@ -18,4 +18,3 @@ inherits from: IEnumerable\<T>
 | Name | Description |
 | - | - |
 | [GetEnumerator](ModIO.API.ResponseArray.GetEnumerator) |  |
-| [GetEnumerator](ModIO.API.ResponseArray.GetEnumerator) |  |

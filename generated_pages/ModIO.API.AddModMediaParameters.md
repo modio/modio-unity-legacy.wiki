@@ -12,6 +12,8 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [galleryImages](ModIO.API.AddModMediaParameters.galleryImages) |  |
 | [youtube](ModIO.API.AddModMediaParameters.youtube) |  |
 | [sketchfab](ModIO.API.AddModMediaParameters.sketchfab) |  |
+| [binaryData](ModIO.API.RequestParameters.binaryData) |  |
+| [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
 # Public Methods
 | Name | Description |

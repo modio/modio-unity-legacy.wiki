@@ -12,6 +12,8 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [changelog](ModIO.API.EditModfileParameters.changelog) |  |
 | [isActiveBuild](ModIO.API.EditModfileParameters.isActiveBuild) |  |
 | [metadataBlob](ModIO.API.EditModfileParameters.metadataBlob) |  |
+| [binaryData](ModIO.API.RequestParameters.binaryData) |  |
+| [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
 # Public Methods
 | Name | Description |

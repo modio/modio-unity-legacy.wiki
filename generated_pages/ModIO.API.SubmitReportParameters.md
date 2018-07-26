@@ -13,6 +13,8 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [type](ModIO.API.SubmitReportParameters.type) |  |
 | [name](ModIO.API.SubmitReportParameters.name) |  |
 | [summary](ModIO.API.SubmitReportParameters.summary) |  |
+| [binaryData](ModIO.API.RequestParameters.binaryData) |  |
+| [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
 # Public Methods
 | Name | Description |

@@ -1,7 +1,13 @@
 # StringValueParameter
 
-static class in ModIO.API
+class in ModIO.API
 
+
+# Properties
+| Name | Description |
+| - | - |
+| [key](ModIO.API.StringValueParameter.key) |  |
+| [value](ModIO.API.StringValueParameter.value) |  |
 
 # Static Methods
 | Name | Description |

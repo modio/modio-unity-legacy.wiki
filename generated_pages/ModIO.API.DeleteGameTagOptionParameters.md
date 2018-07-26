@@ -10,6 +10,8 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | - | - |
 | [name](ModIO.API.DeleteGameTagOptionParameters.name) |  |
 | [tags](ModIO.API.DeleteGameTagOptionParameters.tags) |  |
+| [binaryData](ModIO.API.RequestParameters.binaryData) |  |
+| [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
 # Public Methods
 | Name | Description |

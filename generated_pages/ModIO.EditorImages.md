@@ -1,6 +1,6 @@
 # EditorImages
 
-static class in ModIO
+class in ModIO
 
 inherits from: ScriptableObject
 
@@ -11,3 +11,9 @@ inherits from: ScriptableObject
 | [Instance](ModIO.EditorImages.Instance) |  |
 | [UndoButton](ModIO.EditorImages.UndoButton) |  |
 | [ClearButton](ModIO.EditorImages.ClearButton) |  |
+
+# Properties
+| Name | Description |
+| - | - |
+| [undoButton](ModIO.EditorImages.undoButton) |  |
+| [clearButton](ModIO.EditorImages.clearButton) |  |

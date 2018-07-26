@@ -18,6 +18,8 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [contentWarnings](ModIO.API.AddModParameters.contentWarnings) |  |
 | [metadataBlob](ModIO.API.AddModParameters.metadataBlob) |  |
 | [tags](ModIO.API.AddModParameters.tags) |  |
+| [binaryData](ModIO.API.RequestParameters.binaryData) |  |
+| [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
 # Public Methods
 | Name | Description |

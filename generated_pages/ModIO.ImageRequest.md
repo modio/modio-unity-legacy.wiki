@@ -3,6 +3,14 @@
 class in ModIO
 
 
+# Properties
+| Name | Description |
+| - | - |
+| [imageTexture](ModIO.ImageRequest.imageTexture) |  |
+| [filePath](ModIO.ImageRequest.filePath) |  |
+| [isDone](ModIO.ImageRequest.isDone) |  |
+| [error](ModIO.ImageRequest.error) |  |
+
 # Public Methods
 | Name | Description |
 | - | - |

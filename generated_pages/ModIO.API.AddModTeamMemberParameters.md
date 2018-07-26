@@ -11,6 +11,8 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [email](ModIO.API.AddModTeamMemberParameters.email) |  |
 | [accessLevel](ModIO.API.AddModTeamMemberParameters.accessLevel) |  |
 | [title](ModIO.API.AddModTeamMemberParameters.title) |  |
+| [binaryData](ModIO.API.RequestParameters.binaryData) |  |
+| [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
 # Public Methods
 | Name | Description |

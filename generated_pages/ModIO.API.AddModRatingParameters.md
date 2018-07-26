@@ -9,6 +9,8 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | Name | Description |
 | - | - |
 | [rating](ModIO.API.AddModRatingParameters.rating) |  |
+| [binaryData](ModIO.API.RequestParameters.binaryData) |  |
+| [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
 # Public Methods
 | Name | Description |
