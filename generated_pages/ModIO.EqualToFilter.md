@@ -5,12 +5,12 @@ class in ModIO
 implements interfaces: [IRequestFieldFilter](ModIO.IRequestFieldFilter)
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [filterValue](ModIO.EqualToFilter.filterValue) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [GenerateFilterString](ModIO.EqualToFilter.GenerateFilterString) |  |

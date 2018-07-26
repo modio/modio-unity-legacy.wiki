@@ -3,7 +3,7 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [binaryURL](ModIO.ModfileLocator.binaryURL) | URL to download the file from the mod.io CDN. |

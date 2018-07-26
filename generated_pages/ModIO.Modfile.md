@@ -5,7 +5,7 @@ class in ModIO
 inherits from: [ModfileStub](ModIO.ModfileStub)
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [dateScanned](ModIO.Modfile.dateScanned) | Unix timestamp of date file was virus scanned. |

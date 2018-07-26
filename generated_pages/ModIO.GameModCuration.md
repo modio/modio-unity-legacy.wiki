@@ -2,7 +2,7 @@
 
 enumeration in ModIO
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [None](ModIO.GameModCuration.None) |  |

@@ -5,7 +5,7 @@ class in ModIO.API
 inherits from: [RequestParameters](ModIO.API.RequestParameters)
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [logo](ModIO.API.AddModParameters.logo) |  |
@@ -21,7 +21,7 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [binaryData](ModIO.API.RequestParameters.binaryData) |  |
 | [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |

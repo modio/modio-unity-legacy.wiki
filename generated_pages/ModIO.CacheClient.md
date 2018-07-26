@@ -3,13 +3,13 @@
 static class in ModIO
 
 
-# Static Properties
+## Static Properties
 | Name | Description |
 | - | - |
 | [userFilePath](ModIO.CacheClient.userFilePath) |  |
 | [gameProfileFilePath](ModIO.CacheClient.gameProfileFilePath) |  |
 
-# Static Methods
+## Static Methods
 | Name | Description |
 | - | - |
 | [TrySetCacheDirectory](ModIO.CacheClient.TrySetCacheDirectory) | Attempts to set the directory used for the cache by the cache client |

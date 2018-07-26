@@ -3,12 +3,12 @@
 class in ModIO.API
 
 
-# Constant Properties
+## Constant Properties
 | Name | Description |
 | - | - |
 | [LIMIT_MAX](ModIO.API.PaginationParameters.LIMIT_MAX) |  |
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [limit](ModIO.API.PaginationParameters.limit) | Maximum number of results returned. |

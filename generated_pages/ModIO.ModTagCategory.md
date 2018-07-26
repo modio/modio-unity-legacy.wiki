@@ -3,13 +3,13 @@
 class in ModIO
 
 
-# Constant Properties
+## Constant Properties
 | Name | Description |
 | - | - |
 | [APIOBJECT_VALUESTRING_ISSINGLETAG](ModIO.ModTagCategory.APIOBJECT_VALUESTRING_ISSINGLETAG) |  |
 | [APIOBJECT_VALUESTRING_ISMULTITAG](ModIO.ModTagCategory.APIOBJECT_VALUESTRING_ISMULTITAG) |  |
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [name](ModIO.ModTagCategory.name) | Name of the tag group. |

@@ -5,13 +5,13 @@ class in ModIO
 inherits from: ScriptableObject
 
 
-# Static Properties
+## Static Properties
 | Name | Description |
 | - | - |
 | [Instance](ModIO.ApplicationImages.Instance) |  |
 | [LoadingPlaceholder](ModIO.ApplicationImages.LoadingPlaceholder) |  |
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [loadingPlaceholder](ModIO.ApplicationImages.loadingPlaceholder) |  |

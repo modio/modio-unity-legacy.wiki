@@ -3,7 +3,7 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [totalRatingCount](ModIO.RatingSummary.totalRatingCount) | Number of times this item has been rated. |

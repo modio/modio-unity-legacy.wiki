@@ -3,7 +3,7 @@
 struct in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [depth](ModIO.ModCommentPosition.depth) |  |

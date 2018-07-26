@@ -3,12 +3,12 @@
 static class in ModIO
 
 
-# Static Properties
+## Static Properties
 | Name | Description |
 | - | - |
 | [Now](ModIO.ServerTimeStamp.Now) |  |
 
-# Static Methods
+## Static Methods
 | Name | Description |
 | - | - |
 | [FromLocalDateTime](ModIO.ServerTimeStamp.FromLocalDateTime) |  |

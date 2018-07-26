@@ -5,7 +5,7 @@ class in ModIO.API
 inherits from: [RequestParameters](ModIO.API.RequestParameters)
 
 
-# Constant Properties
+## Constant Properties
 | Name | Description |
 | - | - |
 | [NAME_CHAR_LIMIT](ModIO.API.EditModParameters.NAME_CHAR_LIMIT) |  |
@@ -15,7 +15,7 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [DESCRIPTION_CHAR_LIMIT](ModIO.API.EditModParameters.DESCRIPTION_CHAR_LIMIT) |  |
 | [METADATA_CHAR_LIMIT](ModIO.API.EditModParameters.METADATA_CHAR_LIMIT) |  |
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [status](ModIO.API.EditModParameters.status) |  |
@@ -30,7 +30,7 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [binaryData](ModIO.API.RequestParameters.binaryData) |  |
 | [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |

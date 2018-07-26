@@ -3,7 +3,7 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [id](ModIO.ModfileStub.id) | Unique modfile id. |

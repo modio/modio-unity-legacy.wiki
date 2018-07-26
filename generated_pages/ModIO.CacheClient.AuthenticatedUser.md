@@ -3,7 +3,7 @@
 class in ModIO.CacheClient
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [oAuthToken](ModIO.CacheClient.AuthenticatedUser.oAuthToken) |  |

@@ -5,7 +5,7 @@ class in ModIO
 inherits from: [EditableArrayField](ModIO.EditableArrayField)\<MetadataKVP>
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [isDirty](ModIO.EditableArrayField.isDirty) |  |

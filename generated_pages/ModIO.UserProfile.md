@@ -5,7 +5,7 @@ class in ModIO
 inherits from: [UserProfileStub](ModIO.UserProfileStub)
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [nameId](ModIO.UserProfile.nameId) | Path for the user on mod.io. For example: [https://mod.io/members/username-id-here](https://mod.io/members/username-id-here) Usually a simplified version of their username. |

@@ -3,7 +3,7 @@
 class in ModIO.API
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [key](ModIO.API.BinaryDataParameter.key) |  |
@@ -11,7 +11,7 @@ class in ModIO.API
 | [mimeType](ModIO.API.BinaryDataParameter.mimeType) |  |
 | [contents](ModIO.API.BinaryDataParameter.contents) |  |
 
-# Static Methods
+## Static Methods
 | Name | Description |
 | - | - |
 | [Create](ModIO.API.BinaryDataParameter.Create) |  |

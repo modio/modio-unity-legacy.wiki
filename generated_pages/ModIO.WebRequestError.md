@@ -3,7 +3,7 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [message](ModIO.WebRequestError.message) | The server response to your request. Responses will vary depending on the endpoint, but the object structure will persist. |
@@ -13,14 +13,14 @@ class in ModIO
 | [timeStamp](ModIO.WebRequestError.timeStamp) |  |
 | [responseCode](ModIO.WebRequestError.responseCode) |  |
 
-# Static Methods
+## Static Methods
 | Name | Description |
 | - | - |
 | [GenerateFromWebRequest](ModIO.WebRequestError.GenerateFromWebRequest) |  |
 | [GenerateLocal](ModIO.WebRequestError.GenerateLocal) |  |
 | [LogAsWarning](ModIO.WebRequestError.LogAsWarning) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [ToUnityDebugString](ModIO.WebRequestError.ToUnityDebugString) |  |

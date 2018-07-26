@@ -5,7 +5,7 @@ class in ModIO
 inherits from: [EditableField](ModIO.EditableField)\<int>
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [isDirty](ModIO.EditableField.isDirty) |  |

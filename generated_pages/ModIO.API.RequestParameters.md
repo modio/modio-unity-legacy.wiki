@@ -3,13 +3,13 @@
 class in ModIO.API
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 | [binaryData](ModIO.API.RequestParameters.binaryData) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [SetStringValue\<T>](ModIO.API.RequestParameters.SetStringValue[T]) |  |

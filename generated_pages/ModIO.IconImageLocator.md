@@ -5,7 +5,7 @@ class in ModIO
 implements interfaces: [IMultiSizeImageLocator](ModIO.IMultiSizeImageLocator)\<IconSize>
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [fileName](ModIO.IconImageLocator.fileName) | Icon filename including extension. |
@@ -14,7 +14,7 @@ implements interfaces: [IMultiSizeImageLocator](ModIO.IMultiSizeImageLocator)\<I
 | [thumbnail_128x128](ModIO.IconImageLocator.thumbnail_128x128) | URL to the medium icon thumbnail. |
 | [thumbnail_256x256](ModIO.IconImageLocator.thumbnail_256x256) | URL to the large icon thumbnail. |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [GetFileName](ModIO.IconImageLocator.GetFileName) |  |

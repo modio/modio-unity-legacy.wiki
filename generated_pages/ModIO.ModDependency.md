@@ -3,7 +3,7 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [modId](ModIO.ModDependency.modId) | Unique id of the mod that is the dependency. |

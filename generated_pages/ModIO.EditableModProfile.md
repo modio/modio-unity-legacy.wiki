@@ -3,7 +3,7 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [status](ModIO.EditableModProfile.status) |  |
@@ -21,12 +21,12 @@ class in ModIO
 | [sketchfabURLs](ModIO.EditableModProfile.sketchfabURLs) |  |
 | [galleryImageLocators](ModIO.EditableModProfile.galleryImageLocators) |  |
 
-# Static Methods
+## Static Methods
 | Name | Description |
 | - | - |
 | [CreateFromProfile](ModIO.EditableModProfile.CreateFromProfile) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [ApplyBaseProfileChanges](ModIO.EditableModProfile.ApplyBaseProfileChanges) |  |

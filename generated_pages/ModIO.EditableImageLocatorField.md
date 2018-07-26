@@ -7,13 +7,13 @@ inherits from: [EditableField](ModIO.EditableField)\<ImageLocatorData>
 implements interfaces: [IImageLocator](ModIO.IImageLocator)
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [isDirty](ModIO.EditableField.isDirty) |  |
 | [value](ModIO.EditableField.value) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [GetFileName](ModIO.EditableImageLocatorField.GetFileName) |  |

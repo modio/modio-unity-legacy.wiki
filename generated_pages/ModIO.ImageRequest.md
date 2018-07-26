@@ -3,7 +3,7 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [imageTexture](ModIO.ImageRequest.imageTexture) |  |
@@ -11,8 +11,14 @@ class in ModIO
 | [isDone](ModIO.ImageRequest.isDone) |  |
 | [error](ModIO.ImageRequest.error) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [NotifySucceeded](ModIO.ImageRequest.NotifySucceeded) |  |
 | [NotifyFailed](ModIO.ImageRequest.NotifyFailed) |  |
+
+## Events
+| Name | Description |
+| - | - |
+| [succeeded](ModIO.ImageRequest.succeeded) |  |
+| [failed](ModIO.ImageRequest.failed) |  |

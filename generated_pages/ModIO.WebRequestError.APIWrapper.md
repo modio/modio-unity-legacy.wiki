@@ -3,7 +3,7 @@
 class in ModIO.WebRequestError
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [error](ModIO.WebRequestError.APIWrapper.error) |  |

@@ -3,7 +3,7 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [modfile](ModIO.ModBinaryRequest.modfile) |  |
@@ -12,8 +12,14 @@ class in ModIO
 | [error](ModIO.ModBinaryRequest.error) |  |
 | [webRequest](ModIO.ModBinaryRequest.webRequest) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [NotifySucceeded](ModIO.ModBinaryRequest.NotifySucceeded) |  |
 | [NotifyFailed](ModIO.ModBinaryRequest.NotifyFailed) |  |
+
+## Events
+| Name | Description |
+| - | - |
+| [succeeded](ModIO.ModBinaryRequest.succeeded) |  |
+| [failed](ModIO.ModBinaryRequest.failed) |  |

@@ -3,19 +3,19 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [version](ModIO.EditableModfile.version) |  |
 | [changelog](ModIO.EditableModfile.changelog) |  |
 | [metadataBlob](ModIO.EditableModfile.metadataBlob) |  |
 
-# Static Methods
+## Static Methods
 | Name | Description |
 | - | - |
 | [CreateFromModfile](ModIO.EditableModfile.CreateFromModfile) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [ApplyBaseModfileChanges](ModIO.EditableModfile.ApplyBaseModfileChanges) |  |

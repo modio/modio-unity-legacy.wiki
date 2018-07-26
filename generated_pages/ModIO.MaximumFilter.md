@@ -5,13 +5,13 @@ class in ModIO
 implements interfaces: [IRequestFieldFilter](ModIO.IRequestFieldFilter)
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [maximum](ModIO.MaximumFilter.maximum) |  |
 | [isInclusive](ModIO.MaximumFilter.isInclusive) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [GenerateFilterString](ModIO.MaximumFilter.GenerateFilterString) |  |

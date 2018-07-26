@@ -3,7 +3,7 @@
 static class in ModIO
 
 
-# Static Methods
+## Static Methods
 | Name | Description |
 | - | - |
 | [DownloadModLogo](ModIO.DownloadClient.DownloadModLogo) |  |

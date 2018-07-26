@@ -5,14 +5,14 @@ class in ModIO
 inherits from: ScriptableObject
 
 
-# Static Properties
+## Static Properties
 | Name | Description |
 | - | - |
 | [Instance](ModIO.EditorImages.Instance) |  |
 | [UndoButton](ModIO.EditorImages.UndoButton) |  |
 | [ClearButton](ModIO.EditorImages.ClearButton) |  |
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [undoButton](ModIO.EditorImages.undoButton) |  |

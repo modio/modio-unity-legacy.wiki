@@ -3,7 +3,7 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [resourceType](ModIO.EditableReport.resourceType) |  |
@@ -12,7 +12,7 @@ class in ModIO
 | [name](ModIO.EditableReport.name) |  |
 | [summary](ModIO.EditableReport.summary) |  |
 
-# Static Methods
+## Static Methods
 | Name | Description |
 | - | - |
 | [ResourceTypeToAPIString](ModIO.EditableReport.ResourceTypeToAPIString) |  |

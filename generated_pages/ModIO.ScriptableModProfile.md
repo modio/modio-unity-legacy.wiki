@@ -5,12 +5,12 @@ class in ModIO
 inherits from: ScriptableObject
 
 
-# Constant Properties
+## Constant Properties
 | Name | Description |
 | - | - |
 | [UNINITIALIZED_MOD_ID](ModIO.ScriptableModProfile.UNINITIALIZED_MOD_ID) |  |
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [modId](ModIO.ScriptableModProfile.modId) |  |

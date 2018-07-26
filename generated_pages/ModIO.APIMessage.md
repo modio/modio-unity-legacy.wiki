@@ -3,7 +3,7 @@
 class in ModIO
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [code](ModIO.APIMessage.code) | [HTTP status code](https://docs.mod.io/#response-codes) of response. |

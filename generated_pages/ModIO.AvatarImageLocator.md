@@ -5,7 +5,7 @@ class in ModIO
 implements interfaces: [IMultiSizeImageLocator](ModIO.IMultiSizeImageLocator)\<UserAvatarSize>
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [fileName](ModIO.AvatarImageLocator.fileName) | Avatar filename including extension. |
@@ -13,7 +13,7 @@ implements interfaces: [IMultiSizeImageLocator](ModIO.IMultiSizeImageLocator)\<U
 | [thumbnail_50x50](ModIO.AvatarImageLocator.thumbnail_50x50) | URL to the small avatar thumbnail. |
 | [thumbnail_100x100](ModIO.AvatarImageLocator.thumbnail_100x100) | URL to the medium avatar thumbnail. |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [GetFileName](ModIO.AvatarImageLocator.GetFileName) |  |

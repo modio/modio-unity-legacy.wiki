@@ -5,7 +5,7 @@ class in ModIO
 inherits from: ScriptableObject
 
 
-# Static Properties
+## Static Properties
 | Name | Description |
 | - | - |
 | [Instance](ModIO.ColorScheme.Instance) |  |
@@ -15,7 +15,7 @@ inherits from: ScriptableObject
 | [DarkColor](ModIO.ColorScheme.DarkColor) |  |
 | [DarkestColor](ModIO.ColorScheme.DarkestColor) |  |
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [primaryColor](ModIO.ColorScheme.primaryColor) |  |

@@ -5,7 +5,7 @@ class in ModIO
 implements interfaces: [IRequestFieldFilter](ModIO.IRequestFieldFilter)
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [min](ModIO.RangeFilter.min) |  |
@@ -13,7 +13,7 @@ implements interfaces: [IRequestFieldFilter](ModIO.IRequestFieldFilter)
 | [max](ModIO.RangeFilter.max) |  |
 | [isMaxInclusive](ModIO.RangeFilter.isMaxInclusive) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [GenerateFilterString](ModIO.RangeFilter.GenerateFilterString) |  |

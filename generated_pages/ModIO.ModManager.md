@@ -3,7 +3,7 @@
 static class in ModIO
 
 
-# Static Methods
+## Static Methods
 | Name | Description |
 | - | - |
 | [GetAuthenticatedUserProfile](ModIO.ModManager.GetAuthenticatedUserProfile) |  |

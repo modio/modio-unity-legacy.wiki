@@ -2,7 +2,7 @@
 
 interface in ModIO
 
-# Methods
+## Methods
 | Name | Description |
 | - | - |
 | [GetFileName](ModIO.IImageLocator.GetFileName) |  |

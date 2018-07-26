@@ -5,14 +5,14 @@ class in ModIO.API
 inherits from: [RequestParameters](ModIO.API.RequestParameters)
 
 
-# Properties
+## Properties
 | Name | Description |
 | - | - |
 | [rating](ModIO.API.AddModRatingParameters.rating) |  |
 | [binaryData](ModIO.API.RequestParameters.binaryData) |  |
 | [stringValues](ModIO.API.RequestParameters.stringValues) |  |
 
-# Public Methods
+## Public Methods
 | Name | Description |
 | - | - |
 | [SetBinaryData](ModIO.API.RequestParameters.SetBinaryData) |  |
