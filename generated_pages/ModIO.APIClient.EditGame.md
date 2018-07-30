@@ -6,13 +6,15 @@ public static void EditGame([EditGameParameters](ModIO.API.EditGameParameters) p
 
 | Name | Description |
 | - | - |
-| parameters |  |
-| successCallback |  |
-| errorCallback |  |
+| parameters | The updated values for the game profile |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Update details for a game. If you want to update the icon, logo or header fields you need to use the [[ModIO.APIClient.AddGameMedia]] endpoint. Successful request will return updated [[ModIO.GameProfile]].
+Update the game profile for the game id stored in [[ModIO.APIClient.gameId]].
 
-You can also edit your games profile on the mod.io website. This is the recommended approach.
+This function only supports the game profile fields listed in the [[ModIO.API.EditGameParameters]] class. To update the icon, logo or header fields use [[ModIO.APIClient.AddGameMedia]]. A successful request will return updated [[ModIO.GameProfile]].
+
+**NOTE:** You can also edit a game profile directly using the on the mod.io web interface. This is the recommended approach.
 

@@ -33,11 +33,11 @@ This class provides a native wrapper for each of the endpoints available via the
 | [GenerateDeleteRequest](ModIO.APIClient.GenerateDeleteRequest) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'DELETE' request |
 | [SendRequest](ModIO.APIClient.SendRequest) | Sends the request and attaches the callbacks to the [UnityWebRequestAsyncOperation](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequestAsyncOperation.html) that is created. |
 | [SendRequest\<T>](ModIO.APIClient.SendRequest[T]) | Sends the request and attaches the callbacks to the [UnityWebRequestAsyncOperation](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequestAsyncOperation.html) that is created, and attempts to parse the response. |
-| [SendSecurityCode](ModIO.APIClient.SendSecurityCode) |  |
-| [GetOAuthToken](ModIO.APIClient.GetOAuthToken) |  |
-| [GetAllGames](ModIO.APIClient.GetAllGames) | Get all games. Successful request will return an [[ModIO.API.ResponseArray]] of [[ModIO.GameProfile]]. We recommended reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
-| [GetGame](ModIO.APIClient.GetGame) | Get a game. Successful request will return a single [[ModIO.GameProfile]]. |
-| [EditGame](ModIO.APIClient.EditGame) | Update details for a game. If you want to update the icon, logo or header fields you need to use the [[ModIO.APIClient.AddGameMedia]] endpoint. Successful request will return updated [[ModIO.GameProfile]]. |
+| [SendSecurityCode](ModIO.APIClient.SendSecurityCode) | Requests a login code be sent to the user's email address. |
+| [GetOAuthToken](ModIO.APIClient.GetOAuthToken) | Requests the user's application OAuthToken that matches the single use security code. |
+| [GetAllGames](ModIO.APIClient.GetAllGames) | Fetchs all games profiles from the mod.io servers matching the filter and pagination parameters. |
+| [GetGame](ModIO.APIClient.GetGame) | Gets the game profile matching the value stored in [[ModIO.APIClient.gameId]]. |
+| [EditGame](ModIO.APIClient.EditGame) | Update the game profile for the game id stored in [[ModIO.APIClient.gameId]]. |
 | [GetAllMods](ModIO.APIClient.GetAllMods) | Get all mods for the corresponding game. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModProfile]]. We recommended reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
 | [GetMod](ModIO.APIClient.GetMod) | Get a mod. Successful request will return a single [[ModIO.ModProfile]]. |
 | [AddMod](ModIO.APIClient.AddMod) | Add a mod. Successful request will return the newly created [[ModIO.ModProfile]]. By publishing your mod on mod.io, you are agreeing to the mod.io distribution agreement. |
