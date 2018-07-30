@@ -17,5 +17,5 @@ Fetches all mods for the game id stored in [[ModIO.APIClient.gameId]] matching t
 
 Successful request will the results of the query as a [[ModIO.API.ResponseArray]] of [[ModIO.ModProfile]]
 
-See the [mod.io filtering documentation ](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
+See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 

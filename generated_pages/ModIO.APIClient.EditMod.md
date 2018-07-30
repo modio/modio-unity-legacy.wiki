@@ -15,5 +15,5 @@ public static void EditMod(int modId, [EditModParameters](ModIO.API.EditModParam
 
 Submits changes to an existing mod profile.
 
-This function is only able to update the parameters found in the (EditModParameters)[ModIO.API.EditModParameters] class. To update the logo or media associated with a mod, use [[ModIO.APIClient.AddModMedia]]. The same applies to Modfiles, Metadata Key Value Pairs and Dependencies which are all managed via other endpoints. A successful request will return the updated [ModProfile](ModIO.ModProfile).
+This function is only able to update the parameters found in the [EditModParameters](ModIO.API.EditModParameters) class. To update the logo or media associated with a mod, use [[ModIO.APIClient.AddModMedia]]. The same applies to Modfiles, Metadata Key Value Pairs and Dependencies which are all managed via other endpoints. A successful request will return the updated [ModProfile](ModIO.ModProfile).
 

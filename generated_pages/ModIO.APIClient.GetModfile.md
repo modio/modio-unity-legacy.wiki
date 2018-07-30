@@ -15,7 +15,7 @@ public static void GetModfile(int modId, int modfileId, Action\<[Modfile](ModIO.
 
 Fetch the a modfile's data from the server.
 
-Successful request will return a single (Modfile)[[ModIO.Modfile]] matching the given mod and modfile ids.
+Successful request will return a single [Modfile](ModIO.Modfile) matching the given mod and modfile ids.
 
 **NOTE:** If the game requires mod downloads to be initiated via the API, the [download url](ModIO.ModfileLocator.binaryURL) contained in the [download locator](ModIO.Modfile.downloadLocator) will expire at the time indicated by the value of Modfile.downloadLocator.dateExpires and is thus unwise to cache.
 

@@ -6,14 +6,18 @@ public static void GetAllModEvents([RequestFilter](ModIO.RequestFilter) filter, 
 
 | Name | Description |
 | - | - |
-| filter |  |
-| pagination |  |
-| successCallback |  |
-| errorCallback |  |
+| filter | The filter parameters to be applied to the request |
+| pagination | The pagination parameters to be applied to the request |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Get all mods events for the corresponding game sorted by latest event first. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModEvent]].
+Fetches all the mod update events for the game profile
 
-We recommend you poll this endpoint to keep mods up-to-date. If polling this endpoint for updates you should store the id or date_updated of the latest event, and on subsequent requests use that information in the filter, to return only newer events to process.
+Successful request will return a [ResponseArray](ModIO.API.ResponseArray) of [ModEvents](ModIO.ModEvent).
+
+It is recommended that games and apps poll this endpoint as a method of ensuring cached data is current. Consider caching the timestamp for the last request sent via this endpoint to allow its application in this filter parameter in future calls, return only unacquired updates.
+
+See also: [[ModIO.API.GetModEventsFilterFields]]
 

@@ -6,13 +6,15 @@ public static void UnsubscribeFromMod(int modId, Action successCallback, Action\
 
 | Name | Description |
 | - | - |
-| modId |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod to be unsubscribed from |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Unsubscribe the authenticated user from the corresponding mod. No body parameters are required for this action. Successful request will return 204 No Content.
+Unsubscribes the authenticated user from a mod
 
-Users can unsubscribe from mods via the mod.io web interface. Thus we recommend you poll [[ModIO.APIClient.GetUserEvents]] to keep a user's mods collection up to date.
+A successful request will return an [APIMessage](ModIO.APIMessage) with the code 204 No Content. As users can unsubscribe from mods via the mod.io web interface it is recommended that any cached records are updated via [[ModIO.APIClient.GetUserEvents]].
+
+See also: [[ModIO.APIClient.userAuthorizationToken]], [[ModIO.APIClient.SubscribeToMod]]
 
