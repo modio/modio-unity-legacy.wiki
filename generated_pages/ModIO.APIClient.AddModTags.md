@@ -6,12 +6,16 @@ public static void AddModTags(int modId, [AddModTagsParameters](ModIO.API.AddMod
 
 | Name | Description |
 | - | - |
-| modId |  |
-| parameters |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod to add tags to |
+| parameters | Mod tags to be added |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Add tags to a mod's profile. You can only add tags allowed by the parent game, which are listed under [[ModIO.GameProfile.tagCategories]]. Successful request will return an [[ModIO.APIMessage]].
+Adds tags to the given mod.
+
+The tags added will be matched to the mod tag categories available in the game profile whereby non-allowed tags will produce an error. A successful request will return a confirmation [APIMessage](ModIO.APIMessage).
+
+See also: [[ModIO.APIClient.GetAllGameTagOptions]]
 
