@@ -6,13 +6,15 @@ public static void EditModfile(int modId, int modfileId, [EditModfileParameters]
 
 | Name | Description |
 | - | - |
-| modId |  |
-| modfileId |  |
-| parameters |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod that the modfile belongs to |
+| modfileId | Modfile that will receive the updated values |
+| parameters | The values to be updated |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Edit the details of a published file. If you want to update fields other than the changelog, version and active status, you should add a new file instead. Successful request will return updated [[ModIO.Modfile]].
+Submits changes to an existing modfile
+
+This function is only able to update the parameters found in the (EditModfileParameters)[ModIO.API.EditModfileParameters] class. To update a binary, submitting a new modfile is necessary. A successful request will return the updated [Modfile](ModIO.Modfile).
 

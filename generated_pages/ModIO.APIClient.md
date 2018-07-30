@@ -42,11 +42,11 @@ This class provides a native wrapper for each of the endpoints available via the
 | [GetMod](ModIO.APIClient.GetMod) | Fetches the [[ModIO.ModProfile]] for the mod with the given id. |
 | [AddMod](ModIO.APIClient.AddMod) | Creates a new mod profile on the mod.io servers. |
 | [EditMod](ModIO.APIClient.EditMod) | Submits changes to an existing mod profile. |
-| [DeleteMod](ModIO.APIClient.DeleteMod) | Deletes a mod profile |
-| [GetAllModfiles](ModIO.APIClient.GetAllModfiles) | Get all files that are published for the corresponding mod. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.Modfile]]. We recommended reading the [filtering documentation ](https://docs.mod.io/#filtering) to return only the records you want. |
-| [GetModfile](ModIO.APIClient.GetModfile) | Get a file. Successful request will return a single [[ModIO.Modfile]]. |
-| [AddModfile](ModIO.APIClient.AddModfile) | Upload a file for the corresponding mod. Successful request will return the newly created [[ModIO.Modfile]]. Ensure that the release you are uploading is stable and free from any critical issues. Files are scanned upon upload, any users who upload malicious files will have their accounts closed promptly. |
-| [EditModfile](ModIO.APIClient.EditModfile) | Edit the details of a published file. If you want to update fields other than the changelog, version and active status, you should add a new file instead. Successful request will return updated [[ModIO.Modfile]]. |
+| [DeleteMod](ModIO.APIClient.DeleteMod) | Deletes a mod profile from the mod.io servers. |
+| [GetAllModfiles](ModIO.APIClient.GetAllModfiles) | Fetches the modfiles for a given mod. |
+| [GetModfile](ModIO.APIClient.GetModfile) | Fetch the a modfile's data from the server. |
+| [AddModfile](ModIO.APIClient.AddModfile) | Uploads a new modfile to the mod.io servers. |
+| [EditModfile](ModIO.APIClient.EditModfile) | Submits changes to an existing modfile |
 | [AddGameMedia](ModIO.APIClient.AddGameMedia) | Upload new media to a game. Successful request will return an [[ModIO.APIMessage]]. |
 | [AddModMedia](ModIO.APIClient.AddModMedia) | This endpoint is very flexible and will add any images posted to the mods gallery regardless of their body name providing they are a valid image. Successful request will return an [[ModIO.APIMessage]]. |
 | [DeleteModMedia](ModIO.APIClient.DeleteModMedia) | Delete images, sketchfab or youtube links from a mod profile. Successful request will return 204 No Content. |

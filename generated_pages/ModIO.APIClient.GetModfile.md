@@ -6,14 +6,16 @@ public static void GetModfile(int modId, int modfileId, Action\<[Modfile](ModIO.
 
 | Name | Description |
 | - | - |
-| modId |  |
-| modfileId |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Id of the mod for the request modfile |
+| modfileId | Id of the requested modfile |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Get a file. Successful request will return a single [[ModIO.Modfile]].
+Fetch the a modfile's data from the server.
 
-If the game requires mod downloads to be initiated via the API, the [[ModIO.ModfileLocator.binaryURL]] returned will contain a verification hash. This hash must be supplied to get the modfile, and will expire at the time contained in [[ModIO.ModfileLocator.dateExpires]]. Saving and reusing the [[ModIO.ModfileLocator.binaryURL]] won't work in this situation given its dynamic nature.
+Successful request will return a single (Modfile)[[ModIO.Modfile]] matching the given mod and modfile ids.
+
+**NOTE:** If the game requires mod downloads to be initiated via the API, the [download url](ModIO.ModfileLocator.binaryURL) contained in the [download locator](ModIO.Modfile.downloadLocator) will expire at the time indicated by the value of Modfile.downloadLocator.dateExpires and is thus unwise to cache.
 

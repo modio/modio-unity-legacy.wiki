@@ -6,15 +6,19 @@ public static void GetAllModfiles(int modId, [RequestFilter](ModIO.RequestFilter
 
 | Name | Description |
 | - | - |
-| modId |  |
-| filter |  |
-| pagination |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Id of the mod to retrieve modfiles for |
+| filter | The filter parameters to be applied to the request |
+| pagination | The pagination parameters to be applied to the request |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Get all files that are published for the corresponding mod. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.Modfile]]. We recommended reading the [filtering documentation ](https://docs.mod.io/#filtering) to return only the records you want.
+Fetches the modfiles for a given mod.
 
-If the game requires mod downloads to be initiated via the API, the [[ModIO.ModfileLocator.binaryURL]] returned will contain a verification hash. This hash must be supplied to get the modfile, and will expire at the time contained in [[ModIO.ModfileLocator.dateExpires]]. Saving and reusing the [[ModIO.ModfileLocator.binaryURL]] won't work in this situation given its dynamic nature.
+Returns all the modfiles associated matching the filter and pagination paramters for the the given mod id. Successful request will return a [ResponseArray](ModIO.API.ResponseArray) of [Modfiles](ModIO.Modfile).
+
+See the [mod.io filtering documentation ](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
+
+**NOTE:** If the game requires mod downloads to be initiated via the API, the [download url](ModIO.ModfileLocator.binaryURL) contained in the [download locator](ModIO.Modfile.downloadLocator) will expire at the time indicated by the value of Modfile.downloadLocator.dateExpires and is thus unwise to cache.
 

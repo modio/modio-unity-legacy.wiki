@@ -12,7 +12,7 @@ public static void DeleteMod(int modId, Action\<[APIMessage](ModIO.APIMessage)> 
 
 ## Description
 
-Deletes a mod profile
+Deletes a mod profile from the mod.io servers.
 
 Sets the status of a mod profile to [Deleted](ModIO.ModStatus.Deleted). This will close the mod profile meaning it cannot be viewed or retrieved via API requests but will still exist on the servers, allowing it to be restored at a later date. A successful request will return an [APIMessage](ModIO.APIMessage) with a [code](ModIO.APIMessage.code) of 204 create a [ModUnavailable](ModIO.ModEventType.ModUnavailable)[ModEvent](ModIO.ModEvent).
 
