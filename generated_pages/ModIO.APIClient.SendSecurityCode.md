@@ -14,5 +14,7 @@ public static void SendSecurityCode(string emailAddress, Action\<[APIMessage](Mo
 
 Requests a login code be sent to the user's email address.
 
-For further information see the [mod.io filtering documentation](https://docs.mod.io/#authentication). See also: [[ModIO.APIClient.GetOAuthToken]]
+For further information see the [mod.io filtering documentation](https://docs.mod.io/#authentication).
+
+See also: [[ModIO.APIClient.GetOAuthToken]]
 

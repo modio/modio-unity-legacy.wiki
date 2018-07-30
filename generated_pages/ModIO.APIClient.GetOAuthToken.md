@@ -14,5 +14,7 @@ public static void GetOAuthToken(string securityCode, Action\<string> successCal
 
 Requests the user's application OAuthToken that matches the single use security code.
 
-For further information see the [mod.io filtering documentation](https://docs.mod.io/#authentication). See also: [[ModIO.APIClient.SendSecurityCode]]
+For further information see the [mod.io filtering documentation](https://docs.mod.io/#authentication).
+
+See also: [[ModIO.APIClient.SendSecurityCode]]
 

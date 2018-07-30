@@ -35,14 +35,14 @@ This class provides a native wrapper for each of the endpoints available via the
 | [SendRequest\<T>](ModIO.APIClient.SendRequest[T]) | Sends the request and attaches the callbacks to the [UnityWebRequestAsyncOperation](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequestAsyncOperation.html) that is created, and attempts to parse the response. |
 | [SendSecurityCode](ModIO.APIClient.SendSecurityCode) | Requests a login code be sent to the user's email address. |
 | [GetOAuthToken](ModIO.APIClient.GetOAuthToken) | Requests the user's application OAuthToken that matches the single use security code. |
-| [GetAllGames](ModIO.APIClient.GetAllGames) | Fetchs all games profiles from the mod.io servers matching the filter and pagination parameters. |
+| [GetAllGames](ModIO.APIClient.GetAllGames) | Fetches all games profiles from the mod.io servers matching the filter and pagination parameters. |
 | [GetGame](ModIO.APIClient.GetGame) | Gets the game profile matching the value stored in [[ModIO.APIClient.gameId]]. |
 | [EditGame](ModIO.APIClient.EditGame) | Update the game profile for the game id stored in [[ModIO.APIClient.gameId]]. |
-| [GetAllMods](ModIO.APIClient.GetAllMods) | Get all mods for the corresponding game. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModProfile]]. We recommended reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
-| [GetMod](ModIO.APIClient.GetMod) | Get a mod. Successful request will return a single [[ModIO.ModProfile]]. |
-| [AddMod](ModIO.APIClient.AddMod) | Add a mod. Successful request will return the newly created [[ModIO.ModProfile]]. By publishing your mod on mod.io, you are agreeing to the mod.io distribution agreement. |
-| [EditMod](ModIO.APIClient.EditMod) | Edit details for a mod. If you want to update the logo or media associated with this mod, you need to use [[ModIO.APIClient.AddModMedia]]. The same applies to Mod Files, Metadata Key Value Pairs and Dependencies which are all managed via other endpoints. Successful request will return the updated [[ModIO.ModProfile]]. |
-| [DeleteMod](ModIO.APIClient.DeleteMod) | Delete a mod profile. Successful request will return 204 No Content and create a [[ModIO.ModEvent]] with the type [[ModIO.ModEventType.ModUnavailable]]. |
+| [GetAllMods](ModIO.APIClient.GetAllMods) | Fetches all mods for the game id stored in [[ModIO.APIClient.gameId]] matching the filtering and pagination parameters supplied. |
+| [GetMod](ModIO.APIClient.GetMod) | Fetches the [[ModIO.ModProfile]] for the mod with the given id. |
+| [AddMod](ModIO.APIClient.AddMod) | Creates a new mod profile on the mod.io servers. |
+| [EditMod](ModIO.APIClient.EditMod) | Submits changes to an existing mod profile. |
+| [DeleteMod](ModIO.APIClient.DeleteMod) | Deletes a mod profile |
 | [GetAllModfiles](ModIO.APIClient.GetAllModfiles) | Get all files that are published for the corresponding mod. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.Modfile]]. We recommended reading the [filtering documentation ](https://docs.mod.io/#filtering) to return only the records you want. |
 | [GetModfile](ModIO.APIClient.GetModfile) | Get a file. Successful request will return a single [[ModIO.Modfile]]. |
 | [AddModfile](ModIO.APIClient.AddModfile) | Upload a file for the corresponding mod. Successful request will return the newly created [[ModIO.Modfile]]. Ensure that the release you are uploading is stable and free from any critical issues. Files are scanned upon upload, any users who upload malicious files will have their accounts closed promptly. |

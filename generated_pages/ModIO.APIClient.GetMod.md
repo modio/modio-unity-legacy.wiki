@@ -6,11 +6,11 @@ public static void GetMod(int modId, Action\<[ModProfile](ModIO.ModProfile)> suc
 
 | Name | Description |
 | - | - |
-| modId |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | The id of the mod profile to retrieve |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Get a mod. Successful request will return a single [[ModIO.ModProfile]].
+Fetches the [[ModIO.ModProfile]] for the mod with the given id.
 

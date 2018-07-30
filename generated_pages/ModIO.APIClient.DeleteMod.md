@@ -6,13 +6,15 @@ public static void DeleteMod(int modId, Action\<[APIMessage](ModIO.APIMessage)> 
 
 | Name | Description |
 | - | - |
-| modId |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Id of the mod to be deleted |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Delete a mod profile. Successful request will return 204 No Content and create a [[ModIO.ModEvent]] with the type [[ModIO.ModEventType.ModUnavailable]].
+Deletes a mod profile
 
-This will close the mod profile which means it cannot be viewed or retrieved via API requests but will still exist in-case you choose to restore it at a later date. A mod can be permanently deleted via the website interface.
+Sets the status of a mod profile to [Deleted](ModIO.ModStatus.Deleted). This will close the mod profile meaning it cannot be viewed or retrieved via API requests but will still exist on the servers, allowing it to be restored at a later date. A successful request will return an [APIMessage](ModIO.APIMessage) with a [code](ModIO.APIMessage.code) of 204 create a [ModUnavailable](ModIO.ModEventType.ModUnavailable)[ModEvent](ModIO.ModEvent).
+
+**NOTE:** A mod may be permanently removed from the mod.io servers via the website interface.
 

@@ -6,13 +6,15 @@ public static void AddMod([AddModParameters](ModIO.API.AddModParameters) paramet
 
 | Name | Description |
 | - | - |
-| parameters |  |
-| successCallback |  |
-| errorCallback |  |
+| parameters | The values to be uploaded with to the new mod profile |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Add a mod. Successful request will return the newly created [[ModIO.ModProfile]]. By publishing your mod on mod.io, you are agreeing to the mod.io distribution agreement.
+Creates a new mod profile on the mod.io servers.
 
-By default new mods are [[ModIO.ModStatus.NotAccepted]] and [[ModIO.ModVisibility.Public]]. They can only be [[ModIO.ModStatus.Accepted]] and made available via the API once a [[ModIO.Modfile]] has been uploaded. Media, Metadata Key Value Pairs and Dependencies can also be added after a mod profile is created.
+The new mod profile is created as a mod belonging to the game id stored in [[ModIO.APIClient.gameId]]. Successful requests will return the newly created [[ModIO.ModProfile]].
+
+By default new mods are [NotAccepted](ModIO.ModStatus.NotAccepted) and [Public](ModIO.ModVisibility.Public). They can only be [accepted](ModIO.ModStatus.Accepted) and made available via the API once a [Modfile](ModIO.Modfile) has been uploaded. Media, Metadata Key Value Pairs and Dependencies can also be added after a mod profile is created.
 
