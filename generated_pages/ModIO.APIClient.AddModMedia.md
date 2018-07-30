@@ -6,12 +6,14 @@ public static void AddModMedia(int modId, [AddModMediaParameters](ModIO.API.AddM
 
 | Name | Description |
 | - | - |
-| modId |  |
-| parameters |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod to add the media to |
+| parameters | Media to be added |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-This endpoint is very flexible and will add any images posted to the mods gallery regardless of their body name providing they are a valid image. Successful request will return an [[ModIO.APIMessage]].
+Adds media to the given mod on the mod.io servers.
+
+A successful request will return an [[ModIO.APIMessage]].
 

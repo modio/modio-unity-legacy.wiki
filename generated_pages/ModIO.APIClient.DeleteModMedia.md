@@ -6,12 +6,14 @@ public static void DeleteModMedia(int modId, [DeleteModMediaParameters](ModIO.AP
 
 | Name | Description |
 | - | - |
-| modId |  |
-| parameters |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod to remove the media from |
+| parameters | Values to be removed from the mod |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Delete images, sketchfab or youtube links from a mod profile. Successful request will return 204 No Content.
+Deletes mod media from a mod on the mod.io servers.
+
+Deletes images, sketchfab or youtube links from a mod profile as per the values provided. A successful request will an (APIMessage)[ModIO.APIMessage] with a code value of 204.
 

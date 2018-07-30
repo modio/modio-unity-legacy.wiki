@@ -16,5 +16,5 @@ Deletes a mod profile from the mod.io servers.
 
 Sets the status of a mod profile to [Deleted](ModIO.ModStatus.Deleted). This will close the mod profile meaning it cannot be viewed or retrieved via API requests but will still exist on the servers, allowing it to be restored at a later date. A successful request will return an [APIMessage](ModIO.APIMessage) with a [code](ModIO.APIMessage.code) of 204 create a [ModUnavailable](ModIO.ModEventType.ModUnavailable)[ModEvent](ModIO.ModEvent).
 
-**NOTE:** A mod may be permanently removed from the mod.io servers via the website interface.
+**NOTE:** A mod may only be permanently removed from the mod.io servers via the website interface.
 

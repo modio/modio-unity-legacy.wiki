@@ -14,7 +14,7 @@ public static void EditModfile(int modId, int modfileId, [EditModfileParameters]
 
 ## Description
 
-Submits changes to an existing modfile
+Submits changes to an existing modfile.
 
 This function is only able to update the parameters found in the (EditModfileParameters)[ModIO.API.EditModfileParameters] class. To update a binary, submitting a new modfile is necessary. A successful request will return the updated [Modfile](ModIO.Modfile).
 

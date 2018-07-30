@@ -16,5 +16,5 @@ Update the game profile for the game id stored in [[ModIO.APIClient.gameId]].
 
 This function only supports the game profile fields listed in the [[ModIO.API.EditGameParameters]] class. To update the icon, logo or header fields use [[ModIO.APIClient.AddGameMedia]]. A successful request will return updated [[ModIO.GameProfile]].
 
-**NOTE:** You can also edit a game profile directly using the on the mod.io web interface. This is the recommended approach.
+**NOTE:** You can also edit a game profile directly via the mod.io web interface. This is the recommended approach.
 

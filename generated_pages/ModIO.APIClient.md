@@ -36,7 +36,7 @@ This class provides a native wrapper for each of the endpoints available via the
 | [SendSecurityCode](ModIO.APIClient.SendSecurityCode) | Requests a login code be sent to the user's email address. |
 | [GetOAuthToken](ModIO.APIClient.GetOAuthToken) | Requests the user's application OAuthToken that matches the single use security code. |
 | [GetAllGames](ModIO.APIClient.GetAllGames) | Fetches all games profiles from the mod.io servers matching the filter and pagination parameters. |
-| [GetGame](ModIO.APIClient.GetGame) | Gets the game profile matching the value stored in [[ModIO.APIClient.gameId]]. |
+| [GetGame](ModIO.APIClient.GetGame) | Gets the game profile matching the stored id. |
 | [EditGame](ModIO.APIClient.EditGame) | Update the game profile for the game id stored in [[ModIO.APIClient.gameId]]. |
 | [GetAllMods](ModIO.APIClient.GetAllMods) | Fetches all mods for the game id stored in [[ModIO.APIClient.gameId]] matching the filtering and pagination parameters supplied. |
 | [GetMod](ModIO.APIClient.GetMod) | Fetches the [[ModIO.ModProfile]] for the mod with the given id. |
@@ -46,10 +46,10 @@ This class provides a native wrapper for each of the endpoints available via the
 | [GetAllModfiles](ModIO.APIClient.GetAllModfiles) | Fetches the modfiles for a given mod. |
 | [GetModfile](ModIO.APIClient.GetModfile) | Fetch the a modfile's data from the server. |
 | [AddModfile](ModIO.APIClient.AddModfile) | Uploads a new modfile to the mod.io servers. |
-| [EditModfile](ModIO.APIClient.EditModfile) | Submits changes to an existing modfile |
-| [AddGameMedia](ModIO.APIClient.AddGameMedia) | Upload new media to a game. Successful request will return an [[ModIO.APIMessage]]. |
-| [AddModMedia](ModIO.APIClient.AddModMedia) | This endpoint is very flexible and will add any images posted to the mods gallery regardless of their body name providing they are a valid image. Successful request will return an [[ModIO.APIMessage]]. |
-| [DeleteModMedia](ModIO.APIClient.DeleteModMedia) | Delete images, sketchfab or youtube links from a mod profile. Successful request will return 204 No Content. |
+| [EditModfile](ModIO.APIClient.EditModfile) | Submits changes to an existing modfile. |
+| [AddGameMedia](ModIO.APIClient.AddGameMedia) | Upload new media to the game profile on the mod.io servers. |
+| [AddModMedia](ModIO.APIClient.AddModMedia) | Adds media to the given mod on the mod.io servers. |
+| [DeleteModMedia](ModIO.APIClient.DeleteModMedia) | Deletes mod media from a mod on the mod.io servers. |
 | [SubscribeToMod](ModIO.APIClient.SubscribeToMod) | Subscribe the authenticated user to a corresponding mod. No body parameters are required for this action. Successful request will return the [[ModIO.ModProfile]] of the newly subscribed mod. |
 | [UnsubscribeFromMod](ModIO.APIClient.UnsubscribeFromMod) | Unsubscribe the authenticated user from the corresponding mod. No body parameters are required for this action. Successful request will return 204 No Content. |
 | [GetModEvents](ModIO.APIClient.GetModEvents) | Get the event log for a mod, showing changes made sorted by latest event first. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModEvent]]. We recommended reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
