@@ -4,23 +4,23 @@ static class in ModIO
 
 ## Description
 
-This class provides a native wrapper for each of the endpoints available via the mod.io web API.
+An interface for sending requests to the mod.io servers.
 
 ## Constant Properties
 | Name | Description |
 | - | - |
-| [API_VERSION](ModIO.APIClient.API_VERSION) | Denotes which version of the mod.io web API that this class is compatible with. |
-| [API_URL](ModIO.APIClient.API_URL) | The base URL for the web API |
-| [UNITY_REQUEST_HEADER_KEYS](ModIO.APIClient.UNITY_REQUEST_HEADER_KEYS) | Collection of the HTTP request header keys used by Unity |
-| [MODIO_REQUEST_HEADER_KEYS](ModIO.APIClient.MODIO_REQUEST_HEADER_KEYS) | Collection of the HTTP request header keys used by mod.io |
+| [API_VERSION](ModIO.APIClient.API_VERSION) | Denotes the version of the mod.io web API that this class is compatible with. |
+| [API_URL](ModIO.APIClient.API_URL) | The base URL for the web API. |
+| [UNITY_REQUEST_HEADER_KEYS](ModIO.APIClient.UNITY_REQUEST_HEADER_KEYS) | Collection of the HTTP request header keys used by Unity. |
+| [MODIO_REQUEST_HEADER_KEYS](ModIO.APIClient.MODIO_REQUEST_HEADER_KEYS) | Collection of the HTTP request header keys used by mod.io. |
 
 ## Static Properties
 | Name | Description |
 | - | - |
-| [gameId](ModIO.APIClient.gameId) | Game ID that the APIClient should use when contacting the API |
-| [gameAPIKey](ModIO.APIClient.gameAPIKey) | Game API that the APIClient should use when contacting the API |
-| [userAuthorizationToken](ModIO.APIClient.userAuthorizationToken) | The user's OAuthToken that the APIClient should include when contacting the API |
-| [languageCode](ModIO.APIClient.languageCode) | The language code that designates requested language for the API response messages |
+| [gameId](ModIO.APIClient.gameId) | Game ID that the APIClient should use when contacting the API. |
+| [gameAPIKey](ModIO.APIClient.gameAPIKey) | Game API Key that the APIClient should use when contacting the API. |
+| [userAuthorizationToken](ModIO.APIClient.userAuthorizationToken) | User OAuthToken that the APIClient submits in requests. |
+| [languageCode](ModIO.APIClient.languageCode) | Requested language for the API response messages. |
 
 ## Static Methods
 | Name | Description |

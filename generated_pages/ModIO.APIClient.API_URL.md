@@ -4,7 +4,7 @@ public const string API_URL;
 
 ## Description
 
-The base URL for the web API
+The base URL for the web API.
 
 ## Initialized Value
 
