@@ -15,5 +15,7 @@ public static UnityWebRequest GenerateDeleteRequest(string endpointURL, [StringV
 
 ## Description
 
-Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'DELETE' request
+Generates the object for a mod.io DELETE request.
+
+The [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) that is created is initialized with the values for a mod.io server endpoint request that requires a user authentication token and can be sent as-is.
 

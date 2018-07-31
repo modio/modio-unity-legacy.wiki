@@ -6,15 +6,17 @@ public static void GetOAuthToken(string securityCode, Action\<string> successCal
 
 | Name | Description |
 | - | - |
-| securityCode | The security code sent to the user's email address. |
+| securityCode | Security code sent to the user's email address |
 | successCallback | Action to execute if the request succeeds |
 | errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Requests the user's application OAuthToken that matches the single use security code.
+Requests a user OAuthToken in exchange for a security code.
 
-For further information see the [mod.io filtering documentation](https://docs.mod.io/#authentication).
+This request is the second step of authenticating a user account for the game/app.
+
+See [Authentication and Security](Authentication-And-Security#game-profile-api-key-and-id) for more information, and the [mod.io docs](https://docs.mod.io/#authentication) for an in-depth explanation of the authentication process.
 
 See also: [[ModIO.APIClient.SendSecurityCode]]
 

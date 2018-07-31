@@ -11,7 +11,7 @@ public static void GetGame(Action\<[GameProfile](ModIO.GameProfile)> successCall
 
 ## Description
 
-Gets the game profile matching the stored id.
+Fetches the game's/app's profile from the mod.io servers.
 
-The profile returned will be the one with the id stored in [[ModIO.APIClient.gameId]]. Successful request will return a single [[ModIO.GameProfile]].
+A successful request will return the [GameProfile](ModIO.GameProfile) matching the id stored in [[ModIO.APIClient.gameId]].
 

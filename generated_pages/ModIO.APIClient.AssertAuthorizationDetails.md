@@ -6,7 +6,7 @@ public static bool AssertAuthorizationDetails(bool isUserTokenRequired);
 
 | Name | Description |
 | - | - |
-| isUserTokenRequired | Whether to assert that [[ModIO.APIClient.userAuthorizationToken]] is set |
+| isUserTokenRequired | If true, will assert that [[ModIO.APIClient.userAuthorizationToken]] is set |
 
 ## Returns
 
@@ -16,5 +16,5 @@ public static bool AssertAuthorizationDetails(bool isUserTokenRequired);
 
 Asserts that the required authorization data for making API requests is set.
 
-Only asserts that the values have been set, but does not check the correctness of those values.
+**NOTE:** This function only asserts that the values have been set, but does not check the correctness of those values.
 

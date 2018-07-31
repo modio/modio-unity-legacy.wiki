@@ -16,5 +16,7 @@ public static UnityWebRequest GenerateQuery(string endpointURL, string filterStr
 
 ## Description
 
-Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint request that requires no user authentication
+Generates the object for a basic mod.io server request.
+
+The [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) that is created is initialized with the values for a mod.io server endpoint request that does not require a user authentication token and can be sent as-is.
 

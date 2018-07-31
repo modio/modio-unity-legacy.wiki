@@ -26,18 +26,18 @@ An interface for sending requests to the mod.io servers.
 | Name | Description |
 | - | - |
 | [AssertAuthorizationDetails](ModIO.APIClient.AssertAuthorizationDetails) | Asserts that the required authorization data for making API requests is set. |
-| [GenerateQuery](ModIO.APIClient.GenerateQuery) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint request that requires no user authentication |
-| [GenerateGetRequest](ModIO.APIClient.GenerateGetRequest) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'GET' request |
-| [GeneratePutRequest](ModIO.APIClient.GeneratePutRequest) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'PUT' request |
-| [GeneratePostRequest](ModIO.APIClient.GeneratePostRequest) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'POST' request |
-| [GenerateDeleteRequest](ModIO.APIClient.GenerateDeleteRequest) | Generates a prefilled [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) for a mod.io API endpoint 'DELETE' request |
-| [SendRequest](ModIO.APIClient.SendRequest) | Sends the request and attaches the callbacks to the [UnityWebRequestAsyncOperation](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequestAsyncOperation.html) that is created. |
-| [SendRequest\<T>](ModIO.APIClient.SendRequest[T]) | Sends the request and attaches the callbacks to the [UnityWebRequestAsyncOperation](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequestAsyncOperation.html) that is created, and attempts to parse the response. |
-| [SendSecurityCode](ModIO.APIClient.SendSecurityCode) | Requests a login code be sent to the user's email address. |
-| [GetOAuthToken](ModIO.APIClient.GetOAuthToken) | Requests the user's application OAuthToken that matches the single use security code. |
-| [GetAllGames](ModIO.APIClient.GetAllGames) | Fetches all games profiles from the mod.io servers matching the filter and pagination parameters. |
-| [GetGame](ModIO.APIClient.GetGame) | Gets the game profile matching the stored id. |
-| [EditGame](ModIO.APIClient.EditGame) | Update the game profile for the game id stored in [[ModIO.APIClient.gameId]]. |
+| [GenerateQuery](ModIO.APIClient.GenerateQuery) | Generates the object for a basic mod.io server request. |
+| [GenerateGetRequest](ModIO.APIClient.GenerateGetRequest) | Generates the object for a mod.io GET request. |
+| [GeneratePutRequest](ModIO.APIClient.GeneratePutRequest) | Generates the object for a mod.io PUT request. |
+| [GeneratePostRequest](ModIO.APIClient.GeneratePostRequest) | Generates the object for a mod.io POST request. |
+| [GenerateDeleteRequest](ModIO.APIClient.GenerateDeleteRequest) | Generates the object for a mod.io DELETE request. |
+| [SendRequest](ModIO.APIClient.SendRequest) | A wrapper for sending a UnityWebRequest and attaching callbacks. |
+| [SendRequest\<T>](ModIO.APIClient.SendRequest[T]) | A wrapper for sending a web request to mod.io and parsing the result. |
+| [SendSecurityCode](ModIO.APIClient.SendSecurityCode) | Requests a login code be sent to an email address. |
+| [GetOAuthToken](ModIO.APIClient.GetOAuthToken) | Requests a user OAuthToken in exchange for a security code. |
+| [GetAllGames](ModIO.APIClient.GetAllGames) | Fetches all the game profiles from the mod.io servers. |
+| [GetGame](ModIO.APIClient.GetGame) | Fetches the game's/app's profile from the mod.io servers. |
+| [EditGame](ModIO.APIClient.EditGame) | Updates the game's profile on the mod.io servers. |
 | [GetAllMods](ModIO.APIClient.GetAllMods) | Fetches all mods for the game id stored in [[ModIO.APIClient.gameId]] matching the filtering and pagination parameters supplied. |
 | [GetMod](ModIO.APIClient.GetMod) | Fetches the [[ModIO.ModProfile]] for the mod with the given id. |
 | [AddMod](ModIO.APIClient.AddMod) | Creates a new mod profile on the mod.io servers. |
