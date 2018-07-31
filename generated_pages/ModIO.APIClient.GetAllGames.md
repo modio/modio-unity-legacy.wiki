@@ -17,5 +17,5 @@ Fetches all games profiles from the mod.io servers matching the filter and pagin
 
 Successful requests return an [[ModIO.API.ResponseArray]] of [[ModIO.GameProfile]].
 
-See the [mod.io filtering documentation ](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
+See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 

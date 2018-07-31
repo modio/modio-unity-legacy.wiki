@@ -64,13 +64,13 @@ This class provides a native wrapper for each of the endpoints available via the
 | [GetAllModKVPMetadata](ModIO.APIClient.GetAllModKVPMetadata) | Fetches all the KVP metadata for a mod. |
 | [AddModKVPMetadata](ModIO.APIClient.AddModKVPMetadata) | Submit KVP Metadata to a mod. |
 | [DeleteModKVPMetadata](ModIO.APIClient.DeleteModKVPMetadata) | Deletes KVP metadata from a mod. |
-| [GetAllModDependencies](ModIO.APIClient.GetAllModDependencies) |  |
-| [AddModDependencies](ModIO.APIClient.AddModDependencies) |  |
-| [DeleteModDependencies](ModIO.APIClient.DeleteModDependencies) |  |
-| [GetAllModTeamMembers](ModIO.APIClient.GetAllModTeamMembers) | Get all users that are part of a mod team. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModTeamMember]]. We recommend reading the [filtering documentation ](https://docs.mod.io/#filtering) to return only the records you want. |
-| [AddModTeamMember](ModIO.APIClient.AddModTeamMember) | Add a user to a mod team. Successful request will return an [[ModIO.APIMessage]] and fire a [[ModIO.ModEventType.ModTeamChanged]] [[ModIO.ModEvent]]. |
-| [UpdateModTeamMember](ModIO.APIClient.UpdateModTeamMember) | Update a mod team members details. Successful request will return an [[ModIO.APIMessage]]. |
-| [DeleteModTeamMember](ModIO.APIClient.DeleteModTeamMember) | Delete a user from a mod team. This will revoke their access rights if they are not the original creator of the resource. Successful request will return 204 No Content and fire a [[ModIO.ModEventType.ModTeamChanged]] [[ModIO.ModEvent]]. |
+| [GetAllModDependencies](ModIO.APIClient.GetAllModDependencies) | Fetches all the dependencies for a mod. |
+| [AddModDependencies](ModIO.APIClient.AddModDependencies) | Submits new dependencides for a mod. |
+| [DeleteModDependencies](ModIO.APIClient.DeleteModDependencies) | Removes dependencides from a mod. |
+| [GetAllModTeamMembers](ModIO.APIClient.GetAllModTeamMembers) | Fetches the team members for a mod. |
+| [AddModTeamMember](ModIO.APIClient.AddModTeamMember) | Submits a new team member to a mod. |
+| [UpdateModTeamMember](ModIO.APIClient.UpdateModTeamMember) | Submits changes to a mod team member. |
+| [DeleteModTeamMember](ModIO.APIClient.DeleteModTeamMember) | Submits a delete request for a mod team member. |
 | [GetAllModComments](ModIO.APIClient.GetAllModComments) |  |
 | [GetModComment](ModIO.APIClient.GetModComment) |  |
 | [DeleteModComment](ModIO.APIClient.DeleteModComment) |  |

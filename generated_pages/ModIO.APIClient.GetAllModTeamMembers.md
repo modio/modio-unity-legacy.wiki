@@ -6,13 +6,17 @@ public static void GetAllModTeamMembers(int modId, [RequestFilter](ModIO.Request
 
 | Name | Description |
 | - | - |
-| modId |  |
-| filter |  |
-| pagination |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod to team members for |
+| filter | The filter parameters to be applied to the request |
+| pagination | The pagination parameters to be applied to the request |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Get all users that are part of a mod team. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModTeamMember]]. We recommend reading the [filtering documentation ](https://docs.mod.io/#filtering) to return only the records you want.
+Fetches the team members for a mod.
+
+Any users that are listed as team members for the given mod will be retrieved. A successful request will return a [ResponseArray](ModIO.API.ResponseArray) of [ModTeamMembers](ModIO.ModTeamMembe).
+
+See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 

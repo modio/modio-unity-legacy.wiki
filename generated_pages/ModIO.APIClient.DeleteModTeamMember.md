@@ -6,12 +6,14 @@ public static void DeleteModTeamMember(int modId, int teamMemberId, Action\<[API
 
 | Name | Description |
 | - | - |
-| modId |  |
-| teamMemberId |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod the team member belongs to |
+| teamMemberId | Team member to be deleted |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Delete a user from a mod team. This will revoke their access rights if they are not the original creator of the resource. Successful request will return 204 No Content and fire a [[ModIO.ModEventType.ModTeamChanged]] [[ModIO.ModEvent]].
+Submits a delete request for a mod team member.
+
+A successful request will revoke a user's access rights to the mod, generate a [ModTeamChanged](ModIO.ModEventType.ModTeamChanged)[ModEvent](ModIO.ModEvent), and return an [APIMessage](ModIO.APIMessage) with the code: 204 No Content.
 
