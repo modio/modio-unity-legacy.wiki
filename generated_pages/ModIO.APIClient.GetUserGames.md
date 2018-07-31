@@ -6,10 +6,14 @@ public static void GetUserGames(Action\<[ResponseArray](ModIO.API.ResponseArray)
 
 | Name | Description |
 | - | - |
-| successCallback |  |
-| errorCallback |  |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Get all games the authenticated user added or is a team member of. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.GameProfile]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want.
+Fetches the games that the authenticated user is a team member of.
+
+A successful request returns a [ResponseArray](ModIO.API.ResponseArray) of all the [GameProfiles](ModIO.GameProfile) that the authenticated user added to the mod.io servers or is a team member of.
+
+See also: [[ModIO.APIClient.userAuthorizationToken]].
 

@@ -78,9 +78,9 @@ This class provides a native wrapper for each of the endpoints available via the
 | [GetAllUsers](ModIO.APIClient.GetAllUsers) | Fetches all the user profiles on mod.io. |
 | [GetUser](ModIO.APIClient.GetUser) | Fetches a user profile from the mod.io servers. |
 | [SubmitReport](ModIO.APIClient.SubmitReport) | Submits a report against a mod/resource on mod.io. |
-| [GetAuthenticatedUser](ModIO.APIClient.GetAuthenticatedUser) | Get the authenticated user details. Successful request will return a single [[ModIO.UserProfile]]. |
-| [GetUserSubscriptions](ModIO.APIClient.GetUserSubscriptions) | Get all mod's the authenticated user is subscribed to. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModProfile]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
-| [GetUserEvents](ModIO.APIClient.GetUserEvents) | Get events that have been fired specific to the user. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.UserEvent]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
-| [GetUserGames](ModIO.APIClient.GetUserGames) | Get all games the authenticated user added or is a team member of. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.GameProfile]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
-| [GetUserMods](ModIO.APIClient.GetUserMods) | Get all mods the authenticated user added or is a team member of. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModProfile]]. We recommended reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
-| [GetUserModfiles](ModIO.APIClient.GetUserModfiles) | Get all modfiles the authenticated user uploaded. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.Modfile]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
+| [GetAuthenticatedUser](ModIO.APIClient.GetAuthenticatedUser) | Fetches the user profile for the authenticated user. |
+| [GetUserSubscriptions](ModIO.APIClient.GetUserSubscriptions) | Fetches the subscriptions for the authenticated user. |
+| [GetUserEvents](ModIO.APIClient.GetUserEvents) | Fetch the update events for the authenticated user. |
+| [GetUserGames](ModIO.APIClient.GetUserGames) | Fetches the games that the authenticated user is a team member of. |
+| [GetUserMods](ModIO.APIClient.GetUserMods) | Fetches the mods that the authenticated user is a team member of. |
+| [GetUserModfiles](ModIO.APIClient.GetUserModfiles) | Fetches the modfiles that the authenticated user uploaded. |
