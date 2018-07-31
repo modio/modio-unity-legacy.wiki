@@ -12,7 +12,7 @@ public static void SubscribeToMod(int modId, Action\<[ModProfile](ModIO.ModProfi
 
 ## Description
 
-Subscribes the authenticated user to a mod
+Subscribes the authenticated user to a mod.
 
 A successful request will return the [ModProfile](ModIO.ModProfile) of the newly subscribed mod. As users can subscribe to mods via the mod.io web interface it is recommended that any cached records are updated via [[ModIO.APIClient.GetUserEvents]].
 

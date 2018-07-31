@@ -6,14 +6,16 @@ public static void GetAllModKVPMetadata(int modId, [PaginationParameters](ModIO.
 
 | Name | Description |
 | - | - |
-| modId |  |
-| pagination |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod to retrieve metadata KVP for |
+| pagination | The pagination parameters to be applied to the request |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Get all metadata stored by the game developer for this mod as searchable key value pairs. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.MetadataKVP]].
+Fetches all the KVP metadata for a mod.
 
-Metadata can also be stored to [[ModIO.ModProfile.metadataBlob]].
+Any key-value pair metadata that has been stored with a mod profile will be retrieved by this function. A successful request will return a [ResponseArray](ModIO.API.ResponseArray) of (MetadataKVPs)[[ModIO.MetadataKVP]].
+
+See also: [[ModIO.ModProfile.metadataBlob]]
 

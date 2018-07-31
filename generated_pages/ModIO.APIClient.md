@@ -50,8 +50,8 @@ This class provides a native wrapper for each of the endpoints available via the
 | [AddGameMedia](ModIO.APIClient.AddGameMedia) | Upload new media to the game profile on the mod.io servers. |
 | [AddModMedia](ModIO.APIClient.AddModMedia) | Adds media to the given mod on the mod.io servers. |
 | [DeleteModMedia](ModIO.APIClient.DeleteModMedia) | Deletes mod media from a mod on the mod.io servers. |
-| [SubscribeToMod](ModIO.APIClient.SubscribeToMod) | Subscribes the authenticated user to a mod |
-| [UnsubscribeFromMod](ModIO.APIClient.UnsubscribeFromMod) | Unsubscribes the authenticated user from a mod |
+| [SubscribeToMod](ModIO.APIClient.SubscribeToMod) | Subscribes the authenticated user to a mod. |
+| [UnsubscribeFromMod](ModIO.APIClient.UnsubscribeFromMod) | Unsubscribes the authenticated user from a mod. |
 | [GetModEvents](ModIO.APIClient.GetModEvents) | Fetches the update events for a given mod. |
 | [GetAllModEvents](ModIO.APIClient.GetAllModEvents) | Fetches all the mod update events for the game profile |
 | [GetAllGameTagOptions](ModIO.APIClient.GetAllGameTagOptions) | Fetches the tag categories specified by the game profile. |
@@ -60,10 +60,10 @@ This class provides a native wrapper for each of the endpoints available via the
 | [GetModTags](ModIO.APIClient.GetModTags) | Fetches the tags applied to the given mod. |
 | [AddModTags](ModIO.APIClient.AddModTags) | Adds tags to the given mod. |
 | [DeleteModTags](ModIO.APIClient.DeleteModTags) | Removes tags from the given mod. |
-| [AddModRating](ModIO.APIClient.AddModRating) | Submit a positive or negative rating for a mod. Each user can supply only one rating for a mod, subsequent ratings will override the old value. Successful request will return an [[ModIO.APIMessage]]. |
-| [GetAllModKVPMetadata](ModIO.APIClient.GetAllModKVPMetadata) | Get all metadata stored by the game developer for this mod as searchable key value pairs. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.MetadataKVP]]. |
-| [AddModKVPMetadata](ModIO.APIClient.AddModKVPMetadata) | Add metadata for this mod as searchable key value pairs. Metadata is useful to define how a mod works, or other information you need to display and manage the mod. Successful request will return an [[ModIO.APIMessage]]. |
-| [DeleteModKVPMetadata](ModIO.APIClient.DeleteModKVPMetadata) | Delete key value pairs metadata defined for this mod. Successful request will return 204 No Content. |
+| [AddModRating](ModIO.APIClient.AddModRating) | Submits a user's rating for a mod. |
+| [GetAllModKVPMetadata](ModIO.APIClient.GetAllModKVPMetadata) | Fetches all the KVP metadata for a mod. |
+| [AddModKVPMetadata](ModIO.APIClient.AddModKVPMetadata) | Submit KVP Metadata to a mod. |
+| [DeleteModKVPMetadata](ModIO.APIClient.DeleteModKVPMetadata) | Deletes KVP metadata from a mod. |
 | [GetAllModDependencies](ModIO.APIClient.GetAllModDependencies) |  |
 | [AddModDependencies](ModIO.APIClient.AddModDependencies) |  |
 | [DeleteModDependencies](ModIO.APIClient.DeleteModDependencies) |  |

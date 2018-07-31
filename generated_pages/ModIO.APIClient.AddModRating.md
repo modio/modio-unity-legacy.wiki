@@ -6,14 +6,16 @@ public static void AddModRating(int modId, [AddModRatingParameters](ModIO.API.Ad
 
 | Name | Description |
 | - | - |
-| modId |  |
-| parameters |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod to submit the rating for |
+| parameters | Rating data to be submitted |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
-Submit a positive or negative rating for a mod. Each user can supply only one rating for a mod, subsequent ratings will override the old value. Successful request will return an [[ModIO.APIMessage]].
+Submits a user's rating for a mod.
 
-You can order mods by their rating, and view their rating in the [[ModIO.ModProfile]].
+Each user can supply either one postiive or one negative rating for a mod. Subsequent ratings will override any previous ratings. Successful request will return a confirmation [APIMessage](ModIO.APIMessage).
+
+See also: [[ModIO.ModProfile.ratingSummary]]
 
