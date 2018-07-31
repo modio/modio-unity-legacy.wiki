@@ -13,7 +13,7 @@ public static void GetModfile(int modId, int modfileId, Action\<[Modfile](ModIO.
 
 ## Description
 
-Fetch the a modfile's data from the server.
+Fetch the a modfile from the mod.io servers.
 
 Successful request will return a single [Modfile](ModIO.Modfile) matching the given mod and modfile ids.
 

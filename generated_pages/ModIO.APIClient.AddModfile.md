@@ -13,7 +13,7 @@ public static void AddModfile(int modId, [AddModfileParameters](ModIO.API.AddMod
 
 ## Description
 
-Uploads a new modfile to the mod.io servers.
+Submits a new modfile and binary to the mod.io servers.
 
 Successful requests will return the newly created [Modfile](ModIO.Modfile). It is recommended that an upload tool check mods are stable and free from any critical issues.
 

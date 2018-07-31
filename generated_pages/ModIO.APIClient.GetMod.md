@@ -12,5 +12,5 @@ public static void GetMod(int modId, Action\<[ModProfile](ModIO.ModProfile)> suc
 
 ## Description
 
-Fetches the [[ModIO.ModProfile]] for the mod with the given id.
+Fetches a mod profile from the mod.io servers.
 

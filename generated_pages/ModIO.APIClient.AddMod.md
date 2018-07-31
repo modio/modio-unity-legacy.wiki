@@ -12,7 +12,7 @@ public static void AddMod([AddModParameters](ModIO.API.AddModParameters) paramet
 
 ## Description
 
-Creates a new mod profile on the mod.io servers.
+Submits a new mod profile to the mod.io servers.
 
 The new mod profile is created as a mod belonging to the game id stored in [[ModIO.APIClient.gameId]]. Successful requests will return the newly created [[ModIO.ModProfile]].
 

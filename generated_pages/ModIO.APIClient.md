@@ -38,14 +38,14 @@ An interface for sending requests to the mod.io servers.
 | [GetAllGames](ModIO.APIClient.GetAllGames) | Fetches all the game profiles from the mod.io servers. |
 | [GetGame](ModIO.APIClient.GetGame) | Fetches the game's/app's profile from the mod.io servers. |
 | [EditGame](ModIO.APIClient.EditGame) | Updates the game's profile on the mod.io servers. |
-| [GetAllMods](ModIO.APIClient.GetAllMods) | Fetches all mods for the game id stored in [[ModIO.APIClient.gameId]] matching the filtering and pagination parameters supplied. |
-| [GetMod](ModIO.APIClient.GetMod) | Fetches the [[ModIO.ModProfile]] for the mod with the given id. |
-| [AddMod](ModIO.APIClient.AddMod) | Creates a new mod profile on the mod.io servers. |
+| [GetAllMods](ModIO.APIClient.GetAllMods) | Fetches all mod profiles from the mod.io servers. |
+| [GetMod](ModIO.APIClient.GetMod) | Fetches a mod profile from the mod.io servers. |
+| [AddMod](ModIO.APIClient.AddMod) | Submits a new mod profile to the mod.io servers. |
 | [EditMod](ModIO.APIClient.EditMod) | Submits changes to an existing mod profile. |
 | [DeleteMod](ModIO.APIClient.DeleteMod) | Deletes a mod profile from the mod.io servers. |
-| [GetAllModfiles](ModIO.APIClient.GetAllModfiles) | Fetches the modfiles for a given mod. |
-| [GetModfile](ModIO.APIClient.GetModfile) | Fetch the a modfile's data from the server. |
-| [AddModfile](ModIO.APIClient.AddModfile) | Uploads a new modfile to the mod.io servers. |
+| [GetAllModfiles](ModIO.APIClient.GetAllModfiles) | Fetches all modfiles for a given mod from the mod.io servers. |
+| [GetModfile](ModIO.APIClient.GetModfile) | Fetch the a modfile from the mod.io servers. |
+| [AddModfile](ModIO.APIClient.AddModfile) | Submits a new modfile and binary to the mod.io servers. |
 | [EditModfile](ModIO.APIClient.EditModfile) | Submits changes to an existing modfile. |
 | [AddGameMedia](ModIO.APIClient.AddGameMedia) | Upload new media to the game profile on the mod.io servers. |
 | [AddModMedia](ModIO.APIClient.AddModMedia) | Adds media to the given mod on the mod.io servers. |
