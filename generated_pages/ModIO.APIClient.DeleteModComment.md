@@ -6,7 +6,12 @@ public static void DeleteModComment(int modId, int commentId, Action\<[APIMessag
 
 | Name | Description |
 | - | - |
-| modId |  |
-| commentId |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod the comment belongs to |
+| commentId | Comment to remove |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
+
+## Description
+
+Submits a delete request for a mod comment.
+

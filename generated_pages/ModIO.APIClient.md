@@ -71,13 +71,13 @@ This class provides a native wrapper for each of the endpoints available via the
 | [AddModTeamMember](ModIO.APIClient.AddModTeamMember) | Submits a new team member to a mod. |
 | [UpdateModTeamMember](ModIO.APIClient.UpdateModTeamMember) | Submits changes to a mod team member. |
 | [DeleteModTeamMember](ModIO.APIClient.DeleteModTeamMember) | Submits a delete request for a mod team member. |
-| [GetAllModComments](ModIO.APIClient.GetAllModComments) |  |
-| [GetModComment](ModIO.APIClient.GetModComment) |  |
-| [DeleteModComment](ModIO.APIClient.DeleteModComment) |  |
-| [GetResourceOwner](ModIO.APIClient.GetResourceOwner) | Get the user that is the original submitter of a resource. Successful request will return a single [[ModIO.UserProfile]]. |
-| [GetAllUsers](ModIO.APIClient.GetAllUsers) | Get all users registered on mod.io. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.UserProfile]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
-| [GetUser](ModIO.APIClient.GetUser) | Get a user. Successful request will return a single [[ModIO.UserProfile]]. |
-| [SubmitReport](ModIO.APIClient.SubmitReport) |  |
+| [GetAllModComments](ModIO.APIClient.GetAllModComments) | Fetches all the comments for a mod. |
+| [GetModComment](ModIO.APIClient.GetModComment) | Fetches a mod comment by id. |
+| [DeleteModComment](ModIO.APIClient.DeleteModComment) | Submits a delete request for a mod comment. |
+| [GetResourceOwner](ModIO.APIClient.GetResourceOwner) | Fetches the owner for a mod resource. |
+| [GetAllUsers](ModIO.APIClient.GetAllUsers) | Fetches all the user profiles on mod.io. |
+| [GetUser](ModIO.APIClient.GetUser) | Fetches a user profile from the mod.io servers. |
+| [SubmitReport](ModIO.APIClient.SubmitReport) | Submits a report against a mod/resource on mod.io. |
 | [GetAuthenticatedUser](ModIO.APIClient.GetAuthenticatedUser) | Get the authenticated user details. Successful request will return a single [[ModIO.UserProfile]]. |
 | [GetUserSubscriptions](ModIO.APIClient.GetUserSubscriptions) | Get all mod's the authenticated user is subscribed to. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.ModProfile]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
 | [GetUserEvents](ModIO.APIClient.GetUserEvents) | Get events that have been fired specific to the user. Successful request will return a [[ModIO.API.ResponseArray]] of [[ModIO.UserEvent]]. We recommend reading the [filtering documentation](https://docs.mod.io/#filtering) to return only the records you want. |
