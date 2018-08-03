@@ -16,7 +16,7 @@ public static void GetModTags(int modId, [RequestFilter](ModIO.RequestFilter) fi
 
 Fetches the tags applied to the given mod.
 
-This is a filterable endpoint that returns all of the tags matching the filter and pagination parameters. A successful request will return a (ResponseArray)[ModIO.API.ResponseArray] of the (ModTags)[ModIO.ModTag] applied to the given mod.
+This is a filterable endpoint that returns all of the tags matching the filter and pagination parameters. A successful request will return a [ResponseArray](ModIO.API.ResponseArray) of the [ModTags](ModIO.ModTag) applied to the given mod.
 
 See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 

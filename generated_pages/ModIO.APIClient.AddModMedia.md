@@ -13,7 +13,7 @@ public static void AddModMedia(int modId, [AddModMediaParameters](ModIO.API.AddM
 
 ## Description
 
-Adds media to the given mod on the mod.io servers.
+Submits new mod media to the mod.io servers.
 
-A successful request will return an [[ModIO.APIMessage]].
+A successful request will return a confirmation [APIMessage](ModIO.APIMessage).
 

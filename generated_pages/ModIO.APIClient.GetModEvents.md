@@ -16,7 +16,7 @@ public static void GetModEvents(int modId, [RequestFilter](ModIO.RequestFilter) 
 
 Fetches the update events for a given mod.
 
-A successful request will return a [ResponseArray](ModIO.API.ResponseArray) of [ModEvents](ModIO.ModEvent).
+A successful request returns a [ResponseArray](ModIO.API.ResponseArray) of [ModEvents](ModIO.ModEvent).
 
 See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 

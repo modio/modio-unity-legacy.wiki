@@ -12,9 +12,9 @@ public static void DeleteGameTagOption([DeleteGameTagOptionParameters](ModIO.API
 
 ## Description
 
-Deletes mod tags from the game profile.
+Removes mod tag options from the mod.io servers.
 
-This function can delete individual tags or entire categories. Successful requests will return an (APIMessage)[ModIO.APIMessage] with a code of 204 No Content.
+This function can delete individual tags or entire categories. Successful requests will return a confirmation [APIMessage](ModIO.APIMessage) with the code 204 No Content.
 
 **NOTE:** You can also modify the mod tags available via the mod.io web interface. This is the recommended approach.
 

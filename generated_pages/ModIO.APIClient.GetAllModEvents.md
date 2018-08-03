@@ -15,7 +15,7 @@ public static void GetAllModEvents([RequestFilter](ModIO.RequestFilter) filter, 
 
 Fetches all the mod update events for the game profile
 
-Successful request will return a [ResponseArray](ModIO.API.ResponseArray) of [ModEvents](ModIO.ModEvent).
+Successful request returns a [ResponseArray](ModIO.API.ResponseArray) of [ModEvents](ModIO.ModEvent).
 
 It is recommended that games and apps poll this endpoint as a method of ensuring cached data is current. Consider caching the timestamp for the last request sent via this endpoint to allow its application in this filter parameter in future calls, return only unacquired updates.
 

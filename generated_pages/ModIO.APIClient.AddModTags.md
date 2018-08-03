@@ -13,7 +13,7 @@ public static void AddModTags(int modId, [AddModTagsParameters](ModIO.API.AddMod
 
 ## Description
 
-Adds tags to the given mod.
+Submits new mod tags to the mod.io servers.
 
 The tags added will be matched to the mod tag categories available in the game profile whereby non-allowed tags will produce an error. A successful request will return a confirmation [APIMessage](ModIO.APIMessage).
 

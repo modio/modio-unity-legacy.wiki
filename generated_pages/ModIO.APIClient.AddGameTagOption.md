@@ -12,9 +12,9 @@ public static void AddGameTagOption([AddGameTagOptionParameters](ModIO.API.AddGa
 
 ## Description
 
-Adds mod tag categories to the game profile.
+Submits new mod tag categories to the mod.io servers.
 
-A successful request will return an (APIMessage)[ModIO.APIMessage].
+A successful request will return a cofirmation [APIMessage](ModIO.APIMessage).
 
 **NOTE:** You can also modify the mod tags available via the mod.io web interface. This is the recommended approach.
 

@@ -15,7 +15,7 @@ public static void GetAllModKVPMetadata(int modId, [PaginationParameters](ModIO.
 
 Fetches all the KVP metadata for a mod.
 
-Any key-value pair metadata that has been stored with a mod profile will be retrieved by this function. A successful request will return a [ResponseArray](ModIO.API.ResponseArray) of (MetadataKVPs)[[ModIO.MetadataKVP]].
+Any key-value pair metadata that has been stored with a mod profile will be retrieved by this function. A successful request will return a [ResponseArray](ModIO.API.ResponseArray) of [MetadataKVPs](ModIO.MetadataKVP).
 
 See also: [[ModIO.ModProfile.metadataBlob]]
 

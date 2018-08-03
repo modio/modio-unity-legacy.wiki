@@ -47,18 +47,18 @@ An interface for sending requests to the mod.io servers.
 | [GetModfile](ModIO.APIClient.GetModfile) | Fetch the a modfile from the mod.io servers. |
 | [AddModfile](ModIO.APIClient.AddModfile) | Submits a new modfile and binary to the mod.io servers. |
 | [EditModfile](ModIO.APIClient.EditModfile) | Submits changes to an existing modfile. |
-| [AddGameMedia](ModIO.APIClient.AddGameMedia) | Upload new media to the game profile on the mod.io servers. |
-| [AddModMedia](ModIO.APIClient.AddModMedia) | Adds media to the given mod on the mod.io servers. |
+| [AddGameMedia](ModIO.APIClient.AddGameMedia) | Submit new game media to the mod.io servers. |
+| [AddModMedia](ModIO.APIClient.AddModMedia) | Submits new mod media to the mod.io servers. |
 | [DeleteModMedia](ModIO.APIClient.DeleteModMedia) | Deletes mod media from a mod on the mod.io servers. |
 | [SubscribeToMod](ModIO.APIClient.SubscribeToMod) | Subscribes the authenticated user to a mod. |
 | [UnsubscribeFromMod](ModIO.APIClient.UnsubscribeFromMod) | Unsubscribes the authenticated user from a mod. |
 | [GetModEvents](ModIO.APIClient.GetModEvents) | Fetches the update events for a given mod. |
 | [GetAllModEvents](ModIO.APIClient.GetAllModEvents) | Fetches all the mod update events for the game profile |
 | [GetAllGameTagOptions](ModIO.APIClient.GetAllGameTagOptions) | Fetches the tag categories specified by the game profile. |
-| [AddGameTagOption](ModIO.APIClient.AddGameTagOption) | Adds mod tag categories to the game profile. |
-| [DeleteGameTagOption](ModIO.APIClient.DeleteGameTagOption) | Deletes mod tags from the game profile. |
+| [AddGameTagOption](ModIO.APIClient.AddGameTagOption) | Submits new mod tag categories to the mod.io servers. |
+| [DeleteGameTagOption](ModIO.APIClient.DeleteGameTagOption) | Removes mod tag options from the mod.io servers. |
 | [GetModTags](ModIO.APIClient.GetModTags) | Fetches the tags applied to the given mod. |
-| [AddModTags](ModIO.APIClient.AddModTags) | Adds tags to the given mod. |
+| [AddModTags](ModIO.APIClient.AddModTags) | Submits new mod tags to the mod.io servers. |
 | [DeleteModTags](ModIO.APIClient.DeleteModTags) | Removes tags from the given mod. |
 | [AddModRating](ModIO.APIClient.AddModRating) | Submits a user's rating for a mod. |
 | [GetAllModKVPMetadata](ModIO.APIClient.GetAllModKVPMetadata) | Fetches all the KVP metadata for a mod. |
