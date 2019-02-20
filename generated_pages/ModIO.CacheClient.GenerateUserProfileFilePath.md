@@ -11,3 +11,8 @@ public static string GenerateUserProfileFilePath(int userId);
 ## Returns
 
 **string**: Result of the function calculations
+
+## Description
+
+Generates the file path for a user's profile.
+

@@ -6,17 +6,11 @@ public static void DeleteGameTagOption([DeleteGameTagOptionParameters](ModIO.API
 
 | Name | Description |
 | - | - |
-| parameters | The mod tags and categories to remove |
-| successCallback | Action to execute if the request succeeds |
-| errorCallback | Action to execute if the request returns an error |
+| parameters |  |
+| successCallback |  |
+| errorCallback |  |
 
 ## Description
 
 Removes mod tag options from the mod.io servers.
-
-This function can delete individual tags or entire categories. Successful requests will return a confirmation [APIMessage](ModIO.APIMessage) with the code 204 No Content.
-
-**NOTE:** You can also modify the mod tags available via the mod.io web interface. This is the recommended approach.
-
-See also: [[ModIO.APIClient.gameId]]
 

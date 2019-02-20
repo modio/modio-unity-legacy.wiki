@@ -12,3 +12,8 @@ public static [Modfile](ModIO.Modfile) LoadModfile(int modId, int modfileId);
 ## Returns
 
 **[Modfile](ModIO.Modfile)**: Result of the function calculations
+
+## Description
+
+Retrieves a modfile from the cache.
+

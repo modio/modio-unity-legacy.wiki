@@ -12,3 +12,8 @@ public static void UploadModBinary_Unzipped(int modId, [EditableModfile](ModIO.E
 | setActiveBuild |  |
 | onSuccess |  |
 | onError |  |
+
+## Description
+
+Zips and uploads a mod data file as a new build to the servers.
+

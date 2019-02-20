@@ -6,14 +6,12 @@ public static void AddModTeamMember(int modId, [AddModTeamMemberParameters](ModI
 
 | Name | Description |
 | - | - |
-| modId | Mod to add the team member to |
-| parameters | The values to be uploaded with to the new mod profile |
-| successCallback | Action to execute if the request succeeds |
-| errorCallback | Action to execute if the request returns an error |
+| modId |  |
+| parameters |  |
+| successCallback |  |
+| errorCallback |  |
 
 ## Description
 
 Submits a new team member to a mod.
-
-Calling this function submits the data to the mod.io servers and if successful, will generate a [ModTeamChanged](ModIO.ModEventType.ModTeamChanged)[ModEvent](ModIO.ModEvent).
 

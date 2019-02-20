@@ -1,6 +1,6 @@
-# [EditableModProfile](ModIO.EditableModProfile).youtubeURLs
+# [EditableModProfile](ModIO.EditableModProfile).youTubeURLs
 
-public [EditableStringArrayField](ModIO.EditableStringArrayField) youtubeURLs;
+public [EditableStringArrayField](ModIO.EditableStringArrayField) youTubeURLs;
 
 ## Initialized Value
 

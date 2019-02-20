@@ -13,3 +13,8 @@ public static string GenerateModGalleryImageFilePath(int modId, string imageFile
 ## Returns
 
 **string**: Result of the function calculations
+
+## Description
+
+Generates the file path for a mod galley image.
+

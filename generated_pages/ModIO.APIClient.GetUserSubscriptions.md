@@ -1,23 +1,17 @@
 # [APIClient](ModIO.APIClient).GetUserSubscriptions
 
-public static void GetUserSubscriptions([RequestFilter](ModIO.RequestFilter) filter, [PaginationParameters](ModIO.API.PaginationParameters) pagination, Action\<[ResponseArray](ModIO.API.ResponseArray)\<[ModProfile](ModIO.ModProfile)>> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
+public static void GetUserSubscriptions([RequestFilter](ModIO.RequestFilter) filter, [APIPaginationParameters](ModIO.APIPaginationParameters) pagination, Action\<[RequestPage](ModIO.RequestPage)\<[ModProfile](ModIO.ModProfile)>> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 
 | Name | Description |
 | - | - |
-| filter | The filter parameters to be applied to the request |
-| pagination | The pagination parameters to be applied to the request |
-| successCallback | Action to execute if the request succeeds |
-| errorCallback | Action to execute if the request returns an error |
+| filter |  |
+| pagination |  |
+| successCallback |  |
+| errorCallback |  |
 
 ## Description
 
 Fetches the subscriptions for the authenticated user.
-
-A successful request will return a [ResponseArray](ModIO.ResponseArray) of [ModProfiles](ModIO.ModProfile) that the authenticated user is subscribed to and matches the filter and pagination parameters.
-
-See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
-
-See also: [[ModIO.APIClient.userAuthorizationToken]].
 

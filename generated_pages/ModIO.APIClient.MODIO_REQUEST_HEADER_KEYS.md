@@ -6,8 +6,6 @@ public const string[] MODIO_REQUEST_HEADER_KEYS;
 
 Collection of the HTTP request header keys used by mod.io.
 
-Used almost exclusively for debugging requests.
-
 ## Initialized Value
 
 ```c#

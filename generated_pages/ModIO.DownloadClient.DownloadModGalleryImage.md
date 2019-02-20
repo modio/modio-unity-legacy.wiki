@@ -1,13 +1,12 @@
 # [DownloadClient](ModIO.DownloadClient).DownloadModGalleryImage
 
-public static [ImageRequest](ModIO.ImageRequest) DownloadModGalleryImage([ModProfile](ModIO.ModProfile) profile, string imageFileName, [ModGalleryImageSize](ModIO.ModGalleryImageSize) size);
+public static [ImageRequest](ModIO.ImageRequest) DownloadModGalleryImage([GalleryImageLocator](ModIO.GalleryImageLocator) imageLocator, [ModGalleryImageSize](ModIO.ModGalleryImageSize) size);
 
 ## Parameters
 
 | Name | Description |
 | - | - |
-| profile |  |
-| imageFileName |  |
+| imageLocator |  |
 | size |  |
 
 ## Returns

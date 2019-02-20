@@ -1,6 +1,6 @@
 # [CacheClient](ModIO.CacheClient).DeleteModfileAndBinaryZip
 
-public static void DeleteModfileAndBinaryZip(int modId, int modfileId);
+public static bool DeleteModfileAndBinaryZip(int modId, int modfileId);
 
 ## Parameters
 
@@ -8,3 +8,12 @@ public static void DeleteModfileAndBinaryZip(int modId, int modfileId);
 | - | - |
 | modId |  |
 | modfileId |  |
+
+## Returns
+
+**bool**: Result of the function calculations
+
+## Description
+
+Deletes a modfile and binary from the cache.
+

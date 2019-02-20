@@ -2,17 +2,21 @@
 
 class in ModIO
 
-inherits from: [UserProfileStub](ModIO.UserProfileStub)
 
+## Constant Properties
+| Name | Description |
+| - | - |
+| [NULL_ID](ModIO.UserProfile.NULL_ID) | An id value indicating an invalid profile. |
+| [USERNAME_MAXLENGTH](ModIO.UserProfile.USERNAME_MAXLENGTH) | Maximum length for the username supported. |
 
 ## Properties
 | Name | Description |
 | - | - |
-| [nameId](ModIO.UserProfile.nameId) | Path for the user on mod.io. For example: [https://mod.io/members/username-id-here](https://mod.io/members/username-id-here) Usually a simplified version of their username. |
-| [dateOnline](ModIO.UserProfile.dateOnline) | Unix timestamp of date the user was last online. |
-| [timezone](ModIO.UserProfile.timezone) | Timezone of the user, format is country/city. |
-| [language](ModIO.UserProfile.language) | Users language preference. See localization for the supported languages. |
+| [id](ModIO.UserProfile.id) | Unique id for the user. |
+| [nameId](ModIO.UserProfile.nameId) | Unique text identifier for the user. |
+| [username](ModIO.UserProfile.username) | Username of the user. |
+| [avatarLocator](ModIO.UserProfile.avatarLocator) | Locator for the user's avatar. |
+| [lastOnline](ModIO.UserProfile.lastOnline) | Unix timestamp of when the user was last online. |
+| [timezone](ModIO.UserProfile.timezone) | Timezone of the user. |
+| [language](ModIO.UserProfile.language) | User's language preference. |
 | [profileURL](ModIO.UserProfile.profileURL) | URL to the user's mod.io profile. |
-| [avatarLocator](ModIO.UserProfileStub.avatarLocator) | Contains avatar data. |
-| [id](ModIO.UserProfileStub.id) | Unique id of the user. |
-| [username](ModIO.UserProfileStub.username) | Username of the user. |

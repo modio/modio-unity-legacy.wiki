@@ -1,8 +1,13 @@
 # [CacheClient](ModIO.CacheClient).IterateAllUserProfiles
 
-public static IEnumerable\<[UserProfileStub](ModIO.UserProfileStub)> IterateAllUserProfiles();
+public static IEnumerable\<[UserProfile](ModIO.UserProfile)> IterateAllUserProfiles();
 
 
 ## Returns
 
-**IEnumerable\<[UserProfileStub](ModIO.UserProfileStub)>**: Result of the function calculations
+**IEnumerable\<[UserProfile](ModIO.UserProfile)>**: Result of the function calculations
+
+## Description
+
+Iterates through all the user profiles in the cache.
+

@@ -11,3 +11,8 @@ public static [ModProfile](ModIO.ModProfile) LoadModProfile(int modId);
 ## Returns
 
 **[ModProfile](ModIO.ModProfile)**: Result of the function calculations
+
+## Description
+
+Retrieves a mod's profile from the cache.
+

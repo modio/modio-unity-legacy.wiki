@@ -1,6 +1,6 @@
 # [CacheClient](ModIO.CacheClient).SaveModLogo
 
-public static void SaveModLogo(int modId, string fileName, [LogoSize](ModIO.LogoSize) size, Texture2D logoTexture);
+public static bool SaveModLogo(int modId, string fileName, [LogoSize](ModIO.LogoSize) size, Texture2D logoTexture);
 
 ## Parameters
 
@@ -10,3 +10,12 @@ public static void SaveModLogo(int modId, string fileName, [LogoSize](ModIO.Logo
 | fileName |  |
 | size |  |
 | logoTexture |  |
+
+## Returns
+
+**bool**: Result of the function calculations
+
+## Description
+
+Stores a mod logo in the cache with the given fileName.
+

@@ -4,5 +4,5 @@ public string profileURL;
 
 ## Description
 
-URL to the game's mod.io page.
+URL for the game's website profile.
 

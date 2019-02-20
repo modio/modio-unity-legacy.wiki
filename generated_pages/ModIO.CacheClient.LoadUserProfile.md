@@ -11,3 +11,8 @@ public static [UserProfile](ModIO.UserProfile) LoadUserProfile(int userId);
 ## Returns
 
 **[UserProfile](ModIO.UserProfile)**: Result of the function calculations
+
+## Description
+
+Retrieves a user's profile from the cache.
+

@@ -6,14 +6,12 @@ public static void GetResourceOwner([APIResourceType](ModIO.APIResourceType) res
 
 | Name | Description |
 | - | - |
-| resourceType | The type of resource to query |
-| resourceID | Resource to fetch the owner of |
-| successCallback | Action to execute if the request succeeds |
-| errorCallback | Action to execute if the request returns an error |
+| resourceType |  |
+| resourceID |  |
+| successCallback |  |
+| errorCallback |  |
 
 ## Description
 
 Fetches the owner for a mod resource.
-
-A successful request returns the [UserProfile](ModIO.UserProfile) for the original submitter of a resource. Because the mods and games can be managed by teams of users, and the team endpoints are a more reliable source of information.
 

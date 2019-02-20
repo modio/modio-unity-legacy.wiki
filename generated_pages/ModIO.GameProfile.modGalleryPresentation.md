@@ -4,5 +4,5 @@ public [GameModGalleryPresentation](ModIO.GameModGalleryPresentation) modGallery
 
 ## Description
 
-Presentation style used on the mod.io website:
+Default mod gallery presentation on the mod.io website.
 

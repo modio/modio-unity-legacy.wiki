@@ -4,5 +4,5 @@ public int dateAdded;
 
 ## Description
 
-Unix timestamp of date game was registered.
+Server time stamp for the creation of the game profile.
 

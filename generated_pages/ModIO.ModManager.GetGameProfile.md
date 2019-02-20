@@ -8,3 +8,8 @@ public static void GetGameProfile(Action\<[GameProfile](ModIO.GameProfile)> onSu
 | - | - |
 | onSuccess |  |
 | onError |  |
+
+## Description
+
+Fetches and caches the Game Profile (if not already cached).
+

@@ -6,10 +6,10 @@ public static void GetModComment(int modId, int commentId, Action\<[ModComment](
 
 | Name | Description |
 | - | - |
-| modId | Mod the comment belongs to |
-| commentId | Comment to retrieve |
-| successCallback | Action to execute if the request succeeds |
-| errorCallback | Action to execute if the request returns an error |
+| modId |  |
+| commentId |  |
+| successCallback |  |
+| errorCallback |  |
 
 ## Description
 

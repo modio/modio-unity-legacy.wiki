@@ -1,6 +1,6 @@
 # [EditableModfile](ModIO.EditableModfile).ApplyBaseModfileChanges
 
-public void ApplyBaseModfileChanges([ModfileStub](ModIO.ModfileStub) modfile);
+public void ApplyBaseModfileChanges([Modfile](ModIO.Modfile) modfile);
 
 ## Parameters
 

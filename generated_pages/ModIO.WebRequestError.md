@@ -12,6 +12,9 @@ class in ModIO
 | [url](ModIO.WebRequestError.url) |  |
 | [timeStamp](ModIO.WebRequestError.timeStamp) |  |
 | [responseCode](ModIO.WebRequestError.responseCode) |  |
+| [processingException](ModIO.WebRequestError.processingException) |  |
+| [responseHeaders](ModIO.WebRequestError.responseHeaders) |  |
+| [responseBody](ModIO.WebRequestError.responseBody) |  |
 
 ## Static Methods
 | Name | Description |

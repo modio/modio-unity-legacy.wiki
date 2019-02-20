@@ -4,5 +4,5 @@ public int id;
 
 ## Description
 
-Unique game id.
+mod.io id of the game profile.
 

@@ -3,13 +3,18 @@
 class in ModIO
 
 
+## Constant Properties
+| Name | Description |
+| - | - |
+| [NULL_ID](ModIO.ModProfile.NULL_ID) | An id value indicating an invalid profile. |
+
 ## Properties
 | Name | Description |
 | - | - |
 | [id](ModIO.ModProfile.id) | Unique mod id. |
 | [gameId](ModIO.ModProfile.gameId) | Unique game id. |
-| [status](ModIO.ModProfile.status) | Status of the mod. See: [Status and Visibility Documentation](https://docs.mod.io/#status-amp-visibility) |
-| [visibility](ModIO.ModProfile.visibility) | Visibility of the mod. See: [Status and Visibility Documentation](https://docs.mod.io/#status-amp-visibility) |
+| [status](ModIO.ModProfile.status) | Status of the mod. |
+| [visibility](ModIO.ModProfile.visibility) | Visibility of the mod. |
 | [submittedBy](ModIO.ModProfile.submittedBy) | Contains user data. |
 | [dateAdded](ModIO.ModProfile.dateAdded) | Unix timestamp of date mod was registered. |
 | [dateUpdated](ModIO.ModProfile.dateUpdated) | Unix timestamp of date mod was updated. |
@@ -20,12 +25,12 @@ class in ModIO
 | [name](ModIO.ModProfile.name) | Name of the mod. |
 | [nameId](ModIO.ModProfile.nameId) | Path for the mod on mod.io. For example: [https://gamename.mod.io/mod-name-id-here](https://gamename.mod.io/mod-name-id-here) |
 | [summary](ModIO.ModProfile.summary) | Summary of the mod. |
-| [description](ModIO.ModProfile.description) | Detailed description of the mod which allows HTML. |
+| [descriptionAsHTML](ModIO.ModProfile.descriptionAsHTML) | Detailed description of the mod which allows HTML. |
+| [descriptionAsText](ModIO.ModProfile.descriptionAsText) | The description of the mod with the HTML formatting removed. |
 | [metadataBlob](ModIO.ModProfile.metadataBlob) | Metadata stored by the game developer. |
 | [profileURL](ModIO.ModProfile.profileURL) | URL to the mod's mod.io profile. |
-| [activeBuild](ModIO.ModProfile.activeBuild) | Contains modfile data. |
+| [currentBuild](ModIO.ModProfile.currentBuild) | Contains data for the current build. |
 | [media](ModIO.ModProfile.media) | Contains mod media data. |
-| [ratingSummary](ModIO.ModProfile.ratingSummary) | Contains ratings summary. |
 | [metadataKVPs](ModIO.ModProfile.metadataKVPs) | Contains key-value metadata. |
 | [tags](ModIO.ModProfile.tags) | Contains mod tag data. |
 | [tagNames](ModIO.ModProfile.tagNames) |  |

@@ -6,13 +6,11 @@ public static void SubmitReport([SubmitReportParameters](ModIO.API.SubmitReportP
 
 | Name | Description |
 | - | - |
-| parameters | Report data to submit |
-| successCallback | Action to execute if the request succeeds |
-| errorCallback | Action to execute if the request returns an error |
+| parameters |  |
+| successCallback |  |
+| errorCallback |  |
 
 ## Description
 
 Submits a report against a mod/resource on mod.io.
-
-**NOTE:** Reports can also be [submitted online](https://mod.io/report/widget). Additionally, the [mod.io terms of use](https://mod.io/terms/widget) contain details on which content is and isn't acceptable.
 

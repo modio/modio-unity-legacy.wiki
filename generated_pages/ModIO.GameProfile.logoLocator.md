@@ -4,5 +4,5 @@ public [LogoImageLocator](ModIO.LogoImageLocator) logoLocator;
 
 ## Description
 
-Contains logo data.
+Logo logocator for the game's website profile.
 

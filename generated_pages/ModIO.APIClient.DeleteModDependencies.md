@@ -6,10 +6,10 @@ public static void DeleteModDependencies(int modId, [DeleteModDependenciesParame
 
 | Name | Description |
 | - | - |
-| modId | Mod to add dependencies to |
-| parameters | Dependency data to remove |
-| successCallback | Action to execute if the request succeeds |
-| errorCallback | Action to execute if the request returns an error |
+| modId |  |
+| parameters |  |
+| successCallback |  |
+| errorCallback |  |
 
 ## Description
 

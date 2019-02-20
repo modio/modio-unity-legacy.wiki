@@ -6,9 +6,9 @@ public static void GetMod(int modId, Action\<[ModProfile](ModIO.ModProfile)> suc
 
 | Name | Description |
 | - | - |
-| modId | The id of the mod profile to retrieve |
-| successCallback | Action to execute if the request succeeds |
-| errorCallback | Action to execute if the request returns an error |
+| modId |  |
+| successCallback |  |
+| errorCallback |  |
 
 ## Description
 

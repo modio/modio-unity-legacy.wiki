@@ -10,3 +10,8 @@ public static void FetchAllModEvents(int fromTimeStamp, int untilTimeStamp, Acti
 | untilTimeStamp |  |
 | onSuccess |  |
 | onError |  |
+
+## Description
+
+Fetches all mod events for the game.
+

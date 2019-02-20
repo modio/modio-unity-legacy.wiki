@@ -4,5 +4,5 @@ public [GameModCuration](ModIO.GameModCuration) modCuration;
 
 ## Description
 
-Curation process used to approve mods:
+Curation process for uploaded mods.
 

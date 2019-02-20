@@ -1,6 +1,6 @@
 # [ModTeamMember](ModIO.ModTeamMember).user
 
-public [UserProfileStub](ModIO.UserProfileStub) user;
+public [UserProfile](ModIO.UserProfile) user;
 
 ## Description
 

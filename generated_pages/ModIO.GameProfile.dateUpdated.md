@@ -4,5 +4,5 @@ public int dateUpdated;
 
 ## Description
 
-Unix timestamp of date game was updated.
+Server time stamp of last edit made to the game profile.
 

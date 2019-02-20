@@ -13,7 +13,7 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [summary](ModIO.API.AddModParameters.summary) |  |
 | [visibility](ModIO.API.AddModParameters.visibility) |  |
 | [nameId](ModIO.API.AddModParameters.nameId) |  |
-| [description](ModIO.API.AddModParameters.description) |  |
+| [descriptionAsHTML](ModIO.API.AddModParameters.descriptionAsHTML) |  |
 | [homepageURL](ModIO.API.AddModParameters.homepageURL) |  |
 | [contentWarnings](ModIO.API.AddModParameters.contentWarnings) |  |
 | [metadataBlob](ModIO.API.AddModParameters.metadataBlob) |  |

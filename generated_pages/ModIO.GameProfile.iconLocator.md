@@ -4,5 +4,5 @@ public [IconImageLocator](ModIO.IconImageLocator) iconLocator;
 
 ## Description
 
-Contains icon data.
+Icon locator for the game's website profile.
 

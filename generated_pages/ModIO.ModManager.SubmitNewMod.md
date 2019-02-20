@@ -9,3 +9,8 @@ public static void SubmitNewMod([EditableModProfile](ModIO.EditableModProfile) m
 | modEdits |  |
 | modSubmissionSucceeded |  |
 | modSubmissionFailed |  |
+
+## Description
+
+Submits a new mod to the servers.
+

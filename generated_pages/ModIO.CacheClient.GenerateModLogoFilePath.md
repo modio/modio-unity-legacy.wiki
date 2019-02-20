@@ -12,3 +12,8 @@ public static string GenerateModLogoFilePath(int modId, [LogoSize](ModIO.LogoSiz
 ## Returns
 
 **string**: Result of the function calculations
+
+## Description
+
+Generates the file path for a mod logo.
+

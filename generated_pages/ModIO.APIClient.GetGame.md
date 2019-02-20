@@ -6,12 +6,10 @@ public static void GetGame(Action\<[GameProfile](ModIO.GameProfile)> successCall
 
 | Name | Description |
 | - | - |
-| successCallback | Action to execute if the request succeeds |
-| errorCallback | Action to execute if the request returns an error |
+| successCallback |  |
+| errorCallback |  |
 
 ## Description
 
 Fetches the game's/app's profile from the mod.io servers.
-
-A successful request will return the [GameProfile](ModIO.GameProfile) matching the id stored in [[ModIO.APIClient.gameId]].
 

@@ -12,3 +12,8 @@ public static void UploadModBinaryDirectory(int modId, [EditableModfile](ModIO.E
 | setActiveBuild |  |
 | onSuccess |  |
 | onError |  |
+
+## Description
+
+Zips and uploads a mod data directory as a new build to the servers.
+

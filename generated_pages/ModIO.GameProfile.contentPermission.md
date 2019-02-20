@@ -4,5 +4,5 @@ public [GameModContentPermission](ModIO.GameModContentPermission) contentPermiss
 
 ## Description
 
-Allow developers to select if they flag their mods as containing mature content:
+Mod content that this game permits.
 

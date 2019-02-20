@@ -10,3 +10,8 @@ public static void FetchAllUserEvents(int fromTimeStamp, int untilTimeStamp, Act
 | untilTimeStamp |  |
 | onSuccess |  |
 | onError |  |
+
+## Description
+
+Fetches all user events for the authenticated user.
+

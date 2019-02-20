@@ -6,8 +6,6 @@ public const string[] UNITY_REQUEST_HEADER_KEYS;
 
 Collection of the HTTP request header keys used by Unity.
 
-Used almost exclusively for debugging requests.
-
 ## Initialized Value
 
 ```c#
@@ -18,6 +16,8 @@ new string[]
             "access-control-request-headers",
             "access-control-request-method",
             "connection",
+            "content-length",
+            "Content-Length",
             "cookie",
             "cookie2",
             "date",
@@ -35,7 +35,6 @@ new string[]
             
             "accept-encoding",
             "Content-Type",
-            "content-length",
             "x-unity-version",
             "user-agent",
         }

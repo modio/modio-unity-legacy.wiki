@@ -5,6 +5,6 @@ public [EditableModVisibilityField](ModIO.EditableModVisibilityField) visibility
 ## Initialized Value
 
 ```c#
-new EditableModVisibilityField()
+new ModIO.EditableModVisibilityField()
 ```
 

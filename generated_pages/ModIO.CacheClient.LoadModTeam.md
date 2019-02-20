@@ -11,3 +11,8 @@ public static List\<[ModTeamMember](ModIO.ModTeamMember)> LoadModTeam(int modId)
 ## Returns
 
 **List\<[ModTeamMember](ModIO.ModTeamMember)>**: Result of the function calculations
+
+## Description
+
+Retrieves a mod team's data from the cache.
+

@@ -11,3 +11,8 @@ public static string GenerateModTeamFilePath(int modId);
 ## Returns
 
 **string**: Result of the function calculations
+
+## Description
+
+Generates the file path for a mod team's data.
+

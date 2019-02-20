@@ -5,6 +5,6 @@ public [EditableKVPArrayField](ModIO.EditableKVPArrayField) metadataKVPs;
 ## Initialized Value
 
 ```c#
-new EditableKVPArrayField()
+new ModIO.EditableKVPArrayField()
 ```
 

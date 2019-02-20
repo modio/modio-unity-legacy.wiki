@@ -1,6 +1,6 @@
-# [ModMediaCollection](ModIO.ModMediaCollection).youtubeURLs
+# [ModMediaCollection](ModIO.ModMediaCollection).youTubeURLs
 
-public string[] youtubeURLs;
+public string[] youTubeURLs;
 
 ## Description
 

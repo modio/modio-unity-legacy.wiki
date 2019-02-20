@@ -1,6 +1,6 @@
 # [EditableModfile](ModIO.EditableModfile).CreateFromModfile
 
-public static [EditableModfile](ModIO.EditableModfile) CreateFromModfile([ModfileStub](ModIO.ModfileStub) modfile);
+public static [EditableModfile](ModIO.EditableModfile) CreateFromModfile([Modfile](ModIO.Modfile) modfile);
 
 ## Parameters
 

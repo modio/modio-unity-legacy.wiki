@@ -6,16 +6,14 @@ public static UnityWebRequest GeneratePutRequest(string endpointURL, [StringValu
 
 | Name | Description |
 | - | - |
-| endpointURL | Endpoint URL for the request |
-| valueFields | The string values to be submitted with the PUT request |
+| endpointURL |  |
+| valueFields |  |
 
 ## Returns
 
-**UnityWebRequest**: A [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) initialized with the data for sending the API request
+**UnityWebRequest**: Result of the function calculations
 
 ## Description
 
 Generates the object for a mod.io PUT request.
-
-The [UnityWebRequest](https://docs.unity3d.com/2018.2/Documentation/ScriptReference/Networking.UnityWebRequest.html) that is created is initialized with the values for a mod.io server endpoint request that requires a user authentication token and can be sent as-is.
 

@@ -1,6 +1,6 @@
 # [CacheClient](ModIO.CacheClient).SaveModGalleryImage
 
-public static void SaveModGalleryImage(int modId, string imageFileName, [ModGalleryImageSize](ModIO.ModGalleryImageSize) size, Texture2D imageTexture);
+public static bool SaveModGalleryImage(int modId, string imageFileName, [ModGalleryImageSize](ModIO.ModGalleryImageSize) size, Texture2D imageTexture);
 
 ## Parameters
 
@@ -10,3 +10,12 @@ public static void SaveModGalleryImage(int modId, string imageFileName, [ModGall
 | imageFileName |  |
 | size |  |
 | imageTexture |  |
+
+## Returns
+
+**bool**: Result of the function calculations
+
+## Description
+
+Stores a mod gallery image in the cache.
+

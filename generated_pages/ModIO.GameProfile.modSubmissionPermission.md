@@ -4,5 +4,5 @@ public [GameModSubmissionPermission](ModIO.GameModSubmissionPermission) modSubmi
 
 ## Description
 
-Submission process modders must follow:
+Permissable method of mod uploading for this game to the mod.io website.
 

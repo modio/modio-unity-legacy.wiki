@@ -1,6 +1,6 @@
 # [WebRequestError](ModIO.WebRequestError).fieldValidationMessages
 
-public System.Collections.Generic.IDictionary\<string,string> fieldValidationMessages;
+public IDictionary\<string,string> fieldValidationMessages;
 
 ## Description
 

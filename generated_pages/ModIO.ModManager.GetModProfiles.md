@@ -9,3 +9,8 @@ public static void GetModProfiles(IEnumerable\<int> modIds, Action\<List\<[ModPr
 | modIds |  |
 | onSuccess |  |
 | onError |  |
+
+## Description
+
+Fetches and caches Mod Profiles (if not already cached).
+

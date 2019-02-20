@@ -4,5 +4,5 @@ public int dateLive;
 
 ## Description
 
-Unix timestamp of date game was set live.
+Server time stamp for the first time the game profile was made live.
 

@@ -1,6 +1,6 @@
 # [ModComment](ModIO.ModComment).submittedBy
 
-public [UserProfileStub](ModIO.UserProfileStub) submittedBy;
+public [UserProfile](ModIO.UserProfile) submittedBy;
 
 ## Description
 

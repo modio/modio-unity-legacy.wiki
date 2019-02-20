@@ -6,9 +6,10 @@ class in ModIO
 ## Properties
 | Name | Description |
 | - | - |
-| [youtubeURLs](ModIO.ModMediaCollection.youtubeURLs) | Array of YouTube links. |
+| [youTubeURLs](ModIO.ModMediaCollection.youTubeURLs) | Array of YouTube links. |
 | [sketchfabURLs](ModIO.ModMediaCollection.sketchfabURLs) | Array of SketchFab links. |
 | [galleryImageLocators](ModIO.ModMediaCollection.galleryImageLocators) | Array of image objects (a gallery). |
+| [galleryGIFLocators](ModIO.ModMediaCollection.galleryGIFLocators) | Array of gallery images that are gifs. |
 
 ## Public Methods
 | Name | Description |

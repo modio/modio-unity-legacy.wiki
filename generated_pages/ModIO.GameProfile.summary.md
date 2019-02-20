@@ -4,5 +4,5 @@ public string summary;
 
 ## Description
 
-Summary of the game.
+A brief description of the game.
 

@@ -10,22 +10,25 @@ An interface for sending requests to the mod.io servers.
 | Name | Description |
 | - | - |
 | [API_VERSION](ModIO.APIClient.API_VERSION) | Denotes the version of the mod.io web API that this class is compatible with. |
-| [API_URL](ModIO.APIClient.API_URL) | The base URL for the web API. |
+| [API_URL_TESTSERVER](ModIO.APIClient.API_URL_TESTSERVER) | URL for the test server |
+| [API_URL_PRODUCTIONSERVER](ModIO.APIClient.API_URL_PRODUCTIONSERVER) | URL for the production server |
 | [UNITY_REQUEST_HEADER_KEYS](ModIO.APIClient.UNITY_REQUEST_HEADER_KEYS) | Collection of the HTTP request header keys used by Unity. |
 | [MODIO_REQUEST_HEADER_KEYS](ModIO.APIClient.MODIO_REQUEST_HEADER_KEYS) | Collection of the HTTP request header keys used by mod.io. |
 
 ## Static Properties
 | Name | Description |
 | - | - |
+| [apiURL](ModIO.APIClient.apiURL) | The base URL for the web API that the APIClient should use. |
 | [gameId](ModIO.APIClient.gameId) | Game ID that the APIClient should use when contacting the API. |
 | [gameAPIKey](ModIO.APIClient.gameAPIKey) | Game API Key that the APIClient should use when contacting the API. |
-| [userAuthorizationToken](ModIO.APIClient.userAuthorizationToken) | User OAuthToken that the APIClient submits in requests. |
 | [languageCode](ModIO.APIClient.languageCode) | Requested language for the API response messages. |
+| [logAllRequests](ModIO.APIClient.logAllRequests) | Enable logging of all web requests |
 
 ## Static Methods
 | Name | Description |
 | - | - |
 | [AssertAuthorizationDetails](ModIO.APIClient.AssertAuthorizationDetails) | Asserts that the required authorization data for making API requests is set. |
+| [GenerateRequestDebugString](ModIO.APIClient.GenerateRequestDebugString) | Generates a debug-friendly string of web request details. |
 | [GenerateQuery](ModIO.APIClient.GenerateQuery) | Generates the object for a basic mod.io server request. |
 | [GenerateGetRequest](ModIO.APIClient.GenerateGetRequest) | Generates the object for a mod.io GET request. |
 | [GeneratePutRequest](ModIO.APIClient.GeneratePutRequest) | Generates the object for a mod.io PUT request. |
@@ -35,6 +38,7 @@ An interface for sending requests to the mod.io servers.
 | [SendRequest\<T>](ModIO.APIClient.SendRequest[T]) | A wrapper for sending a web request to mod.io and parsing the result. |
 | [SendSecurityCode](ModIO.APIClient.SendSecurityCode) | Requests a login code be sent to an email address. |
 | [GetOAuthToken](ModIO.APIClient.GetOAuthToken) | Requests a user OAuthToken in exchange for a security code. |
+| [RequestSteamAuthentication](ModIO.APIClient.RequestSteamAuthentication) | Request an OAuthToken using a Steam User authentication ticket. |
 | [GetAllGames](ModIO.APIClient.GetAllGames) | Fetches all the game profiles from the mod.io servers. |
 | [GetGame](ModIO.APIClient.GetGame) | Fetches the game's/app's profile from the mod.io servers. |
 | [EditGame](ModIO.APIClient.EditGame) | Updates the game's profile on the mod.io servers. |
@@ -54,6 +58,8 @@ An interface for sending requests to the mod.io servers.
 | [UnsubscribeFromMod](ModIO.APIClient.UnsubscribeFromMod) | Unsubscribes the authenticated user from a mod. |
 | [GetModEvents](ModIO.APIClient.GetModEvents) | Fetches the update events for a given mod. |
 | [GetAllModEvents](ModIO.APIClient.GetAllModEvents) | Fetches all the mod update events for the game profile |
+| [GetAllModStats](ModIO.APIClient.GetAllModStats) | Fetches the statistics for all mods. |
+| [GetModStats](ModIO.APIClient.GetModStats) | Fetches the statics for a mod. |
 | [GetAllGameTagOptions](ModIO.APIClient.GetAllGameTagOptions) | Fetches the tag categories specified by the game profile. |
 | [AddGameTagOption](ModIO.APIClient.AddGameTagOption) | Submits new mod tag categories to the mod.io servers. |
 | [DeleteGameTagOption](ModIO.APIClient.DeleteGameTagOption) | Removes mod tag options from the mod.io servers. |
@@ -84,3 +90,4 @@ An interface for sending requests to the mod.io servers.
 | [GetUserGames](ModIO.APIClient.GetUserGames) | Fetches the games that the authenticated user is a team member of. |
 | [GetUserMods](ModIO.APIClient.GetUserMods) | Fetches the mods that the authenticated user is a team member of. |
 | [GetUserModfiles](ModIO.APIClient.GetUserModfiles) | Fetches the modfiles that the authenticated user uploaded. |
+| [GetUserRatings](ModIO.APIClient.GetUserRatings) | Fetches all the ratings submitted by the authenticated user. |

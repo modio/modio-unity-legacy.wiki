@@ -6,14 +6,12 @@ public static void DeleteModKVPMetadata(int modId, [DeleteModKVPMetadataParamete
 
 | Name | Description |
 | - | - |
-| modId | Mod to submit tags from |
-| parameters | KVP data to remove from the mod |
-| successCallback | Action to execute if the request succeeds |
-| errorCallback | Action to execute if the request returns an error |
+| modId |  |
+| parameters |  |
+| successCallback |  |
+| errorCallback |  |
 
 ## Description
 
 Deletes KVP metadata from a mod.
-
-Calling this function submits the delete request to the servers and if successful returns an [APIMessage](ModIO.APIMessage) with the code: 204 No Content.
 

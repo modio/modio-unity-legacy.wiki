@@ -4,5 +4,5 @@ public [HeaderImageLocator](ModIO.HeaderImageLocator) headerImageLocator;
 
 ## Description
 
-Contains header data.
+Header image locator for the game's website profile.
 

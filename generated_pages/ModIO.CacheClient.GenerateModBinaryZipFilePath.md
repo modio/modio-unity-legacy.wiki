@@ -12,3 +12,8 @@ public static string GenerateModBinaryZipFilePath(int modId, int modfileId);
 ## Returns
 
 **string**: Result of the function calculations
+
+## Description
+
+Generates the file path for a mod binary.
+

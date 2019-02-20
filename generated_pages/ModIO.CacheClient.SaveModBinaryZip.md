@@ -1,6 +1,6 @@
 # [CacheClient](ModIO.CacheClient).SaveModBinaryZip
 
-public static void SaveModBinaryZip(int modId, int modfileId, byte[] modBinary);
+public static bool SaveModBinaryZip(int modId, int modfileId, byte[] modBinary);
 
 ## Parameters
 
@@ -9,3 +9,12 @@ public static void SaveModBinaryZip(int modId, int modfileId, byte[] modBinary);
 | modId |  |
 | modfileId |  |
 | modBinary |  |
+
+## Returns
+
+**bool**: Result of the function calculations
+
+## Description
+
+Stores a mod binary's ZipFile data in the cache.
+

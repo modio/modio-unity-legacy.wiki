@@ -12,3 +12,8 @@ public static byte[] LoadModBinaryZip(int modId, int modfileId);
 ## Returns
 
 **byte[]**: Result of the function calculations
+
+## Description
+
+Retrieves a mod binary's ZipFile data from the cache.
+

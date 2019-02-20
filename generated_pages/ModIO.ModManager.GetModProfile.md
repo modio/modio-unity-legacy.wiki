@@ -9,3 +9,8 @@ public static void GetModProfile(int modId, Action\<[ModProfile](ModIO.ModProfil
 | modId |  |
 | onSuccess |  |
 | onError |  |
+
+## Description
+
+Fetches and caches a Mod Profile (if not already cached).
+

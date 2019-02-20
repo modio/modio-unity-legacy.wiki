@@ -4,5 +4,5 @@ public [GameModRevenuePermissions](ModIO.GameModRevenuePermissions) modRevenuePe
 
 ## Description
 
-Revenue capabilities mods can enable:
+Permissable revenue options for uploaded mods.
 

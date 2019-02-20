@@ -23,7 +23,7 @@ inherits from: [RequestParameters](ModIO.API.RequestParameters)
 | [name](ModIO.API.EditModParameters.name) |  |
 | [nameId](ModIO.API.EditModParameters.nameId) |  |
 | [summary](ModIO.API.EditModParameters.summary) |  |
-| [description](ModIO.API.EditModParameters.description) |  |
+| [descriptionAsHTML](ModIO.API.EditModParameters.descriptionAsHTML) |  |
 | [homepageURL](ModIO.API.EditModParameters.homepageURL) |  |
 | [contentWarnings](ModIO.API.EditModParameters.contentWarnings) |  |
 | [metadataBlob](ModIO.API.EditModParameters.metadataBlob) |  |

@@ -10,3 +10,8 @@ public static void SubmitModChanges(int modId, [EditableModProfile](ModIO.Editab
 | modEdits |  |
 | modSubmissionSucceeded |  |
 | modSubmissionFailed |  |
+
+## Description
+
+Submits changes to a mod id to the servers.
+

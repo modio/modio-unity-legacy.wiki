@@ -1,6 +1,6 @@
 # [CacheClient](ModIO.CacheClient).SaveModTeam
 
-public static void SaveModTeam(int modId, List\<[ModTeamMember](ModIO.ModTeamMember)> modTeam);
+public static bool SaveModTeam(int modId, List\<[ModTeamMember](ModIO.ModTeamMember)> modTeam);
 
 ## Parameters
 
@@ -8,3 +8,12 @@ public static void SaveModTeam(int modId, List\<[ModTeamMember](ModIO.ModTeamMem
 | - | - |
 | modId |  |
 | modTeam |  |
+
+## Returns
+
+**bool**: Result of the function calculations
+
+## Description
+
+Stores a mod team's data in the cache.
+

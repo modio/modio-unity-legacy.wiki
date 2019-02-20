@@ -1,8 +1,8 @@
 # [GameProfile](ModIO.GameProfile).submittedBy
 
-public [UserProfileStub](ModIO.UserProfileStub) submittedBy;
+public [UserProfile](ModIO.UserProfile) submittedBy;
 
 ## Description
 
-Contains user data.
+User that submitted the game profile to mod.io.
 

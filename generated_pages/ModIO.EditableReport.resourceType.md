@@ -5,6 +5,6 @@ public [EditableResourceTypeField](ModIO.EditableResourceTypeField) resourceType
 ## Initialized Value
 
 ```c#
-new EditableResourceTypeField()
+new ModIO.EditableResourceTypeField()
 ```
 

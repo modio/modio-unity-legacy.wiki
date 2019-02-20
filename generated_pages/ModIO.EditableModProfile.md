@@ -11,13 +11,13 @@ class in ModIO
 | [name](ModIO.EditableModProfile.name) |  |
 | [nameId](ModIO.EditableModProfile.nameId) |  |
 | [summary](ModIO.EditableModProfile.summary) |  |
-| [description](ModIO.EditableModProfile.description) |  |
+| [descriptionAsHTML](ModIO.EditableModProfile.descriptionAsHTML) |  |
 | [homepageURL](ModIO.EditableModProfile.homepageURL) |  |
 | [tags](ModIO.EditableModProfile.tags) |  |
 | [metadataBlob](ModIO.EditableModProfile.metadataBlob) |  |
 | [metadataKVPs](ModIO.EditableModProfile.metadataKVPs) |  |
 | [logoLocator](ModIO.EditableModProfile.logoLocator) |  |
-| [youtubeURLs](ModIO.EditableModProfile.youtubeURLs) |  |
+| [youTubeURLs](ModIO.EditableModProfile.youTubeURLs) |  |
 | [sketchfabURLs](ModIO.EditableModProfile.sketchfabURLs) |  |
 | [galleryImageLocators](ModIO.EditableModProfile.galleryImageLocators) |  |
 

@@ -4,5 +4,5 @@ public [GameAPIPermissions](ModIO.GameAPIPermissions) apiPermissions;
 
 ## Description
 
-Level of API access allowed by this game:
+Permissions of queries made to endpoints belonging to this game.
 

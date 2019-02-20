@@ -4,5 +4,5 @@ public string nameId;
 
 ## Description
 
-Subdomain for the game on mod.io.
+Unique name identifier on mod.io.
 
