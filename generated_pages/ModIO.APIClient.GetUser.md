@@ -16,3 +16,5 @@ Fetches a user profile from the mod.io servers.
 
 A successful request will return the [UserProfile](ModIO.UserProfile) that matches the given id.
 
+See also: [docs.mod.io page](https://docs.mod.io/#get-user)
+

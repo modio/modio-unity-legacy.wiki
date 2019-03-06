@@ -19,5 +19,7 @@ Fetches all the ratings submitted by the authenticated user.
 
 Gets all mod ratings submitted by the authenticated user. Successful request will return a [RequestPage](ModIO.RequestPage) of [Rating Objects](ModIO.ModRating).
 
-See also: [[ModIO.API.GetUserRatingsFilterFields]]
+See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
+
+See also: [docs.mod.io page](https://docs.mod.io/#get-user-modfiles), [[ModIO.API.GetUserRatingsFilterFields]], [[ModIO.UserAuthenticationData]]
 

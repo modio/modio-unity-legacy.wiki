@@ -15,3 +15,7 @@ public static void AddModDependencies(int modId, [AddModDependenciesParameters](
 
 Submits new dependencides for a mod.
 
+**NOTE:** Because of the complexity of supporting nested dependencies, we recommend you treat dependencies as a recommendation for your players, and do not process dependencies automatically when installing a mod unless absolutely required. Successful request will return an [APIMessage](ModIO.APIMessage).
+
+See also: [docs.mod.io page](https://docs.mod.io/#add-mod-dependencies)
+

@@ -17,5 +17,5 @@ Submits new mod tags to the mod.io servers.
 
 The tags added will be matched to the mod tag categories available in the game profile whereby non-allowed tags will produce an error. A successful request will return a confirmation [APIMessage](ModIO.APIMessage).
 
-See also: [[ModIO.APIClient.GetAllGameTagOptions]]
+See also: [docs.mod.io page](https://docs.mod.io/#add-mod-tags)
 

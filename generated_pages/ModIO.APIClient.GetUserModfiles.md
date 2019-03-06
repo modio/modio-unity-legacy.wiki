@@ -15,9 +15,9 @@ public static void GetUserModfiles([RequestFilter](ModIO.RequestFilter) filter, 
 
 Fetches the modfiles that the authenticated user uploaded.
 
-A successful request returns a [RequestPage](ModIO.API.RequestPage) of all the [Modfiles](ModIO.Modfile) that the authenticated user uploaded to the mod.io servers, and matches the filter and pagination parameters.
+A successful request returns a [RequestPage](ModIO.RequestPage) of all the [Modfiles](ModIO.Modfile) that the authenticated user uploaded to the mod.io servers, and matches the filter and pagination parameters.
 
 See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 
-See also: [[ModIO.APIClient.userAuthorizationToken]].
+See also: [docs.mod.io page](https://docs.mod.io/#get-user-modfiles), [[ModIO.API.GetUserModfilesFilterFields]], [[ModIO.UserAuthenticationData]]
 

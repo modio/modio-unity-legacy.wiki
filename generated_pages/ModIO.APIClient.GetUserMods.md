@@ -15,9 +15,9 @@ public static void GetUserMods([RequestFilter](ModIO.RequestFilter) filter, [API
 
 Fetches the mods that the authenticated user is a team member of.
 
-A successful request returns a [RequestPage](ModIO.API.RequestPage) of all the [ModProfiles](ModIO.ModProfile) that the authenticated user added to the mod.io servers or is a team member of, and matches the filter and pagination parameters.
+A successful request returns a [RequestPage](ModIO.RequestPage) of all the [ModProfiles](ModIO.ModProfile) that the authenticated user added to the mod.io servers or is a team member of, and matches the filter and pagination parameters.
 
 See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 
-See also: [[ModIO.APIClient.userAuthorizationToken]].
+See also: [docs.mod.io page](https://docs.mod.io/#get-user-mods), [[ModIO.API.GetUserModsFilterFields]], [[ModIO.UserAuthenticationData]]
 

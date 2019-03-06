@@ -14,7 +14,7 @@ public static void GetModStats(int modId, Action\<[ModStatistics](ModIO.ModStati
 
 Fetches the statics for a mod.
 
-[docs.mod.io page](https://docs.mod.io/#get-mod-stats)
-
 Get mod stats for the corresponding mod. Successful request will return the appropriate [ModStatistics](ModIO.ModStatistics).
+
+See also: [docs.mod.io page](https://docs.mod.io/#get-mod-stats)
 

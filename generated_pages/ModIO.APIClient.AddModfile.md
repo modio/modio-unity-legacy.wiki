@@ -17,3 +17,5 @@ Submits a new modfile and binary to the mod.io servers.
 
 Successful requests will return the newly created [Modfile](ModIO.Modfile). It is recommended that an upload tool check mods are stable and free from any critical issues.
 
+See also: [docs.mod.io page](https://docs.mod.io/#add-modfile)
+

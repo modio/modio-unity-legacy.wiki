@@ -17,3 +17,5 @@ Submits new mod media to the mod.io servers.
 
 A successful request will return a confirmation [APIMessage](ModIO.APIMessage).
 
+See also: [docs.mod.io page](https://docs.mod.io/#add-mod-media)
+

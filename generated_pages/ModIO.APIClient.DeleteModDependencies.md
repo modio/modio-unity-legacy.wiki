@@ -6,7 +6,7 @@ public static void DeleteModDependencies(int modId, [DeleteModDependenciesParame
 
 | Name | Description |
 | - | - |
-| modId | Mod to add dependencies to |
+| modId | Mod to remove dependencies from |
 | parameters | Dependency data to remove |
 | successCallback | Action to execute if the request succeeds |
 | errorCallback | Action to execute if the request returns an error |
@@ -14,4 +14,8 @@ public static void DeleteModDependencies(int modId, [DeleteModDependenciesParame
 ## Description
 
 Removes dependencides from a mod.
+
+Successful request will return 204 No Content.
+
+See also: [docs.mod.io page](https://docs.mod.io/#delete-mod-dependencies)
 

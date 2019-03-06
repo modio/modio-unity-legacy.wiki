@@ -16,3 +16,7 @@ public static void GetAllModDependencies(int modId, [RequestFilter](ModIO.Reques
 
 Fetches all the dependencies for a mod.
 
+**NOTE:** Because of the complexity of supporting nested dependencies, we recommend you treat dependencies as a recommendation for your players, and do not process dependencies automatically when installing a mod unless absolutely required. Successful request will return a [RequestPage](ModIO.RequestPage) of [Mod Dependencies Objects](ModIO.ModDependency).
+
+See also: [docs.mod.io page](https://docs.mod.io/#get-all-mod-dependencies), [[ModIO.API.GetAllModDependenciesFilterFields]]
+

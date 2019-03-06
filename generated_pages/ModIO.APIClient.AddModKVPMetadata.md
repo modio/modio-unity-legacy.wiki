@@ -17,3 +17,5 @@ Submit KVP Metadata to a mod.
 
 A successful request will return a confirmation [APIMessage](ModIO.APIMessage). It is recommended that the mod upload tool developed defines and submits metadata behind the scenes, to avoid incorrect values affecting gameplay.
 
+See also: [docs.mod.io page](https://docs.mod.io/#add-all-mod-kvp-metadata)
+

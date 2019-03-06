@@ -17,3 +17,5 @@ Submits a new team member to a mod.
 
 Calling this function submits the data to the mod.io servers and if successful, will generate a [ModTeamChanged](ModIO.ModEventType.ModTeamChanged)[ModEvent](ModIO.ModEvent).
 
+See also: [docs.mod.io page](https://docs.mod.io/#add-mod-team-member), [ModIO.ModEvent]
+

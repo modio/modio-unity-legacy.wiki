@@ -17,3 +17,5 @@ Submits a delete request for a mod team member.
 
 A successful request will revoke a user's access rights to the mod, generate a [ModTeamChanged](ModIO.ModEventType.ModTeamChanged)[ModEvent](ModIO.ModEvent), and return an [APIMessage](ModIO.APIMessage) with the code: 204 No Content.
 
+See also: [docs.mod.io page](https://docs.mod.io/#delete-mod-team-member)
+

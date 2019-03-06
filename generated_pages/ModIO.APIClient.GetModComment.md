@@ -15,3 +15,5 @@ public static void GetModComment(int modId, int commentId, Action\<[ModComment](
 
 Fetches a mod comment by id.
 
+See also: [docs.mod.io page](https://docs.mod.io/#get-mod-comment)
+

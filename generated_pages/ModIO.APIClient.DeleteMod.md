@@ -18,3 +18,5 @@ Sets the status of a mod profile to [Deleted](ModIO.ModStatus.Deleted). This wil
 
 **NOTE:** A mod may be permanently removed from the mod.io servers via the website interface.
 
+See also: [docs.mod.io page](https://docs.mod.io/#delete-mod)
+

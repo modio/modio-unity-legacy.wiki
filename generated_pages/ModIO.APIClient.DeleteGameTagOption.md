@@ -18,5 +18,5 @@ This function can delete individual tags or entire categories. Successful reques
 
 **NOTE:** You can also modify the mod tags available via the mod.io web interface. This is the recommended approach.
 
-See also: [[ModIO.APIClient.gameId]]
+See also: [docs.mod.io page](https://docs.mod.io/#delete-game-tag-option), [[ModIO.APIClient.gameId]]
 

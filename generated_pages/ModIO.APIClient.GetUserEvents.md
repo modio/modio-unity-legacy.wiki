@@ -15,9 +15,9 @@ public static void GetUserEvents([RequestFilter](ModIO.RequestFilter) filter, [A
 
 Fetch the update events for the authenticated user.
 
-A successful request returns a [RequestPage](ModIO.API.RequestPage) of [UserEvents](ModIO.UserEvent) that summarize the updates made to the authenticated user, and that match the filter and pagination parameters.
+A successful request returns a [RequestPage](ModIO.RequestPage) of [UserEvents](ModIO.UserEvent) that summarize the updates made to the authenticated user, and that match the filter and pagination parameters.
 
 See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 
-See also: [[ModIO.APIClient.userAuthorizationToken]].
+See also: [docs.mod.io page](https://docs.mod.io/#get-user-events), [[ModIO.API.GetUserEventsFilterFields]], [[ModIO.UserAuthenticationData]]
 

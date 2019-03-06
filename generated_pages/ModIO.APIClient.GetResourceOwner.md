@@ -17,3 +17,5 @@ Fetches the owner for a mod resource.
 
 A successful request returns the [UserProfile](ModIO.UserProfile) for the original submitter of a resource. Because the mods and games can be managed by teams of users, and the team endpoints are a more reliable source of information.
 
+See also: [docs.mod.io page](https://docs.mod.io/#get-resource-owner)
+

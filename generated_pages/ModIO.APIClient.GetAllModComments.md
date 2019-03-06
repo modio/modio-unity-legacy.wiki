@@ -16,3 +16,9 @@ public static void GetAllModComments(int modId, [RequestFilter](ModIO.RequestFil
 
 Fetches all the comments for a mod.
 
+Get all comments posted in the mods profile. Successful request will return a [RequestPage](ModIO.RequestPage) of [Comment Objects](ModIO.ModComment).
+
+See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
+
+See also: [docs.mod.io page](https://docs.mod.io/#get-all-mod-comments), [[ModIO.API.GetAllModCommentsFilterFields]]
+

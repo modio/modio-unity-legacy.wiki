@@ -16,9 +16,11 @@ public static void GetAllModfiles(int modId, [RequestFilter](ModIO.RequestFilter
 
 Fetches all modfiles for a given mod from the mod.io servers.
 
-Returns all the modfiles associated matching the filter and pagination paramters for the the given mod id. A successful request will return a [RequestPage](ModIO.API.RequestPage) of [Modfiles](ModIO.Modfile).
+Returns all the modfiles associated matching the filter and pagination paramters for the the given mod id. A successful request will return a [RequestPage](ModIO.RequestPage) of [Modfiles](ModIO.Modfile).
 
 See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 
 **NOTE:** If the game requires mod downloads to be initiated via the API, the address stored in [[ModIO.ModfileLocator.binaryURL]] contained in the [download locator](ModIO.Modfile.downloadLocator) will expire at the time indicated by the value of [[Modfile.downloadLocator.dateExpires]] and is thus unwise to cache.
+
+See also: [docs.mod.io page](https://docs.mod.io/#get-all-modfiles), [[ModIO.API.GetAllModfilesFilterFields]]
 

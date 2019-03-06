@@ -18,3 +18,5 @@ Submits changes to a mod team member.
 
 Calling this function submits updates to the mod.io servers for the given team member id and if successful returns a confirmation [APIMessage](ModIO.APIMessage).
 
+See also: [docs.mod.io page](https://docs.mod.io/#update-mod-team-member)
+

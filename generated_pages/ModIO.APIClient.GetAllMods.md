@@ -15,9 +15,11 @@ public static void GetAllMods([RequestFilter](ModIO.RequestFilter) filter, [APIP
 
 Fetches all mod profiles from the mod.io servers.
 
-A successful request returns a [RequestPage](ModIO.API.RequestPage) of [ModProfiles](ModIO.ModProfile) that match the filtering and pagination parameters supplied.
+A successful request returns a [RequestPage](ModIO.RequestPage) of [ModProfiles](ModIO.ModProfile) that match the filtering and pagination parameters supplied.
 
 **NOTE:** As with all requests send via [APIClient](ModIO.APIClient), the results of this query are limited to mods belonging to the game matching [[ModIO.APIClient.gameId]].
 
 See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
+
+See also: [docs.mod.io page](https://docs.mod.io/#get-all-mods), [[ModIO.API.GetAllModsFilterFields]]
 

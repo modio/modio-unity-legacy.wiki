@@ -15,7 +15,9 @@ public static void GetAllUsers([RequestFilter](ModIO.RequestFilter) filter, [API
 
 Fetches all the user profiles on mod.io.
 
-A successful request will return a [RequestPage](ModIO.API.RequestPage) of [UserProfiles](ModIO.UserProfile) that match the filtering and pagination parameters supplied.
+A successful request will return a [RequestPage](ModIO.RequestPage) of [UserProfiles](ModIO.UserProfile) that match the filtering and pagination parameters supplied.
 
 See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
+
+See also: [docs.mod.io page](https://docs.mod.io/#get-all-users), [[ModIO.API.GetAllUsersFilterFields]]
 

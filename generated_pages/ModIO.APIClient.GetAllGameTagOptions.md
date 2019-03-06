@@ -13,7 +13,7 @@ public static void GetAllGameTagOptions(Action\<[RequestPage](ModIO.RequestPage)
 
 Fetches the tag categories specified by the game profile.
 
-The response will be a [RequestPage](ModIO.API.RequestPage) of [ModTagCategories](ModIO.ModTagCategory) that define the tagging options for the mod profiles belonging to the game matching the id stored in [[ModIO.APIClient.gameId]].
+The response will be a [RequestPage](ModIO.RequestPage) of [ModTagCategories](ModIO.ModTagCategory) that define the tagging options for the mod profiles belonging to the game matching the id stored in [[ModIO.APIClient.gameId]].
 
-See also: [[ModIO.APIClient.gameId]]
+See also: [docs.mod.io page](https://docs.mod.io/#get-game-tag-options), [[ModIO.APIClient.gameId]]
 

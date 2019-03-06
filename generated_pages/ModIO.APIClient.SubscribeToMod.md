@@ -16,5 +16,5 @@ Subscribes the authenticated user to a mod.
 
 A successful request will return the [ModProfile](ModIO.ModProfile) of the newly subscribed mod. As users can subscribe to mods via the mod.io web interface it is recommended that any cached records are updated via [[ModIO.APIClient.GetUserEvents]].
 
-See also: [[ModIO.APIClient.userAuthorizationToken]], [[ModIO.APIClient.UnsubscribeFromMod]]
+See also: [docs.mod.io page](https://docs.mod.io/#subscribe-to-mod) [[ModIO.UserAuthenticationData.token]], [[ModIO.APIClient.UnsubscribeFromMod]]
 

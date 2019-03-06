@@ -13,5 +13,7 @@ public static void GetAuthenticatedUser(Action\<[UserProfile](ModIO.UserProfile)
 
 Fetches the user profile for the authenticated user.
 
-A successful request will return the [UserProfile](ModIO.UserProfile) that matches the token stored in [[ModIO.APIClient.userAuthorizationToken]].
+A successful request will return the [UserProfile](ModIO.UserProfile) that matches the token stored in [[ModIO.UserAuthenticationData.token]].
+
+See also: [docs.mod.io page](https://docs.mod.io/#get-authenticated-user), [[ModIO.UserAuthenticationData]]
 

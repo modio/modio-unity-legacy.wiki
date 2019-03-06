@@ -16,3 +16,5 @@ Submits a report against a mod/resource on mod.io.
 
 **NOTE:** Reports can also be [submitted online](https://mod.io/report/widget). Additionally, the [mod.io terms of use](https://mod.io/terms/widget) contain details on which content is and isn't acceptable.
 
+See also: [docs.mod.io page](https://docs.mod.io/#submit-report)
+

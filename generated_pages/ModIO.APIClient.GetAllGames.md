@@ -15,7 +15,7 @@ public static void GetAllGames([RequestFilter](ModIO.RequestFilter) filter, [API
 
 Fetches all the game profiles from the mod.io servers.
 
-A successful request returns a [RequestPage](ModIO.API.RequestPage) of [GameProfiles](ModIO.GameProfile) that match the filtering and pagination parameters supplied.
+A successful request returns a [RequestPage](ModIO.RequestPage) of [GameProfiles](ModIO.GameProfile) that match the filtering and pagination parameters supplied.
 
 See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 

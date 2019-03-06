@@ -17,3 +17,5 @@ Deletes mod media from a mod on the mod.io servers.
 
 Deletes images, sketchfab or youtube links from a mod profile as per the values provided. A successful request will return a confirmation [APIMessage](ModIO.APIMessage) with the code 204 No Content.
 
+See also: [docs.mod.io page](https://docs.mod.io/#delete-mod-media)
+

@@ -59,7 +59,7 @@ This class is the core class for sending requests to the mod.io servers directly
 | [SubscribeToMod](ModIO.APIClient.SubscribeToMod) | Subscribes the authenticated user to a mod. |
 | [UnsubscribeFromMod](ModIO.APIClient.UnsubscribeFromMod) | Unsubscribes the authenticated user from a mod. |
 | [GetModEvents](ModIO.APIClient.GetModEvents) | Fetches the update events for a given mod. |
-| [GetAllModEvents](ModIO.APIClient.GetAllModEvents) | Fetches all the mod update events for the game profile |
+| [GetAllModEvents](ModIO.APIClient.GetAllModEvents) | Fetches all the mod update events for the game profile. |
 | [GetAllModStats](ModIO.APIClient.GetAllModStats) | Fetches the statistics for all mods. |
 | [GetModStats](ModIO.APIClient.GetModStats) | Fetches the statics for a mod. |
 | [GetAllGameTagOptions](ModIO.APIClient.GetAllGameTagOptions) | Fetches the tag categories specified by the game profile. |

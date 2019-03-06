@@ -18,3 +18,5 @@ The game profile that receives the media is the one matching [[ModIO.APIClient.g
 
 **NOTE:** You can also edit game media directly via the mod.io web interface. This is the recommended approach.
 
+See also: [docs.mod.io page](https://docs.mod.io/#add-game-media)
+

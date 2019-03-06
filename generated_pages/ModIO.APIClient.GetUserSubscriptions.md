@@ -19,5 +19,5 @@ A successful request will return a [RequestPage](ModIO.RequestPage) of [ModProfi
 
 See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
 
-See also: [[ModIO.APIClient.userAuthorizationToken]].
+See also: [docs.mod.io page](https://docs.mod.io/#get-user-subscriptions), [[ModIO.API.GetUserSubscriptionsFilterFields]], [[ModIO.UserAuthenticationData]]
 

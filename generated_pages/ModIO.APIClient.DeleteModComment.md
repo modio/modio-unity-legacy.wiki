@@ -15,3 +15,7 @@ public static void DeleteModComment(int modId, int commentId, Action\<[APIMessag
 
 Submits a delete request for a mod comment.
 
+Successful request will return 204 No Content.
+
+See also: [docs.mod.io page](https://docs.mod.io/#delete-mod-comment)
+

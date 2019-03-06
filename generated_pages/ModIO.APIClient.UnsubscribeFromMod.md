@@ -16,5 +16,5 @@ Unsubscribes the authenticated user from a mod.
 
 A successful request will return a confirmation [APIMessage](ModIO.APIMessage) with the code 204 No Content. As users can unsubscribe from mods via the mod.io web interface it is recommended that any cached records are updated via [[ModIO.APIClient.GetUserEvents]].
 
-See also: [[ModIO.APIClient.userAuthorizationToken]], [[ModIO.APIClient.SubscribeToMod]]
+See also: [docs.mod.io page](https://docs.mod.io/#unsubscribe-from-mod) [[ModIO.UserAuthenticationData.token]], [[ModIO.APIClient.SubscribeToMod]]
 
