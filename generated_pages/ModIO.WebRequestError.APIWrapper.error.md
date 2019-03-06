@@ -1,6 +1,6 @@
 # [APIWrapper](ModIO.WebRequestError.APIWrapper).error
 
-public [WebRequestError](ModIO.WebRequestError) error;
+public [APIError](ModIO.WebRequestError.APIWrapper.APIError) error;
 
 ## Initialized Value
 

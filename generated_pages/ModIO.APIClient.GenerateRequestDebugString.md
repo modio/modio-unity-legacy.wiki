@@ -6,13 +6,15 @@ public static string GenerateRequestDebugString(UnityWebRequest webRequest);
 
 | Name | Description |
 | - | - |
-| webRequest |  |
+| webRequest | UnityWebRequest to output the details for |
 
 ## Returns
 
-**string**: Result of the function calculations
+**string**: The details of the UnityWebRequest in a multi-line format.
 
 ## Description
 
 Generates a debug-friendly string of web request details.
+
+Note that this string is multi-line and outputs the endpoint url of the request as well as any recognized request headers.
 

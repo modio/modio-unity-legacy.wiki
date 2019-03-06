@@ -6,6 +6,8 @@ public const string API_URL_PRODUCTIONSERVER;
 
 URL for the production server
 
+This url is the base URL for the live API.
+
 ## Initialized Value
 
 ```c#

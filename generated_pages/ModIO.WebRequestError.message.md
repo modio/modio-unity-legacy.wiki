@@ -1,8 +1,8 @@
 # [WebRequestError](ModIO.WebRequestError).message
 
-public string message;
+public string message { public get; public set; }
 
 ## Description
 
-The server response to your request. Responses will vary depending on the endpoint, but the object structure will persist.
+[Obsolete] The message returned by the API explaining the error.
 

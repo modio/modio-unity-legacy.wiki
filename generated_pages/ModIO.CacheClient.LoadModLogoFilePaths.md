@@ -14,5 +14,5 @@ public static Dictionary\<[LogoSize](ModIO.LogoSize),,string> LoadModLogoFilePat
 
 ## Description
 
-Retrieves the file paths for the mod logos in the cache.
+[Obsolete] Retrieves the file paths for the mod logos in the cache.
 

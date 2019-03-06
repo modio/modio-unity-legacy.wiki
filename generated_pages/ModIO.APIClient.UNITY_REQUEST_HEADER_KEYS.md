@@ -6,6 +6,8 @@ public const string[] UNITY_REQUEST_HEADER_KEYS;
 
 Collection of the HTTP request header keys used by Unity.
 
+Used almost exclusively for debugging requests.
+
 ## Initialized Value
 
 ```c#

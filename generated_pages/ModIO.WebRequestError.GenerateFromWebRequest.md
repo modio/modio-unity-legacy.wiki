@@ -1,6 +1,6 @@
 # [WebRequestError](ModIO.WebRequestError).GenerateFromWebRequest
 
-public static [WebRequestError](ModIO.WebRequestError) GenerateFromWebRequest(UnityEngine.Networking.UnityWebRequest webRequest);
+public static [WebRequestError](ModIO.WebRequestError) GenerateFromWebRequest(UnityWebRequest webRequest);
 
 ## Parameters
 

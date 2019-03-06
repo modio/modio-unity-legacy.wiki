@@ -25,4 +25,3 @@ inherits from: MonoBehaviour
 | Name | Description |
 | - | - |
 | [QueueMessage](ModIO.UI.MessageSystem.QueueMessage) |  |
-| [QueueWebRequestError](ModIO.UI.MessageSystem.QueueWebRequestError) |  |

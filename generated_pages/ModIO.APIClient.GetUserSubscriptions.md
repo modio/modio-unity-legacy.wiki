@@ -6,12 +6,18 @@ public static void GetUserSubscriptions([RequestFilter](ModIO.RequestFilter) fil
 
 | Name | Description |
 | - | - |
-| filter |  |
-| pagination |  |
-| successCallback |  |
-| errorCallback |  |
+| filter | The filter parameters to be applied to the request |
+| pagination | The pagination parameters to be applied to the request |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
 Fetches the subscriptions for the authenticated user.
+
+A successful request will return a [RequestPage](ModIO.RequestPage) of [ModProfiles](ModIO.ModProfile) that the authenticated user is subscribed to and matches the filter and pagination parameters.
+
+See the [mod.io filtering documentation](https://docs.mod.io/#filtering) for more comprehensive explanation of the filtering and pagination parameters.
+
+See also: [[ModIO.APIClient.userAuthorizationToken]].
 

@@ -5,12 +5,14 @@ static class in ModIO
 ## Description
 
 An interface for sending requests to the mod.io servers.
+This class is the core class for sending requests to the mod.io servers directly. It can be used as a stand-alone class for direct manual control, or used in combination with [[ModIO.ModManager]] when necessary.
+
 
 ## Constant Properties
 | Name | Description |
 | - | - |
 | [API_VERSION](ModIO.APIClient.API_VERSION) | Denotes the version of the mod.io web API that this class is compatible with. |
-| [API_URL_TESTSERVER](ModIO.APIClient.API_URL_TESTSERVER) | URL for the test server |
+| [API_URL_TESTSERVER](ModIO.APIClient.API_URL_TESTSERVER) | URL for the test server. |
 | [API_URL_PRODUCTIONSERVER](ModIO.APIClient.API_URL_PRODUCTIONSERVER) | URL for the production server |
 | [UNITY_REQUEST_HEADER_KEYS](ModIO.APIClient.UNITY_REQUEST_HEADER_KEYS) | Collection of the HTTP request header keys used by Unity. |
 | [MODIO_REQUEST_HEADER_KEYS](ModIO.APIClient.MODIO_REQUEST_HEADER_KEYS) | Collection of the HTTP request header keys used by mod.io. |
@@ -22,7 +24,7 @@ An interface for sending requests to the mod.io servers.
 | [gameId](ModIO.APIClient.gameId) | Game ID that the APIClient should use when contacting the API. |
 | [gameAPIKey](ModIO.APIClient.gameAPIKey) | Game API Key that the APIClient should use when contacting the API. |
 | [languageCode](ModIO.APIClient.languageCode) | Requested language for the API response messages. |
-| [logAllRequests](ModIO.APIClient.logAllRequests) | Enable logging of all web requests |
+| [logAllRequests](ModIO.APIClient.logAllRequests) | Enable logging of all web requests. |
 
 ## Static Methods
 | Name | Description |

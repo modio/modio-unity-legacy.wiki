@@ -18,7 +18,7 @@ struct in ModIO
 | Name | Description |
 | - | - |
 | [userId](ModIO.UserAuthenticationData.userId) |  |
-| [token](ModIO.UserAuthenticationData.token) |  |
+| [token](ModIO.UserAuthenticationData.token) | User OAuthToken that the APIClient submits in requests. |
 
 ## Static Methods
 | Name | Description |

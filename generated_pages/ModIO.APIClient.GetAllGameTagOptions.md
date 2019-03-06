@@ -6,10 +6,14 @@ public static void GetAllGameTagOptions(Action\<[RequestPage](ModIO.RequestPage)
 
 | Name | Description |
 | - | - |
-| successCallback |  |
-| errorCallback |  |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
 Fetches the tag categories specified by the game profile.
+
+The response will be a [RequestPage](ModIO.API.RequestPage) of [ModTagCategories](ModIO.ModTagCategory) that define the tagging options for the mod profiles belonging to the game matching the id stored in [[ModIO.APIClient.gameId]].
+
+See also: [[ModIO.APIClient.gameId]]
 

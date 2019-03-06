@@ -29,6 +29,7 @@ static class in ModIO
 | [GetInstalledModDirectories](ModIO.ModManager.GetInstalledModDirectories) | Returns all of the mod directories of installed mods. |
 | [GetInstalledModVersions](ModIO.ModManager.GetInstalledModVersions) | Returns all of the mod version info of installed mods. |
 | [IterateInstalledMods](ModIO.ModManager.IterateInstalledMods) | Returns the data of all the mods installed. |
+| [UpdateAllInstalledMods_Coroutine](ModIO.ModManager.UpdateAllInstalledMods_Coroutine) | Downloads and installs all installed mods. |
 | [GetGameProfile](ModIO.ModManager.GetGameProfile) | Fetches and caches the Game Profile (if not already cached). |
 | [GetModProfile](ModIO.ModManager.GetModProfile) | Fetches and caches a Mod Profile (if not already cached). |
 | [GetModProfiles](ModIO.ModManager.GetModProfiles) | Fetches and caches Mod Profiles (if not already cached). |

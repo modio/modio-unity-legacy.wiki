@@ -4,7 +4,9 @@ public const string API_URL_TESTSERVER;
 
 ## Description
 
-URL for the test server
+URL for the test server.
+
+This url is the base URL for the test API.
 
 ## Initialized Value
 

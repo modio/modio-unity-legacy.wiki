@@ -6,11 +6,15 @@ public static void GetModStats(int modId, Action\<[ModStatistics](ModIO.ModStati
 
 | Name | Description |
 | - | - |
-| modId |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod to fetch statistics for |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
 Fetches the statics for a mod.
+
+[docs.mod.io page](https://docs.mod.io/#get-mod-stats)
+
+Get mod stats for the corresponding mod. Successful request will return the appropriate [ModStatistics](ModIO.ModStatistics).
 

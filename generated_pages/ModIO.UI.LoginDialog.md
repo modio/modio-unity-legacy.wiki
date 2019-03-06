@@ -9,6 +9,7 @@ inherits from: MonoBehaviour
 | Name | Description |
 | - | - |
 | [invalidSubmissionMessage](ModIO.UI.LoginDialog.invalidSubmissionMessage) |  |
+| [emailRefusedMessage](ModIO.UI.LoginDialog.emailRefusedMessage) |  |
 | [displayForInputState](ModIO.UI.LoginDialog.displayForInputState) |  |
 | [inputField](ModIO.UI.LoginDialog.inputField) |  |
 
@@ -22,7 +23,9 @@ inherits from: MonoBehaviour
 ## Events
 | Name | Description |
 | - | - |
-| [onSecurityCodeSent](ModIO.UI.LoginDialog.onSecurityCodeSent) |  |
-| [onUserOAuthTokenReceived](ModIO.UI.LoginDialog.onUserOAuthTokenReceived) |  |
 | [onInvalidSubmissionAttempted](ModIO.UI.LoginDialog.onInvalidSubmissionAttempted) |  |
-| [onAPIRequestError](ModIO.UI.LoginDialog.onAPIRequestError) |  |
+| [onEmailRefused](ModIO.UI.LoginDialog.onEmailRefused) |  |
+| [onSecurityCodeSent](ModIO.UI.LoginDialog.onSecurityCodeSent) |  |
+| [onSecurityCodeRefused](ModIO.UI.LoginDialog.onSecurityCodeRefused) |  |
+| [onUserOAuthTokenReceived](ModIO.UI.LoginDialog.onUserOAuthTokenReceived) |  |
+| [onWebRequestError](ModIO.UI.LoginDialog.onWebRequestError) |  |

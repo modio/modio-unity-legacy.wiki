@@ -6,13 +6,15 @@ public static void UpdateModTeamMember(int modId, int teamMemberId, [UpdateModTe
 
 | Name | Description |
 | - | - |
-| modId |  |
-| teamMemberId |  |
-| parameters |  |
-| successCallback |  |
-| errorCallback |  |
+| modId | Mod the team member belongs to |
+| teamMemberId | Team member to be updated |
+| parameters | The values to be updated in the team member profile |
+| successCallback | Action to execute if the request succeeds |
+| errorCallback | Action to execute if the request returns an error |
 
 ## Description
 
 Submits changes to a mod team member.
+
+Calling this function submits updates to the mod.io servers for the given team member id and if successful returns a confirmation [APIMessage](ModIO.APIMessage).
 

@@ -44,10 +44,12 @@ An interface for storing/loading data retrieved for the mod.io servers on disk.
 | [GenerateModMediaDirectoryPath](ModIO.CacheClient.GenerateModMediaDirectoryPath) | Generates the directory path for the cached mod media. |
 | [GenerateModGalleryImageFilePath](ModIO.CacheClient.GenerateModGalleryImageFilePath) | Generates the file path for a mod galley image. |
 | [GenerateModYouTubeThumbnailFilePath](ModIO.CacheClient.GenerateModYouTubeThumbnailFilePath) | Generates the file path for a YouTube thumbnail. |
-| [LoadModLogoFilePaths](ModIO.CacheClient.LoadModLogoFilePaths) | Retrieves the file paths for the mod logos in the cache. |
+| [LoadModLogoFilePaths](ModIO.CacheClient.LoadModLogoFilePaths) | [Obsolete] Retrieves the file paths for the mod logos in the cache. |
+| [GetModLogoVersionFileNames](ModIO.CacheClient.GetModLogoVersionFileNames) | Retrieves the file paths for the mod logos in the cache. |
 | [SaveModLogo](ModIO.CacheClient.SaveModLogo) | Stores a mod logo in the cache with the given fileName. |
 | [LoadModLogo](ModIO.CacheClient.LoadModLogo) | Retrieves a mod logo from the cache. |
 | [LoadModLogo](ModIO.CacheClient.LoadModLogo) | Retrieves a mod logo from the cache if it matches the given fileName. |
+| [GetModLogoFileName](ModIO.CacheClient.GetModLogoFileName) | Retrieves the information for the cached mod logos. |
 | [SaveModGalleryImage](ModIO.CacheClient.SaveModGalleryImage) | Stores a mod gallery image in the cache. |
 | [LoadModGalleryImage](ModIO.CacheClient.LoadModGalleryImage) | Retrieves a mod gallery image from the cache. |
 | [SaveModYouTubeThumbnail](ModIO.CacheClient.SaveModYouTubeThumbnail) | Stores a YouTube thumbnail in the cache. |

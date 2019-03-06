@@ -17,8 +17,3 @@ Wrapper object for the PluginSettings.Data.
 | Name | Description |
 | - | - |
 | [data](ModIO.PluginSettings.data) | The values that the plugin should use. |
-
-## Static Methods
-| Name | Description |
-| - | - |
-| [LoadDefaults](ModIO.PluginSettings.LoadDefaults) | Loads the PluginSettings from disk. |
