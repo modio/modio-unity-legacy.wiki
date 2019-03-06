@@ -6,7 +6,7 @@ inherits from: ScriptableObject
 
 ## Description
 
-Wrapper object for the PluginSettings.Data.
+Stores the settings used by various classes that are unique to the game/app.
 
 ## Constant Properties
 | Name | Description |

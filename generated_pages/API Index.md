@@ -61,7 +61,7 @@
 | [ModTeamMember](ModIO.ModTeamMember) |  |
 | [NotEqualToFilter](ModIO.NotEqualToFilter) |  |
 | [NotInArrayFilter](ModIO.NotInArrayFilter) |  |
-| [PluginSettings](ModIO.PluginSettings) | Wrapper object for the PluginSettings.Data. |
+| [PluginSettings](ModIO.PluginSettings) | Stores the settings used by various classes that are unique to the game/app. |
 | [RangeFilter](ModIO.RangeFilter) |  |
 | [RequestFilter](ModIO.RequestFilter) |  |
 | [RequestPage](ModIO.RequestPage) |  |
@@ -70,7 +70,7 @@
 | [SimpleVersion](ModIO.SimpleVersion) |  |
 | [StringLikeFilter](ModIO.StringLikeFilter) |  |
 | [StringNotLikeFilter](ModIO.StringNotLikeFilter) |  |
-| [UserAuthenticationData](ModIO.UserAuthenticationData) |  |
+| [UserAuthenticationData](ModIO.UserAuthenticationData) | A singleton struct that is referenced by multiple classes for user authentication. |
 | [UserEvent](ModIO.UserEvent) |  |
 | [UserProfile](ModIO.UserProfile) |  |
 | [Utility](ModIO.Utility) |  |
@@ -193,9 +193,11 @@
 | [EditModParameters](ModIO.API.EditModParameters) |  |
 | [GetAllGamesFilterFields](ModIO.API.GetAllGamesFilterFields) |  |
 | [GetAllModCommentsFilterFields](ModIO.API.GetAllModCommentsFilterFields) |  |
+| [GetAllModDependenciesFilterFields](ModIO.API.GetAllModDependenciesFilterFields) |  |
 | [GetAllModEventsFilterFields](ModIO.API.GetAllModEventsFilterFields) |  |
 | [GetAllModfilesFilterFields](ModIO.API.GetAllModfilesFilterFields) |  |
 | [GetAllModsFilterFields](ModIO.API.GetAllModsFilterFields) |  |
+| [GetAllModStatsFilterFields](ModIO.API.GetAllModStatsFilterFields) |  |
 | [GetAllModTeamMembersFilterFields](ModIO.API.GetAllModTeamMembersFilterFields) |  |
 | [GetAllUsersFilterFields](ModIO.API.GetAllUsersFilterFields) |  |
 | [GetModEventsFilterFields](ModIO.API.GetModEventsFilterFields) |  |

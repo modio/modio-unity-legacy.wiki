@@ -62,7 +62,7 @@ This class is the core class for sending requests to the mod.io servers directly
 | [GetAllModEvents](ModIO.APIClient.GetAllModEvents) | Fetches all the mod update events for the game profile. |
 | [GetAllModStats](ModIO.APIClient.GetAllModStats) | Fetches the statistics for all mods. |
 | [GetModStats](ModIO.APIClient.GetModStats) | Fetches the statics for a mod. |
-| [GetAllGameTagOptions](ModIO.APIClient.GetAllGameTagOptions) | Fetches the tag categories specified by the game profile. |
+| [GetGameTagOptions](ModIO.APIClient.GetGameTagOptions) | Fetches the tag categories specified by the game profile. |
 | [AddGameTagOption](ModIO.APIClient.AddGameTagOption) | Submits new mod tag categories to the mod.io servers. |
 | [DeleteGameTagOption](ModIO.APIClient.DeleteGameTagOption) | Removes mod tag options from the mod.io servers. |
 | [GetModTags](ModIO.APIClient.GetModTags) | Fetches the tags applied to the given mod. |

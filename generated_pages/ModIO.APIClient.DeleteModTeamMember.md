@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).DeleteModTeamMember
 
-public static void DeleteModTeamMember(int modId, int teamMemberId, Action\<[APIMessage](ModIO.APIMessage)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
+public static void DeleteModTeamMember(int modId, int teamMemberId, Action successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 
@@ -15,7 +15,7 @@ public static void DeleteModTeamMember(int modId, int teamMemberId, Action\<[API
 
 Submits a delete request for a mod team member.
 
-A successful request will revoke a user's access rights to the mod, generate a [ModTeamChanged](ModIO.ModEventType.ModTeamChanged)[ModEvent](ModIO.ModEvent), and return an [APIMessage](ModIO.APIMessage) with the code: 204 No Content.
+A successful request will revoke a user's access rights to the mod, generate a [ModTeamChanged](ModIO.ModEventType.ModTeamChanged)[ModEvent](ModIO.ModEvent).
 
 See also: [docs.mod.io page](https://docs.mod.io/#delete-mod-team-member)
 

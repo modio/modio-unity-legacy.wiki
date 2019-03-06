@@ -2,6 +2,10 @@
 
 public const [UserAuthenticationData](ModIO.UserAuthenticationData) NONE;
 
+## Description
+
+An instance of UserAuthenticationData with zeroed fields.
+
 ## Initialized Value
 
 ```c#

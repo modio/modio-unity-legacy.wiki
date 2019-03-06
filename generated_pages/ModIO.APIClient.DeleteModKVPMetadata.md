@@ -1,6 +1,6 @@
 # [APIClient](ModIO.APIClient).DeleteModKVPMetadata
 
-public static void DeleteModKVPMetadata(int modId, [DeleteModKVPMetadataParameters](ModIO.API.DeleteModKVPMetadataParameters) parameters, Action\<[APIMessage](ModIO.APIMessage)> successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
+public static void DeleteModKVPMetadata(int modId, [DeleteModKVPMetadataParameters](ModIO.API.DeleteModKVPMetadataParameters) parameters, Action successCallback, Action\<[WebRequestError](ModIO.WebRequestError)> errorCallback);
 
 ## Parameters
 
@@ -14,8 +14,6 @@ public static void DeleteModKVPMetadata(int modId, [DeleteModKVPMetadataParamete
 ## Description
 
 Deletes KVP metadata from a mod.
-
-Calling this function submits the delete request to the servers and if successful returns an [APIMessage](ModIO.APIMessage) with the code: 204 No Content.
 
 See also: [docs.mod.io page](https://docs.mod.io/#delete-all-mod-kvp-metadata)
 

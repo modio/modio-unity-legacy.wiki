@@ -13,8 +13,8 @@ Used almost exclusively for debugging requests.
 ```c#
 new string[]
         {
-            "Authorization",
-            "Accept-Language",
+            "authorization",
+            "accept-language",
         }
 ```
 

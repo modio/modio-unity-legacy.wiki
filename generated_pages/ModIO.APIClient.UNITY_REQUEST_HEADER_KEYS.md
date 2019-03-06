@@ -19,7 +19,6 @@ new string[]
             "access-control-request-method",
             "connection",
             "content-length",
-            "Content-Length",
             "cookie",
             "cookie2",
             "date",
@@ -36,7 +35,7 @@ new string[]
             "via",
             
             "accept-encoding",
-            "Content-Type",
+            "content-type",
             "x-unity-version",
             "user-agent",
         }
