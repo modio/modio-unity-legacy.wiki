@@ -6,12 +6,12 @@ public static void UploadModBinary_Zipped(int modId, [EditableModfile](ModIO.Edi
 
 | Name | Description |
 | - | - |
-| modId |  |
-| modfileValues |  |
-| binaryZipLocation |  |
+| modId | Identifier of the binary submission target mod |
+| modfileValues | Modfile data to submit |
+| binaryZipLocation | Location of the mod archive |
 | setActiveBuild |  |
-| onSuccess |  |
-| onError |  |
+| onSuccess | Action to execute if the submission succeeds |
+| onError | Action to execute if the submission returns an error |
 
 ## Description
 

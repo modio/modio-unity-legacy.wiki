@@ -6,12 +6,12 @@ public static void UploadModBinaryDirectory(int modId, [EditableModfile](ModIO.E
 
 | Name | Description |
 | - | - |
-| modId |  |
-| modfileValues |  |
-| binaryDirectory |  |
+| modId | Identifier of the binary submission target mod |
+| modfileValues | Modfile data to submit |
+| binaryDirectory | Directory of the mod contents |
 | setActiveBuild |  |
-| onSuccess |  |
-| onError |  |
+| onSuccess | Action to execute if the submission succeeds |
+| onError | Action to execute if the submission returns an error |
 
 ## Description
 
