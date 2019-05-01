@@ -1,4 +1,5 @@
-[MEDIA=youtube]_yy4sV1guX8[/MEDIA]
+## [Watch the video tutorial](https://www.youtube.com/watch?v=_yy4sV1guX8)
+[![mod.io Video Tutorial](https://img.youtube.com/vi/_yy4sV1guX8/0.jpg)](https://www.youtube.com/watch?v=_yy4sV1guX8)
 
 ## 1. Download the plugin and import it into your project
 The plugin can be integrated in two main ways. The simple way is to download the Unity Package from either the [Unity Asset Store](https://assetstore.unity.com/packages/templates/systems/mod-browser-manager-138866) or the [GitHub Release Page](https://github.com/modio/UnityPlugin/releases) and let Unity integrate the plugin for you. Alternatively, you can clone the GitHub repository into a folder in your project.
