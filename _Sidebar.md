@@ -3,7 +3,7 @@
 * [[Home]]
 * Basics
   * [[Quickstart Guide]]
-  * [[Test Environment vs. Production Environment]]
+  * [Test vs. Production](Test Environment vs. Production Environment)
   * [[Infrastructure]]
   * [[Authentication and Security]]
   * [[Getting Mods]]
