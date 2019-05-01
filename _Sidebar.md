@@ -1,6 +1,6 @@
 # Contents
 
-* [[Home]]]
+* [[Home]]
   * [[Quickstart Guide]]
   * [Test vs. Production](Test-Environment-vs.-Production-Environment)
   * [[Infrastructure]]
