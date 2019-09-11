@@ -22,3 +22,141 @@ mod.io UNITY provides a native interface for this, in [APIClient](ModIO.APIClien
 * `APIClient.GetOAuthToken` requires a security code (the one the user has received via email via `APIClient.SendSecurityCode`), and responds to the query with the string representation of the OAuthToken matching the given security code.
 
 [UserAuthenticationData.instance](ModIO.UserAuthenticationData.instance) provides an easy way of managing the authenticated user's data, maintaining this information in a small file in the cache directory across sessions. Calls made by [APIClient](ModIO.APIClient) will provide the authentication token stored as part of the web request, and a missing token will render the [APIClient](ModIO.APIClient) unable to successfully make `POST`, `PUT`, and `DELETE` requests.
+
+### Authentication via Steam
+
+If you haven't done so already, you need to generate and set **Encrypted App Ticket Key** in 
+your **Steamworks App Admin**: Select game, under *Technical Tools*, select **Edit Steamworks Settings**,
+under *Security*, select **SDK Auth**; click **Generate** and don't forget to also click **Set**.
+You may need to publish this change.
+
+Copy the generated key into your mod.io game settings: Select game, **Edit**, **Options**, 
+**API Authentication via Steam**.
+
+#### Using Facepunch.Steamworks
+
+If you are using
+[Facepunch.Steamworks](https://github.com/Facepunch/Facepunch.Steamworks),
+authentication is very easy:
+
+```
+using UnityEngine;
+
+using ModIO;
+using Steamworks;
+
+public class ModIOAuthenticateViaFacepunchSteam : MonoBehaviour {
+
+    public async void OnEnable() {
+        Log("Requesting encrypted app ticket from Steam");
+        byte[] encryptedTicket = null;
+        encryptedTicket = await SteamUser.RequestEncryptedAppTicketAsync();
+        
+        Log("App ticket received, now trying authentication on mod.io");
+        UserAccountManagement.AuthenticateWithSteamEncryptedAppTicket(
+            encryptedTicket, (uint)encryptedTicket.Length,
+            (u) => {
+                Log("Player is now authenticated to mod.io via Facepunch.Steamworks");
+            },
+            (e) => { 
+                LogError($"Authentication failed {e.errorMessage} / {e.displayMessage}");
+            });
+        
+    }
+
+    #region Logging
+    // passing a prefix makes it easy to filter log statements of this subsystem
+    private const string LOGPREFIX = "<b>[mod.io/Facepunch.Steam]</b>";
+    
+    private void Log(string msg) {
+        Debug.Log($"{LOGPREFIX} {msg}");
+    }
+    
+    private void LogError(string msg) {
+        Debug.LogError($"{LOGPREFIX} {msg}");
+    }
+    #endregion Logging
+}
+```
+
+NOTE: This is on Unity 2019.1, with *Scripting Runtime Version* set to *.NET 4.x Equivalent* in the *Project Settings*. 
+Earlier .NET versions (2.0/3.5) do not support the 
+[$ - string interpolation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated) 
+syntax used in the logging statements, so you'd have to use Debug.LogFormat() or string.Format() instead.
+See 
+[Async-Await instead of coroutines in Unity 2017](http://www.stevevermeulen.com/index.php/2017/09/using-async-await-in-unity3d-2017/)
+for more details on using async-await in Unity.
+
+#### Using Steamworks.NET
+
+If you are using 
+[Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET),
+you have more control but also need much more code:
+
+```
+using UnityEngine;
+
+using ModIO;
+using SteamworksNET; // usually just Steamworks
+
+public class ModIOAuthenticateViaSteamworksNET : MonoBehaviour {
+
+    private CallResult<EncryptedAppTicketResponse_t> OnEncryptedAppTicketResponseCallResult;
+    
+    public void OnEnable() {
+        OnEncryptedAppTicketResponseCallResult = 
+            CallResult<EncryptedAppTicketResponse_t>.Create(OnEncryptedAppTicketResponse);
+        
+        Log("Requesting encrypted app ticket from Steam");
+        byte[] randomData = new byte[0]; // RequestEncryptedAppTicket needs that parameter, but it's irrelevant
+        SteamAPICall_t handle = SteamUser.RequestEncryptedAppTicket(randomData, sizeof(uint));
+        OnEncryptedAppTicketResponseCallResult.Set(handle);
+    }
+
+    private void OnEncryptedAppTicketResponse(EncryptedAppTicketResponse_t callback, bool ioFailure) {
+        if (ioFailure) {
+            LogError("Failed because IO Failure");
+            return;
+        }
+
+        if (callback.m_eResult != EResult.k_EResultOK) {
+            LogError("Failed because callback result was not OK");
+            return;
+        }
+
+        Log("Obtaining requested encrypted app ticket");
+        byte[] encryptedTicket = new byte[1024];
+        if (SteamUser.GetEncryptedAppTicket(encryptedTicket, 1024, out uint ticketLength)) {
+            Log("App ticket received, now trying authentication on mod.io");
+            UserAccountManagement.AuthenticateWithSteamEncryptedAppTicket(
+                encryptedTicket, ticketLength,
+                (u) => {
+                    Log("mod.io is now authenticated via Steamworks.NET");
+                },
+                (e) => { 
+                    LogError($"Authentication failed {e.errorMessage} / {e.displayMessage}");
+                });
+        } else {
+            LogError("Failed because ticket could not be obtained.");
+        }
+    }
+
+    #region Logging
+    // passing a prefix makes it easy to filter log statements of this subsystem
+    private const string LOGPREFIX = "<b>[mod.io/Steamworks.NET]</b>";
+    
+    private void Log(string msg) {
+        Debug.Log($"{LOGPREFIX} {msg}");
+    }
+    
+    private void LogError(string msg) {
+        Debug.LogError($"{LOGPREFIX} {msg}");
+    }
+    #endregion Logging
+}
+```
+
+NOTE: This example requires *Scripting Runtime Version* set to *.NET 4.x Equivalent* in the *Project Settings*. 
+Earlier .NET versions (2.0/3.5) do not support the 
+[$ - string interpolation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated) 
+syntax used in the logging statements, so you'd have to use Debug.LogFormat() or string.Format() instead.
