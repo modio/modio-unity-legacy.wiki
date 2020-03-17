@@ -6,4 +6,6 @@
   * [[Infrastructure]]
   * [[Authentication and Security]]
   * [[Getting Mods]]
+* Guides
+  * [[Guide: Uploading Mods]]
 * [[API Index]]
