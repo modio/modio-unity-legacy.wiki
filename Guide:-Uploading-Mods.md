@@ -41,6 +41,7 @@ Create or load an [EditableModProfile](ModIO.EditableModProfile) object with the
 ## Uploading a Modfile and Data
 Once a Mod Profile exists on the mod.io servers, a release can be added to it.
 Create a new [EditableModfile](ModIO.EditableModfile) object with the creator provided information, ensuring to note that each field with a submitted value has `.isDirty` set to `true`. (The uploading functionality provided by [ModManager](ModIO.ModManager) will ignore any fields where `.isDirty` is left set to `false`.)
+
 **Note:** Mod releases cannot be changed once uploaded. Uploading a new Modfile with the `setActiveBuild` parameter as true will request all subscribed players to download the new Modfile.
 
 ```c#
