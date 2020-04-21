@@ -15,7 +15,7 @@ Create or load an [EditableModProfile](ModIO.EditableModProfile) object with the
     newModProfile.summary.isDirty = true;
     newModProfile.logoLocator.value = new ImageLocatorData()
     {
-        filename = "Example Logo",
+        fileName = "Example Logo",
         url = @"C:/ExampleModLogo.png",
     };
     newModProfile.logoLocator.isDirty = true;
@@ -32,7 +32,7 @@ Create or load an [EditableModProfile](ModIO.EditableModProfile) object with the
     modProfileChanges.visibility.value = ModVisibility.Hidden;
     modProfileChanges.visibility.isDirty = true;
 
-    ModManager.SubmitModChanges(existingModProfile.id
+    ModManager.SubmitModChanges(existingModProfile.id,
                                 modProfileChanges, 
                                 (confirmedProfile) => OnSuccess(confirmedProfile), 
                                 (error) => WebRequestError.LogAsWarning(error));
