@@ -1,4 +1,4 @@
-The mod.io API uses to forms of authentication:
+The mod.io API uses two forms of authentication:
 * An API Key for unauthenticated users that is unique to a game profile.
 * An OAuthToken for authenticated users that is unique to a user on a per profile basis.
 This topic is covered in detail in the [mod.io API documentation](https://docs.mod.io/#authentication), and it is recommended reading for a better understanding of the authentication process. It is briefly covered below as to how it pertains to mod.io UNITY.
